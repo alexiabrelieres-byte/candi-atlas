@@ -121,6 +121,9 @@ alt = (f'<xhtml:link rel="alternate" hreflang="en" href="{BASE}/"/>'
 open(DIST + '/sitemap.xml', 'w').write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
     f'<url><loc>{BASE}/</loc><lastmod>{today}</lastmod>{alt}</url>\n'
-    f'<url><loc>{BASE}/id/</loc><lastmod>{today}</lastmod>{alt}</url>\n</urlset>\n')
+    f'<url><loc>{BASE}/id/</loc><lastmod>{today}</lastmod>{alt}</url>\n'
+    f'<url><loc>{BASE}/downloads/</loc><lastmod>{today}</lastmod></url>\n'
+    f'<url><loc>{BASE}/id/downloads/</loc><lastmod>{today}</lastmod></url>\n</urlset>\n')
 open(DIST + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
 print('built', len(en), len(idv), 'BASE', BASE)
+exec(open(os.path.join(HERE, '..', 'downloads.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'downloads.py')})

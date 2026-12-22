@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""Write the Downloadables pages: site/downloads/index.html (EN) and site/id/downloads/index.html (ID).
+Reuses the colours and header of src/index.html. Run after src/i18n/build.py (build.py calls it)."""
+import os, re, html
+HERE = os.path.dirname(os.path.abspath(__file__))
+DIST = os.environ.get('DIST', os.path.join(HERE, '..', 'site'))
+BASE = os.environ.get('BASE', 'https://thecandiatlas.org').rstrip('/')
+src = open(os.path.join(HERE, 'index.html'), encoding='utf-8').read()
+lines = src.split('\n')
+root_css = '\n'.join(lines[12:17])  # :root vars, kawung patterns, theme lines
+brand = re.search(r'<a class="brand".*?</a>', src, re.S).group(0).replace('href="#east-java"', 'href="{home}"')
+FLAG_EN = re.search(r'<a href="./" hreflang="en"[^>]*>(<svg.*?</svg>)', src, re.S).group(1)
+FLAG_ID = re.search(r'<a href="id/" hreflang="id"[^>]*>(<svg.*?</svg>)', src, re.S).group(1)
+
+CSS = root_css + r'''
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:700}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.band{height:18px;background:var(--kawung) 0 0/36px 36px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding-block:16px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+.brand .mark{width:40px;height:40px;color:var(--dusk)}
+:root[data-theme=dark] .brand .mark{color:#E6EBE0}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .brand .mark{color:#E6EBE0}}
+.brand b{font-size:22px;letter-spacing:-.01em}
+.tright{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:2px solid var(--ink);border-radius:10px;background:var(--card);box-shadow:3px 3px 0 var(--ink);font-weight:700;text-decoration:none}
+.lang{display:flex;gap:6px}
+.lang a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 10px;border:2px solid var(--ink);border-radius:10px;color:inherit;text-decoration:none;font-weight:700;font-size:13px}
+.lang a[aria-current=true]{background:var(--cream);color:#2b2833;box-shadow:3px 3px 0 var(--ink)}
+.lang svg{width:28px;height:14px;border:1px solid #2b2833;border-radius:2px;display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:520px){.lang a span:not(.sr){display:none}.lang a{padding:6px 8px}}
+.hero{background:var(--kawung2) 0 0/40px 40px;border-block:2px solid #2b2833}
+.hrow{display:flex;gap:28px;align-items:flex-end;padding-block:clamp(36px,6vw,72px) 0}
+.hcard{flex:1 1 auto;align-self:center;background:#f8f5dc;color:#2b2833;border:2px solid #2b2833;border-radius:14px;box-shadow:6px 6px 0 #2b2833;padding:clamp(22px,4vw,36px);max-width:640px;margin-bottom:clamp(36px,6vw,72px)}
+.hcard h1{font-size:clamp(34px,6vw,54px);letter-spacing:-.015em}
+.hcard p{font-size:17px;margin:14px 0 0;max-width:52ch}
+.free{display:inline-block;margin-top:16px;background:#ED6A5A;color:#2b2833;border:2px solid #2b2833;border-radius:999px;padding:6px 14px;font-weight:800;letter-spacing:.06em;font-size:13px;text-transform:uppercase}
+.kan{flex:none;width:clamp(170px,24vw,260px);display:flex;flex-direction:column;align-items:center;gap:10px}
+.bubble{background:#fff;color:#2b2833;border:2px solid #2b2833;border-radius:16px;padding:12px 16px;font-weight:800;font-size:17px;line-height:1.3;text-align:center;box-shadow:3px 3px 0 #2b2833;position:relative}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-11px;width:18px;height:18px;background:#fff;border-right:2px solid #2b2833;border-bottom:2px solid #2b2833;transform:translateX(-50%) rotate(45deg)}
+.kan img{width:100%;height:auto;display:block}
+@media(max-width:640px){.hrow{flex-direction:column;align-items:stretch}.kan{align-self:flex-end;width:170px}.hcard{margin-bottom:0}}
+main.wrap{padding-block:44px 60px}
+main h2{font-size:clamp(26px,4vw,34px);margin-bottom:20px}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.book{background:var(--card);border:2px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);padding:20px;display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:start}
+@media(max-width:420px){.book{grid-template-columns:1fr}.book img{max-width:200px}}
+.book img{width:100%;height:auto;border:2px solid #2b2833;border-radius:6px;display:block;background:#fff}
+.book h3{font-size:22px}
+.tag{display:inline-block;margin:8px 0 6px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.book p{margin:6px 0 0;font-size:15px}
+.meta{font-size:14px;color:var(--soft)}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:14px;min-height:48px;padding:10px 18px;border:2px solid #2b2833;border-radius:12px;background:#ED6A5A;color:#2b2833;font-weight:800;font-size:16px;text-decoration:none;box-shadow:3px 3px 0 #2b2833}
+.dl:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #2b2833}
+.dl svg{width:20px;height:20px}
+.note{margin-top:32px;background:var(--card);border:2px dashed var(--ink);border-radius:14px;padding:18px 20px;font-size:15px}
+.note b{display:block;margin-bottom:4px}
+footer.wrap{border-top:2px solid var(--line);padding-block:22px 40px;font-size:14px;color:var(--soft)}
+'''
+
+DLICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11 M7 10l5 5 5-5 M5 20h14"/></svg>'
+
+T = {
+ 'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Back to the atlas',
+   lead='Free ebooks from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
+   free='Free for everyone', bubble='Education should be free for all!',
+   h2='Ebooks', tagE='English edition', tagI='Indonesian edition',
+   descE='An illustrated guide to the temples of Majapahit, with Si Kancil: kings and queens, the brick city of Trowulan, stories on the walls, mountain shrines, a timeline and eight detective tasks.',
+   descI='The same book in Bahasa Indonesia, with Indonesian maps and comic panels.',
+   meta='45 pages · PDF · {mb} MB', dl='Download free PDF',
+   noteH='Free, and free to share', note='You may copy, print and share these books, unchanged and with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC-ND 4.0. Please do not sell them, in print or as files. Picture credits are inside each book.',
+   foot='The Candi Atlas · made by Alexia Brelière-Sulistyono · <a href="/">thecandiatlas.org</a>',
+   desc='Free ebooks from The Candi Atlas to download: Temples of Majapahit in English and Candi-Candi Majapahit in Indonesian.'),
+ 'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Kembali ke atlas',
+   lead='E-book gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
+   free='Gratis untuk semua', bubble='Pendidikan harus gratis untuk semua!',
+   h2='E-book', tagE='Edisi bahasa Inggris', tagI='Edisi bahasa Indonesia',
+   descE='Panduan bergambar candi-candi Majapahit bersama Si Kancil, dalam bahasa Inggris.',
+   descI='Panduan bergambar candi-candi Majapahit bersama Si Kancil: raja dan ratu, kota bata Trowulan, kisah di dinding candi, candi di gunung, lini masa, dan delapan tugas detektif.',
+   meta='45 halaman · PDF · {mb} MB', dl='Unduh PDF gratis',
+   noteH='Gratis, dan boleh dibagikan', note='Kamu boleh menyalin, mencetak, dan membagikan buku-buku ini tanpa diubah dan dengan menyebut The Candi Atlas, di bawah lisensi Creative Commons CC BY-NC-ND 4.0. Mohon jangan dijual, baik cetak maupun berkas. Kredit gambar ada di dalam setiap buku.',
+   foot='The Candi Atlas · dibuat oleh Alexia Brelière-Sulistyono · <a href="/id/">thecandiatlas.org</a>',
+   desc='E-book gratis dari The Candi Atlas untuk diunduh: Candi-Candi Majapahit dalam bahasa Indonesia dan Temples of Majapahit dalam bahasa Inggris.'),
+}
+def mb(f): return f'{os.path.getsize(os.path.join(DIST, "downloads", f))/1e6:.0f}'
+def page(k):
+    t = T[k]
+    bookE = ('/downloads/Temples-of-Majapahit.pdf', '/downloads/cover-en.webp', 'Temples of Majapahit', t['tagE'], t['descE'], mb('Temples-of-Majapahit.pdf'), 'en')
+    bookI = ('/downloads/Candi-Candi-Majapahit.pdf', '/downloads/cover-id.webp', 'Candi-Candi Majapahit', t['tagI'], t['descI'], mb('Candi-Candi-Majapahit.pdf'), 'id')
+    books = [bookE, bookI] if k == 'en' else [bookI, bookE]
+    cards = ''.join(
+        f'<article class="book"><img src="{cv}" alt="" width="596" height="843" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
+        f'<span class="tag">{tg}</span><p>{ds}</p><p class="meta">{t["meta"].format(mb=m)}</p>'
+        f'<a class="dl" href="{pdf}" download>{DLICON}{t["dl"]}</a></div></article>'
+        for pdf, cv, ttl, tg, ds, m, bl in books)
+    en_cur = 'aria-current="true"' if k == 'en' else ''
+    id_cur = 'aria-current="true"' if k == 'id' else ''
+    en_href = t['here'] if k == 'en' else t['other']
+    id_href = t['here'] if k == 'id' else t['other']
+    return f'''<!doctype html>
+<html lang="{t['lang']}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{t['title']} · The Candi Atlas</title>
+<meta name="description" content="{html.escape(t['desc'])}">
+<link rel="canonical" href="{BASE}{t['here']}">
+<link rel="alternate" hreflang="en" href="{BASE}/downloads/"><link rel="alternate" hreflang="id" href="{BASE}/id/downloads/">
+<meta property="og:title" content="{t['title']} · The Candi Atlas"><meta property="og:description" content="{html.escape(t['desc'])}">
+<meta property="og:image" content="{BASE}/downloads/cover-{k}.webp"><meta property="og:url" content="{BASE}{t['here']}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>{CSS}</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"></div>
+<div class="top wrap">
+  {brand.format(home=t['home'])}
+  <div class="tright"><a class="back" href="{t['home']}">{t['back']}</a>
+  <div class="lang" role="group" aria-label="Language / Bahasa"><a href="{en_href}" hreflang="en" lang="en" {en_cur}>{FLAG_EN}<span>EN</span><span class="sr">English</span></a><a href="{id_href}" hreflang="id" lang="id" {id_cur}>{FLAG_ID}<span>ID</span><span class="sr">Bahasa Indonesia</span></a></div></div>
+</div>
+<header class="hero"><div class="wrap hrow">
+  <div class="hcard"><h1>{t['title']}</h1><p>{t['lead']}</p><span class="free">{t['free']}</span></div>
+  <div class="kan"><div class="bubble">{t['bubble']}</div><img src="/kancil/hello.webp" alt="Si Kancil" width="600" height="825"></div>
+</div></header>
+<main class="wrap">
+  <h2>{t['h2']}</h2>
+  <div class="books">{cards}</div>
+  <div class="note"><b>{t['noteH']}</b>{t['note']}</div>
+</main>
+<footer class="wrap">{t['foot']}</footer>
+</body>
+</html>
+'''
+os.makedirs(os.path.join(DIST, 'downloads'), exist_ok=True)
+os.makedirs(os.path.join(DIST, 'id', 'downloads'), exist_ok=True)
+open(os.path.join(DIST, 'downloads', 'index.html'), 'w', encoding='utf-8').write(page('en'))
+open(os.path.join(DIST, 'id', 'downloads', 'index.html'), 'w', encoding='utf-8').write(page('id'))
+print('downloads pages written')

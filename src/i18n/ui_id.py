@@ -1,4 +1,9 @@
 HTML_PAIRS = [
+    ('<a class="mdl" href="/downloads/">Downloads</a>', '<a class="mdl" href="/id/downloads/">Unduhan</a>'),
+    ('<a class="ebk" href="/downloads/"><span class="ebnew">New</span><span>Free ebooks to download</span>', '<a class="ebk" href="/id/downloads/"><span class="ebnew">Baru</span><span>E-book gratis untuk diunduh</span>'),
+    ('<a href="/downloads/" class="fndl">', '<a href="/id/downloads/" class="fndl">'),
+    ('<span>Free ebooks</span>', '<span>E-book gratis</span>'),
+
 ('aria-label="View" hidden><button type="button" data-v="draw" aria-pressed="true">Drawing</button><button type="button" data-v="3d" aria-pressed="false">3D model</button>', 'aria-label="Tampilan" hidden><button type="button" data-v="draw" aria-pressed="true">Gambar</button><button type="button" data-v="3d" aria-pressed="false">Model 3D</button>'),
 ('>Watch them rise<', '>Lihat candi bermunculan<'),
 ('>Also drawn from: <', '>Juga dihimpun dari: <'),
