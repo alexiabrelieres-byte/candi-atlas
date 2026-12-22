@@ -6,6 +6,8 @@ HTML_PAIRS = [
     ('<a href="/downloads/" class="fndl">', '<a href="/id/downloads/" class="fndl">'),
     ('<span>Free ebooks</span>', '<span>E-book gratis</span>'),
     ('<a class="mtrip" href="/trip/" id="tripnav">', '<a class="mtrip" href="/id/trip/" id="tripnav">'),
+    ('<p class="fcreator"><a href="/about/">About the creator of this website →</a></p>', '<p class="fcreator"><a href="/id/about/">Tentang pembuat situs ini →</a></p>'),
+    ('<a href="/about/" class="fnabout">', '<a href="/id/about/" class="fnabout">'), ('<span>About the creator</span>', '<span>Tentang pembuat</span>'),
     ('<a href="/trip/" class="fntrip">', '<a href="/id/trip/" class="fntrip">'),
     ('<a class="tbtn" href="/#explore">← Find temples on the map</a><a class="tbtn" href="/#list">Browse the temple list</a>', '<a class="tbtn" href="/id/#explore">← Cari candi di peta</a><a class="tbtn" href="/id/#list">Lihat daftar candi</a>'),
 
