@@ -46,6 +46,7 @@ a{color:inherit}
 .kan img{width:100%;height:auto;display:block}
 @media(max-width:640px){.hrow{flex-direction:column;align-items:stretch}.kan{align-self:flex-end;width:170px}.hcard{margin-bottom:0}}
 main.wrap{padding-block:44px 60px}
+main h2.h2c{margin-top:44px}
 main h2{font-size:clamp(26px,4vw,34px);margin-bottom:20px}
 .books{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
 .book{background:var(--card);border:2px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);padding:20px;display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:start}
@@ -67,25 +68,31 @@ DLICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-widt
 
 T = {
  'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Back to the atlas',
-   lead='Free ebooks from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
+   lead='Free ebooks and colouring books from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
    free='Free for everyone', bubble='Education should be free for all!',
    h2='Ebooks', tagE='English edition', tagI='Indonesian edition',
    descE='An illustrated guide to the temples of Majapahit, with Si Kancil: kings and queens, the brick city of Trowulan, stories on the walls, mountain shrines, a timeline and eight detective tasks.',
    descI='The same book in Bahasa Indonesia, with Indonesian maps and comic panels.',
    meta='45 pages · PDF · {mb} MB', dl='Download free PDF',
+   h2c='Colouring books', tagCE='English edition', tagCI='Indonesian edition',
+   descCE='20 pictures to colour, from Borobudur and Prambanan to Sriwijaya and the brick city of Majapahit, with a short story in the corner of every page. Print it on A4.',
+   descCI='The same colouring book in Bahasa Indonesia.', metaC='22 pages · A4 PDF to print · {mb} MB',
    noteH='Free, and free to share', note='You may copy, print and share these books, unchanged and with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC-ND 4.0. Please do not sell them, in print or as files. Picture credits are inside each book.',
    foot='The Candi Atlas · made by Alexia Brelière-Sulistyono · <a href="/">thecandiatlas.org</a>',
-   desc='Free ebooks from The Candi Atlas to download: Temples of Majapahit in English and Candi-Candi Majapahit in Indonesian.'),
+   desc='Free ebooks and colouring books from The Candi Atlas to download, in English and Indonesian.'),
  'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Kembali ke atlas',
-   lead='E-book gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
+   lead='E-book dan buku mewarnai gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
    free='Gratis untuk semua', bubble='Pendidikan harus gratis untuk semua!',
    h2='E-book', tagE='Edisi bahasa Inggris', tagI='Edisi bahasa Indonesia',
    descE='Panduan bergambar candi-candi Majapahit bersama Si Kancil, dalam bahasa Inggris.',
    descI='Panduan bergambar candi-candi Majapahit bersama Si Kancil: raja dan ratu, kota bata Trowulan, kisah di dinding candi, candi di gunung, lini masa, dan delapan tugas detektif.',
    meta='45 halaman · PDF · {mb} MB', dl='Unduh PDF gratis',
+   h2c='Buku mewarnai', tagCE='Edisi bahasa Inggris', tagCI='Edisi bahasa Indonesia',
+   descCE='Buku mewarnai yang sama dalam bahasa Inggris.',
+   descCI='20 gambar untuk diwarnai, dari Borobudur dan Prambanan sampai Sriwijaya dan kota bata Majapahit, dengan cerita singkat di sudut setiap halaman. Cetak di kertas A4.', metaC='22 halaman · PDF A4 untuk dicetak · {mb} MB',
    noteH='Gratis, dan boleh dibagikan', note='Kamu boleh menyalin, mencetak, dan membagikan buku-buku ini tanpa diubah dan dengan menyebut The Candi Atlas, di bawah lisensi Creative Commons CC BY-NC-ND 4.0. Mohon jangan dijual, baik cetak maupun berkas. Kredit gambar ada di dalam setiap buku.',
    foot='The Candi Atlas · dibuat oleh Alexia Brelière-Sulistyono · <a href="/id/">thecandiatlas.org</a>',
-   desc='E-book gratis dari The Candi Atlas untuk diunduh: Candi-Candi Majapahit dalam bahasa Indonesia dan Temples of Majapahit dalam bahasa Inggris.'),
+   desc='E-book dan buku mewarnai gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
 def mb(f): return f'{os.path.getsize(os.path.join(DIST, "downloads", f))/1e6:.0f}'
 def page(k):
@@ -93,6 +100,15 @@ def page(k):
     bookE = ('/downloads/Temples-of-Majapahit.pdf', '/downloads/cover-en.webp', 'Temples of Majapahit', t['tagE'], t['descE'], mb('Temples-of-Majapahit.pdf'), 'en')
     bookI = ('/downloads/Candi-Candi-Majapahit.pdf', '/downloads/cover-id.webp', 'Candi-Candi Majapahit', t['tagI'], t['descI'], mb('Candi-Candi-Majapahit.pdf'), 'id')
     books = [bookE, bookI] if k == 'en' else [bookI, bookE]
+    cE = ('/downloads/Colour-the-Temples-of-Indonesia.pdf', '/downloads/colouring-cover-en.webp', 'Colour the Temples of Indonesia', t['tagCE'], t['descCE'], mb('Colour-the-Temples-of-Indonesia.pdf'), 'en')
+    cI = ('/downloads/Mewarnai-Candi-Candi-Indonesia.pdf', '/downloads/colouring-cover-id.webp', 'Mewarnai Candi-Candi Indonesia', t['tagCI'], t['descCI'], mb('Mewarnai-Candi-Candi-Indonesia.pdf'), 'id')
+    cbooks = [cE, cI] if k == 'en' else [cI, cE]
+    mk = lambda bs, meta: ''.join(
+        f'<article class="book"><img src="{cv}" alt="" width="596" height="843" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
+        f'<span class="tag">{tg}</span><p>{ds}</p><p class="meta">{meta.format(mb=m)}</p>'
+        f'<a class="dl" href="{pdf}" download>{DLICON}{t["dl"]}</a></div></article>'
+        for pdf, cv, ttl, tg, ds, m, bl in bs)
+    ccards = mk(cbooks, t['metaC'])
     cards = ''.join(
         f'<article class="book"><img src="{cv}" alt="" width="596" height="843" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
         f'<span class="tag">{tg}</span><p>{ds}</p><p class="meta">{t["meta"].format(mb=m)}</p>'
@@ -130,6 +146,8 @@ def page(k):
 <main class="wrap">
   <h2>{t['h2']}</h2>
   <div class="books">{cards}</div>
+  <h2 class="h2c">{t['h2c']}</h2>
+  <div class="books">{ccards}</div>
   <div class="note"><b>{t['noteH']}</b>{t['note']}</div>
 </main>
 <footer class="wrap">{t['foot']}</footer>
