@@ -10,7 +10,7 @@ export default async () => {
   const live = all
     .filter((e): e is Entry => !!e && e.status === "live")
     .map((e) => ({ id: e.id, temple: e.temple, name: e.name, visited: e.visited, comment: e.comment, photos: e.photos, created: e.created }));
-  return json(live, 200, { "cache-control": "public, max-age=0, must-revalidate", "netlify-cdn-cache-control": "public, s-maxage=30, stale-while-revalidate=60" });
+  return json(live, 200, { "cache-control": "public, max-age=0, must-revalidate", "netlify-cdn-cache-control": "public, s-maxage=10, stale-while-revalidate=30" });
 };
 
 export const config: Config = { path: "/api/visits/list", method: "GET" };

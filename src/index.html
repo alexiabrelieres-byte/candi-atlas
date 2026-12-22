@@ -1540,8 +1540,8 @@ const LANG=document.documentElement.lang||"en";
 function visRender(t){const v=VISITS[t.n]||[];$("vish").textContent=SV.h;$("vshare").textContent=SV.btn;
  $("vgal").innerHTML=v.length?v.map(x=>(x.p||[]).map((u,pi)=>`<figure><button type="button" class="vph" data-u="${esc(u)}" data-c="${esc(x.n)}" data-id="${esc(x.id||"")}" data-i="${pi}" data-t="${esc(t.n)}" aria-label="${esc(tr(t.n))}, ${esc(x.n)}"><img src="${esc(u)}" alt="" loading="lazy" draggable="false"></button><figcaption>${esc(x.n)}${x.d&&!x.c?" · "+esc(x.d):""}</figcaption></figure>`).join("")+(x.c?`<p class="vq">“${esc(x.c)}”<b>${esc(x.n)}${x.d?" · "+esc(x.d):""}</b></p>`:"")).join(""):`<div class="vempty kanv">${KAN.v}<p>${SV.empty}</p></div>`}
 function visMonth(v){if(!/^\d{4}-\d{2}$/.test(v||""))return "";try{return new Intl.DateTimeFormat(LANG==="id"?"id-ID":"en-GB",{month:"long",year:"numeric"}).format(new Date(v+"-15"))}catch(e){return v}}
-const VSTATIC=JSON.parse(JSON.stringify(VISITS));
-async function visLoad(){try{const r=await fetch("/api/visits/list",{cache:"no-store"});if(!r.ok)return;const list=await r.json();
+const VSTATIC=JSON.parse(JSON.stringify(VISITS));const VLOCAL=[];
+async function visLoad(){try{const r=await fetch("/api/visits/list",{cache:"no-store"});if(!r.ok)return;const list=await r.json();for(const e of VLOCAL)if(!list.some(x=>x.id===e.id))list.unshift(e);list.sort((a,b)=>a.id<b.id?1:-1);
  for(const k of Object.keys(VISITS))delete VISITS[k];for(const [k,v] of Object.entries(VSTATIC))VISITS[k]=v.slice();
  for(const e of list.slice().reverse()){const x={id:e.id,n:e.name,d:visMonth(e.visited),c:e.comment||"",p:Array.from({length:e.photos},(_,i)=>`/api/visits/photo/${e.id}/${i}`),a:e.created};(VISITS[e.temple]=VISITS[e.temple]||[]).unshift(x)}
  latestRender();if(cur3d&&$("ov").classList.contains("open"))visRender(cur3d)}catch(e){}}
@@ -1565,7 +1565,7 @@ $("lpriv").onclick=()=>prOpen();$("lgal").addEventListener("click",e=>{const b=e
    const body={id:lbCur.id||"",photo:+(lbCur.i||0),reason:b.querySelector("input:checked").value,note:$("lrnote").value,temple:lbCur.t||"",src:lbCur.u};
    try{const r=await fetch("/api/visits/report",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)});if(!r.ok)throw 0;
     b.innerHTML=`<h3>${LR.okH}</h3><p>${lbCur.id?LR.ok:LR.ok2}</p><div class="row"><span></span><button type="button" class="send" id="lrdone">${LR.close}</button></div>`;$("lrdone").onclick=lbClose;$("lrdone").focus();
-    if(lbCur.id)visLoad()}catch(x){bt.disabled=false;$("lrerr").textContent=LR.fail}}};
+    if(lbCur.id){const k=VLOCAL.findIndex(e=>e.id===lbCur.id);if(k>=0)VLOCAL.splice(k,1);for(const arr of Object.values(VISITS)){const q=arr.findIndex(x=>x.id===lbCur.id);if(q>=0)arr.splice(q,1)}latestRender();if(cur3d)visRender(cur3d)}}catch(x){bt.disabled=false;$("lrerr").textContent=LR.fail}}};
  addEventListener("keydown",e=>{if(e.key==="Escape"&&!lb.hidden){lbClose();e.stopImmediatePropagation()}},true);
  document.addEventListener("contextmenu",e=>{if(e.target.closest(".vgal,.lgal,.lbx"))e.preventDefault()});
  document.addEventListener("dragstart",e=>{if(e.target.closest(".vgal,.lgal,.lbx"))e.preventDefault()});
@@ -1594,7 +1594,7 @@ async function shSend(e){e.preventDefault();const f=$("shf"),er=$("sherr"),bt=$(
  bt.disabled=true;bt.textContent=SV.sending;const fd=new FormData();fd.append("bot-field",f.querySelector('[name=bot-field]').value);
  fd.append("temple",shT.n);fd.append("lang",LANG);fd.append("name",n);fd.append("visited",$("sh_d").value);fd.append("comment",c);fd.append("consent","yes");
  try{for(let i=0;i<ph.length;i++)fd.append("photo"+(i+1),await clean(ph[i]))}catch(x){bt.disabled=false;bt.textContent=SV.send;return er.textContent=SV.bigFile}
- try{const r=await fetch("/api/visits",{method:"POST",body:fd});if(!r.ok)throw 0;visLoad();$("shin").innerHTML=`<div class="kanok">${KAN.w}</div><h2 id="shh">${SV.okH}</h2><p class="ok">${SV.ok}</p><div class="row"><span></span><button type="button" class="send" id="shdone">${SV.close}</button></div>`;$("shdone").onclick=shClose;$("shdone").focus()}
+ try{const r=await fetch("/api/visits",{method:"POST",body:fd});if(!r.ok)throw 0;const j=await r.json().catch(()=>({}));if(j.id){VLOCAL.push({id:j.id,temple:shT.n,name:n,visited:$("sh_d").value,comment:c,photos:ph.length,created:new Date().toISOString()})}visLoad();$("shin").innerHTML=`<div class="kanok">${KAN.w}</div><h2 id="shh">${SV.okH}</h2><p class="ok">${SV.ok}</p><div class="row"><span></span><button type="button" class="send" id="shdone">${SV.close}</button></div>`;$("shdone").onclick=shClose;$("shdone").focus()}
  catch(x){bt.disabled=false;bt.textContent=SV.send;er.textContent=SV.fail}}
 let prLast=null;
 function prOpen(){prLast=document.activeElement;$("prin").innerHTML=`<h2 id="prh">${SV.prH}</h2><div class="pr">${SV.pr.map(([a,b])=>`<h3>${a}</h3><p>${b}</p>`).join("")}</div>`;$("prov").hidden=false;$("prx").focus()}
