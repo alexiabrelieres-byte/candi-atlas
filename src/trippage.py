@@ -33,9 +33,8 @@ def one(k):
     R(re.compile(r'<button type="button" data-go="([a-z]+)"(?: aria-current="true")?>([^<]*)</button>'), rf'<a class="mhome" href="{t["home"]}#\1">\2</a>', None)
     R(f'<a class="mtrip" href="{t["here"]}" id="tripnav">', f'<a class="mtrip" href="{t["here"]}" id="tripnav" aria-current="true">')
     # in-page links in the HTML (not the script) go to the atlas page
-    head, sep, rest = s.partition('<script')
-    head = re.sub(r'href="#([a-z][\w-]*)"', rf'href="{t["home"]}#\1"', head)
-    s = head + sep + rest
+    parts = re.split(r'(<script\b.*?</script>)', s, flags=re.S)
+    s = ''.join(x if x.startswith('<script') else re.sub(r'href="#([a-z][\w-]*)"', rf'href="{t["home"]}#\1"', x) for x in parts)
     os.makedirs(os.path.dirname(os.path.join(DIST, t['out'])), exist_ok=True)
     open(os.path.join(DIST, t['out']), 'w', encoding='utf-8').write(s)
 for k in T: one(k)
