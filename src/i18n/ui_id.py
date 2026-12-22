@@ -1,4 +1,6 @@
 HTML_PAIRS = [
+    ('<a class="kbub" href="/downloads/">Check out the free e‑books at the Downloadables page!</a>', '<a class="kbub" href="/id/downloads/">Lihat e‑book gratis di halaman Unduhan!</a>'),
+
     ('<a class="mdl" href="/downloads/">Downloads</a>', '<a class="mdl" href="/id/downloads/">Unduhan</a>'),
     ('<a class="ebk" href="/downloads/"><span class="ebnew">New</span><span>Free ebooks to download</span>', '<a class="ebk" href="/id/downloads/"><span class="ebnew">Baru</span><span>E-book gratis untuk diunduh</span>'),
     ('<a href="/downloads/" class="fndl">', '<a href="/id/downloads/" class="fndl">'),
