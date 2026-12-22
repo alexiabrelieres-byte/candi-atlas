@@ -5,6 +5,9 @@ HTML_PAIRS = [
     ('<a class="ebk" href="/downloads/"><span class="ebnew">New</span><span>Free ebooks to download</span>', '<a class="ebk" href="/id/downloads/"><span class="ebnew">Baru</span><span>E-book gratis untuk diunduh</span>'),
     ('<a href="/downloads/" class="fndl">', '<a href="/id/downloads/" class="fndl">'),
     ('<span>Free ebooks</span>', '<span>E-book gratis</span>'),
+    ('<a class="mtrip" href="/trip/" id="tripnav">', '<a class="mtrip" href="/id/trip/" id="tripnav">'),
+    ('<a href="/trip/" class="fntrip">', '<a href="/id/trip/" class="fntrip">'),
+    ('<a class="tbtn" href="/#explore">← Find temples on the map</a><a class="tbtn" href="/#list">Browse the temple list</a>', '<a class="tbtn" href="/id/#explore">← Cari candi di peta</a><a class="tbtn" href="/id/#list">Lihat daftar candi</a>'),
 
 ('aria-label="View" hidden><button type="button" data-v="draw" aria-pressed="true">Drawing</button><button type="button" data-v="3d" aria-pressed="false">3D model</button>', 'aria-label="Tampilan" hidden><button type="button" data-v="draw" aria-pressed="true">Gambar</button><button type="button" data-v="3d" aria-pressed="false">Model 3D</button>'),
 ('>Watch them rise<', '>Lihat candi bermunculan<'),

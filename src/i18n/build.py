@@ -123,7 +123,11 @@ open(DIST + '/sitemap.xml', 'w').write(
     f'<url><loc>{BASE}/</loc><lastmod>{today}</lastmod>{alt}</url>\n'
     f'<url><loc>{BASE}/id/</loc><lastmod>{today}</lastmod>{alt}</url>\n'
     f'<url><loc>{BASE}/downloads/</loc><lastmod>{today}</lastmod></url>\n'
-    f'<url><loc>{BASE}/id/downloads/</loc><lastmod>{today}</lastmod></url>\n</urlset>\n')
+    f'<url><loc>{BASE}/id/downloads/</loc><lastmod>{today}</lastmod></url>\n'
+    f'<url><loc>{BASE}/trip/</loc><lastmod>{today}</lastmod></url>\n'
+    f'<url><loc>{BASE}/id/trip/</loc><lastmod>{today}</lastmod></url>\n</urlset>\n')
 open(DIST + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
 print('built', len(en), len(idv), 'BASE', BASE)
 exec(open(os.path.join(HERE, '..', 'downloads.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'downloads.py')})
+
+exec(open(os.path.join(HERE, '..', 'trippage.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'trippage.py')})
