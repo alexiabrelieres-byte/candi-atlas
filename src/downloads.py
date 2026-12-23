@@ -72,7 +72,7 @@ DLICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-widt
 
 T = {
  'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Back to the atlas',
-   lead='Free ebooks, colouring books and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
+   lead='Free ebooks, colouring books, word cards and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
    free='Free for everyone', bubble='Knowledge should be free for all!',
    h2='Ebooks', tagE='English edition', tagI='Indonesian edition',
    descE='An illustrated guide to the temples of Majapahit, with Si Kancil: kings and queens, the brick city of Trowulan, stories on the walls, mountain shrines, a timeline and eight detective tasks.',
@@ -83,14 +83,17 @@ T = {
    h2c='Colouring books', tagCE='English edition', tagCI='Indonesian edition',
    descCE='20 pictures to colour, from Borobudur and Prambanan to Sriwijaya and the brick city of Majapahit, with a short story in the corner of every page. Print it on A4.',
    descCI='The same colouring book in Bahasa Indonesia.', metaC='22 pages · A4 PDF to print · {mb} MB',
+   h2k='Word cards', tagKE='English edition', tagKI='Indonesian edition',
+   descKE='24 picture cards of candi words, from kala and makara to stupa, prasasti and anastylosis. A picture and the word on the front; the meaning and a fun fact on the back.',
+   descKI='The same word cards in Bahasa Indonesia.', metaK='3 A4 sheets, 8 cards each · print double-sided, flip on the short edge, then cut · {mb} MB',
    h2m='Maps', tagME='English and Indonesian labels', tagMI='Indonesian edition',
    descME='All 122 temples on one accurate map of Indonesia, with close-ups of Central Java, East Java and Bali, a legend and a numbered list of sites. Print it for a wall or a classroom.',
    descMI='The same map, with every label in Bahasa Indonesia.', metaM='1 page · PDF to print · A3 or A4 (A3 is easier to read)', a3='A3', a4='A4',
    noteH='Free, and free to share', note='You may copy, print and share these books and maps, unchanged and with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC-ND 4.0. Please do not sell them, in print or as files. Picture credits are inside each book.',
    foot='The Candi Atlas · made by Alexia Brelière-Sulistyono · <a href="/">thecandiatlas.org</a>',
-   desc='Free ebooks, colouring books and maps from The Candi Atlas to download, in English and Indonesian.'),
+   desc='Free ebooks, colouring books, word cards and maps from The Candi Atlas to download, in English and Indonesian.'),
  'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Kembali ke atlas',
-   lead='E-book, buku mewarnai, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
+   lead='E-book, buku mewarnai, kartu kata, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
    free='Gratis untuk semua', bubble='Pengetahuan harus gratis untuk semua!',
    h2='E-book', tagE='Edisi bahasa Inggris', tagI='Edisi bahasa Indonesia',
    descE='Panduan bergambar candi-candi Majapahit bersama Si Kancil, dalam bahasa Inggris.',
@@ -101,12 +104,15 @@ T = {
    h2c='Buku mewarnai', tagCE='Edisi bahasa Inggris', tagCI='Edisi bahasa Indonesia',
    descCE='Buku mewarnai yang sama dalam bahasa Inggris.',
    descCI='20 gambar untuk diwarnai, dari Borobudur dan Prambanan sampai Sriwijaya dan kota bata Majapahit, dengan cerita singkat di sudut setiap halaman. Cetak di kertas A4.', metaC='22 halaman · PDF A4 untuk dicetak · {mb} MB',
+   h2k='Kartu kata', tagKE='Edisi bahasa Inggris', tagKI='Edisi bahasa Indonesia',
+   descKE='Kartu kata yang sama dalam bahasa Inggris.',
+   descKI='24 kartu bergambar berisi kata-kata seputar candi, dari kala dan makara sampai stupa, prasasti, dan anastilosis. Di depan ada gambar dan katanya; di belakang ada artinya dan satu fakta menarik.', metaK='3 lembar A4, masing-masing 8 kartu · cetak bolak-balik (balik di sisi pendek), lalu gunting · {mb} MB',
    h2m='Peta', tagME='Label bahasa Inggris dan Indonesia', tagMI='Edisi bahasa Indonesia',
    descME='Peta yang sama, dengan label dalam bahasa Inggris dan Indonesia.',
    descMI='Semua 122 candi dalam satu peta Indonesia yang akurat, dengan peta kecil Jawa Tengah, Jawa Timur, dan Bali, keterangan, serta daftar situs bernomor. Cetak untuk dinding atau kelas.', metaM='1 halaman · PDF untuk dicetak · A3 atau A4 (A3 lebih mudah dibaca)', a3='A3', a4='A4',
    noteH='Gratis, dan boleh dibagikan', note='Kamu boleh menyalin, mencetak, dan membagikan buku dan peta ini tanpa diubah dan dengan menyebut The Candi Atlas, di bawah lisensi Creative Commons CC BY-NC-ND 4.0. Mohon jangan dijual, baik cetak maupun berkas. Kredit gambar ada di dalam setiap buku.',
    foot='The Candi Atlas · dibuat oleh Alexia Brelière-Sulistyono · <a href="/id/">thecandiatlas.org</a>',
-   desc='E-book, buku mewarnai, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
+   desc='E-book, buku mewarnai, kartu kata, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
 def mb(f): return f'{os.path.getsize(os.path.join(DIST, "downloads", f))/1e6:.0f}'
 def page(k):
@@ -126,6 +132,13 @@ def page(k):
         f'<a class="dl" href="{pdf}" download>{DLICON}{t["dl"]}</a></div></article>'
         for pdf, cv, ttl, tg, ds, m, bl in bs)
     ccards = mk(cbooks, t['metaC'])
+    kE = ('/downloads/Candi-Word-Cards.pdf', '/downloads/cards-thumb-en.webp', 'Candi Word Cards', t['tagKE'], t['descKE'], mb('Candi-Word-Cards.pdf'), 'en')
+    kI = ('/downloads/Kartu-Kata-Candi.pdf', '/downloads/cards-thumb-id.webp', 'Kartu Kata Candi', t['tagKI'], t['descKI'], mb('Kartu-Kata-Candi.pdf'), 'id')
+    kcards = ''.join(
+        f'<article class="book map"><img src="{cv}" alt="" width="900" height="636" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
+        f'<span class="tag">{tg}</span><p>{ds}</p><p class="meta">{t["metaK"].format(mb=m)}</p>'
+        f'<a class="dl" href="{pdf}" download>{DLICON}{t["dl"]}</a></div></article>'
+        for pdf, cv, ttl, tg, ds, m, bl in ([kE, kI] if k == 'en' else [kI, kE]))
     mE = ('Ancient-Temples-of-Indonesia-map', '/downloads/map-thumb-en.webp', 'Ancient Temples of Indonesia', t['tagME'], t['descME'], 'en')
     mI = ('Peta-Candi-Candi-Kuno-Indonesia', '/downloads/map-thumb-id.webp', 'Peta Candi-Candi Kuno Indonesia', t['tagMI'], t['descMI'], 'id')
     maps = [mE, mI] if k == 'en' else [mI, mE]
@@ -176,6 +189,8 @@ def page(k):
   <div class="books" style="margin-top:22px">{cards2}</div>
   <h2 class="h2c">{t['h2c']}</h2>
   <div class="books">{ccards}</div>
+  <h2 class="h2c">{t['h2k']}</h2>
+  <div class="books maps">{kcards}</div>
   <h2 class="h2c">{t['h2m']}</h2>
   <div class="books maps">{mcards}</div>
   <div class="note"><b>{t['noteH']}</b>{t['note']}</div>
