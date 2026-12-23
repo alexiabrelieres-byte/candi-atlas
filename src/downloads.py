@@ -73,7 +73,7 @@ DLICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-widt
 T = {
  'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Back to the atlas',
    lead='Free ebooks, colouring books and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
-   free='Free for everyone', bubble='Education should be free for all!',
+   free='Free for everyone', bubble='Knowledge should be free for all!',
    h2='Ebooks', tagE='English edition', tagI='Indonesian edition',
    descE='An illustrated guide to the temples of Majapahit, with Si Kancil: kings and queens, the brick city of Trowulan, stories on the walls, mountain shrines, a timeline and eight detective tasks.',
    descI='The same book in Bahasa Indonesia, with Indonesian maps and comic panels.',
@@ -91,7 +91,7 @@ T = {
    desc='Free ebooks, colouring books and maps from The Candi Atlas to download, in English and Indonesian.'),
  'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Kembali ke atlas',
    lead='E-book, buku mewarnai, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
-   free='Gratis untuk semua', bubble='Pendidikan harus gratis untuk semua!',
+   free='Gratis untuk semua', bubble='Pengetahuan harus gratis untuk semua!',
    h2='E-book', tagE='Edisi bahasa Inggris', tagI='Edisi bahasa Indonesia',
    descE='Panduan bergambar candi-candi Majapahit bersama Si Kancil, dalam bahasa Inggris.',
    descI='Panduan bergambar candi-candi Majapahit bersama Si Kancil: raja dan ratu, kota bata Trowulan, kisah di dinding candi, candi di gunung, lini masa, dan delapan tugas detektif.',
