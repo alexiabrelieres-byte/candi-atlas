@@ -49,6 +49,10 @@ a{color:inherit}
 @media(max-width:640px){.hrow{flex-direction:column;align-items:stretch}.kan{align-self:flex-end;width:170px}.hcard{margin-bottom:0}}
 main.wrap{padding-block:44px 60px}
 main h2.h2c{margin-top:44px}
+.books.maps{grid-template-columns:1fr}
+.book.map{grid-template-columns:minmax(240px,380px) 1fr}
+@media(max-width:620px){.book.map{grid-template-columns:1fr}.book.map img{max-width:100%}}
+.dls{display:flex;flex-wrap:wrap;gap:10px}
 main h2{font-size:clamp(26px,4vw,34px);margin-bottom:20px}
 .books{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
 .book{background:var(--card);border:2px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);padding:20px;display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:start}
