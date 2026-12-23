@@ -78,6 +78,8 @@ T = {
    descE='An illustrated guide to the temples of Majapahit, with Si Kancil: kings and queens, the brick city of Trowulan, stories on the walls, mountain shrines, a timeline and eight detective tasks.',
    descI='The same book in Bahasa Indonesia, with Indonesian maps and comic panels.',
    meta='45 pages · PDF · {mb} MB', dl='Download free PDF',
+   desc2E='How were the temples built? Volcanic stone, fired brick, joints that lock without glue, and the people behind the stones, with Si Kancil, myth-busters and thirteen things to try.',
+   desc2I='The same book in Bahasa Indonesia.', meta2='52 pages · PDF · {mb} MB',
    h2c='Colouring books', tagCE='English edition', tagCI='Indonesian edition',
    descCE='20 pictures to colour, from Borobudur and Prambanan to Sriwijaya and the brick city of Majapahit, with a short story in the corner of every page. Print it on A4.',
    descCI='The same colouring book in Bahasa Indonesia.', metaC='22 pages · A4 PDF to print · {mb} MB',
@@ -94,6 +96,8 @@ T = {
    descE='Panduan bergambar candi-candi Majapahit bersama Si Kancil, dalam bahasa Inggris.',
    descI='Panduan bergambar candi-candi Majapahit bersama Si Kancil: raja dan ratu, kota bata Trowulan, kisah di dinding candi, candi di gunung, lini masa, dan delapan tugas detektif.',
    meta='45 halaman · PDF · {mb} MB', dl='Unduh PDF gratis',
+   desc2E='Buku yang sama dalam bahasa Inggris.',
+   desc2I='Bagaimana candi dibangun? Batu gunung berapi, bata merah, sambungan batu tanpa perekat, dan orang-orang di baliknya, bersama Si Kancil, lengkap dengan mitos atau fakta dan tiga belas kegiatan seru.', meta2='52 halaman · PDF · {mb} MB',
    h2c='Buku mewarnai', tagCE='Edisi bahasa Inggris', tagCI='Edisi bahasa Indonesia',
    descCE='Buku mewarnai yang sama dalam bahasa Inggris.',
    descCI='20 gambar untuk diwarnai, dari Borobudur dan Prambanan sampai Sriwijaya dan kota bata Majapahit, dengan cerita singkat di sudut setiap halaman. Cetak di kertas A4.', metaC='22 halaman · PDF A4 untuk dicetak · {mb} MB',
@@ -110,6 +114,9 @@ def page(k):
     bookE = ('/downloads/Temples-of-Majapahit.pdf', '/downloads/cover-en.webp', 'Temples of Majapahit', t['tagE'], t['descE'], mb('Temples-of-Majapahit.pdf'), 'en')
     bookI = ('/downloads/Candi-Candi-Majapahit.pdf', '/downloads/cover-id.webp', 'Candi-Candi Majapahit', t['tagI'], t['descI'], mb('Candi-Candi-Majapahit.pdf'), 'id')
     books = [bookE, bookI] if k == 'en' else [bookI, bookE]
+    b2E = ('/downloads/How-the-Temples-Were-Built.pdf', '/downloads/cover2-en.webp', 'How the Temples Were Built', t['tagE'], t['desc2E'], mb('How-the-Temples-Were-Built.pdf'), 'en')
+    b2I = ('/downloads/Bagaimana-Candi-Dibangun.pdf', '/downloads/cover2-id.webp', 'Bagaimana Candi Dibangun', t['tagI'], t['desc2I'], mb('Bagaimana-Candi-Dibangun.pdf'), 'id')
+    books2 = [b2E, b2I] if k == 'en' else [b2I, b2E]
     cE = ('/downloads/Colour-the-Temples-of-Indonesia.pdf', '/downloads/colouring-cover-en.webp', 'Colour the Temples of Indonesia', t['tagCE'], t['descCE'], mb('Colour-the-Temples-of-Indonesia.pdf'), 'en')
     cI = ('/downloads/Mewarnai-Candi-Candi-Indonesia.pdf', '/downloads/colouring-cover-id.webp', 'Mewarnai Candi-Candi Indonesia', t['tagCI'], t['descCI'], mb('Mewarnai-Candi-Candi-Indonesia.pdf'), 'id')
     cbooks = [cE, cI] if k == 'en' else [cI, cE]
@@ -133,6 +140,7 @@ def page(k):
         f'<span class="tag">{tg}</span><p>{ds}</p><p class="meta">{t["meta"].format(mb=m)}</p>'
         f'<a class="dl" href="{pdf}" download>{DLICON}{t["dl"]}</a></div></article>'
         for pdf, cv, ttl, tg, ds, m, bl in books)
+    cards2 = mk(books2, t['meta2'])
     en_cur = 'aria-current="true"' if k == 'en' else ''
     id_cur = 'aria-current="true"' if k == 'id' else ''
     en_href = t['here'] if k == 'en' else t['other']
@@ -165,6 +173,7 @@ def page(k):
 <main class="wrap">
   <h2>{t['h2']}</h2>
   <div class="books">{cards}</div>
+  <div class="books" style="margin-top:22px">{cards2}</div>
   <h2 class="h2c">{t['h2c']}</h2>
   <div class="books">{ccards}</div>
   <h2 class="h2c">{t['h2m']}</h2>
