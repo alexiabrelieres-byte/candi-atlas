@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinau Aksara</title>
+<meta name="claude:search" content="An interactive course for learning to read and write Javanese script (hanacaraka, aksara Jawa), with a later track for Kawi. Learners read the story behind the alphabet, explore the 20 base letters with sound, trace each letter by hand on a canvas and take a quiz. The site switches between English and Indonesian with flag buttons, and offers printable A4 workbooks in both languages. Coral, cream, sage and dusk-purple colours with a kawung batik band, bold outlined cards and folder-tab navigation, like a heritage museum workbook.">
+<meta name="description" content="Learn to read and write Javanese script (hanacaraka, aksara Jawa) and Kawi, step by step, with interactive lessons, tracing practice, quizzes and free printable workbooks. In English and Indonesian. Part of The Candi Atlas.">
+<link rel="canonical" href="https://thecandiatlas.org/sinauaksara/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="The Candi Atlas">
+<meta property="og:title" content="Sinau Aksara · Learn Javanese script · The Candi Atlas">
+<meta property="og:description" content="Interactive lessons for reading and writing carakan and Kawi, with free printable workbooks, in English and Indonesian.">
+<meta property="og:url" content="https://thecandiatlas.org/sinauaksara/"><meta property="og:image" content="https://thecandiatlas.org/thumbnail.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Javanese:wght@400;700&family=Noto+Sans+Kawi:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#E6EBE0,#24212b);--card:light-dark(#fbfbf5,#302c39);--ink:light-dark(#2b2833,#E6EBE0);--soft:light-dark(#5D576B,#c9c4d4);--line:light-dark(#d3d9cc,#45404f);--coral:#ED6A5A;--cream:#F4F1BB;--sage:#9BC1BC;--dusk:#5D576B;--jv:"Noto Sans Javanese",serif;--kwf:"Noto Sans Kawi",serif;
+--kawung:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Crect width='40' height='40' fill='%23F4F1BB'/%3E%3Cg fill='%23ED6A5A'%3E%3Cellipse cx='11' cy='11' rx='4.5' ry='9' transform='rotate(-45 11 11)'/%3E%3Cellipse cx='29' cy='11' rx='4.5' ry='9' transform='rotate(45 29 11)'/%3E%3Cellipse cx='11' cy='29' rx='4.5' ry='9' transform='rotate(45 11 29)'/%3E%3Cellipse cx='29' cy='29' rx='4.5' ry='9' transform='rotate(-45 29 29)'/%3E%3C/g%3E%3Cg fill='%235D576B'%3E%3Ccircle cx='20' cy='20' r='2'/%3E%3Ccircle cx='0' cy='0' r='2.5'/%3E%3Ccircle cx='40' cy='0' r='2.5'/%3E%3Ccircle cx='0' cy='40' r='2.5'/%3E%3Ccircle cx='40' cy='40' r='2.5'/%3E%3C/g%3E%3C/svg%3E");
+--kawung2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Crect width='40' height='40' fill='%235D576B'/%3E%3Cg fill='%239BC1BC'%3E%3Cellipse cx='11' cy='11' rx='4.5' ry='9' transform='rotate(-45 11 11)'/%3E%3Cellipse cx='29' cy='11' rx='4.5' ry='9' transform='rotate(45 29 11)'/%3E%3Cellipse cx='11' cy='29' rx='4.5' ry='9' transform='rotate(45 11 29)'/%3E%3Cellipse cx='29' cy='29' rx='4.5' ry='9' transform='rotate(-45 29 29)'/%3E%3C/g%3E%3Cg fill='%23F4F1BB'%3E%3Ccircle cx='20' cy='20' r='2'/%3E%3Ccircle cx='0' cy='0' r='2.5'/%3E%3Ccircle cx='40' cy='0' r='2.5'/%3E%3Ccircle cx='0' cy='40' r='2.5'/%3E%3Ccircle cx='40' cy='40' r='2.5'/%3E%3C/g%3E%3C/svg%3E")}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:700}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:12px;box-shadow:4px 4px 0 var(--ink)}
+.btn{min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:10px;background:var(--card);box-shadow:3px 3px 0 var(--ink);font-weight:700}
+.btn:disabled{opacity:.55;box-shadow:none;cursor:default;font-weight:600;font-size:14px}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+a.btn{color:var(--ink);text-decoration:none;display:inline-flex;align-items:center}
+.btn.hot{background:var(--coral);color:#2b2833}
+.jv{font-family:var(--jv);line-height:1.6}
+.kw{font-family:var(--kwf);line-height:1.7}
+.view{display:none;padding:28px 0 56px}.view.on{display:block}
+.lede{color:var(--soft);max-width:62ch;margin:10px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.band{height:18px;background:var(--kawung) 0 0/36px 36px}
+.top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;padding-top:18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;padding-bottom:10px}
+.brand b{font-size:22px;letter-spacing:-.01em}
+.brand .jv{font-size:26px;color:var(--coral);line-height:1}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 14px 8px;border:2px solid var(--ink);border-bottom:0;border-radius:10px 10px 0 0;background:var(--sage);color:#2b2833;text-decoration:none;font-weight:700;font-size:15px}
+nav a[aria-current=page]{background:var(--card);color:var(--ink)}
+.rule{border-top:2px solid var(--ink)}
+.top .brand{order:1}.top nav{order:2}.lang{order:3;display:flex;gap:6px;padding-bottom:10px}
+.lang button{width:44px;height:36px;padding:4px;border:2px solid var(--ink);border-radius:8px;background:var(--card);display:flex;align-items:center;justify-content:center;opacity:.55}
+.lang button svg{width:30px;height:20px;display:block;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.lang button[aria-pressed=true]{opacity:1;box-shadow:2px 2px 0 var(--ink)}
+@media(max-width:760px){.top .brand{flex:1}.lang{order:2}.top nav{order:3;width:100%}}
+</style>
+<div class="band" aria-hidden="true"></div>
+<style>.crumb{padding-top:10px;font-size:14px;font-weight:700}.crumb a{color:var(--soft);text-decoration:none}.crumb a:hover{color:var(--coral);text-decoration:underline}</style>
+<div class="wrap crumb"><a data-home href="https://thecandiatlas.org/">← The Candi Atlas</a></div>
+<header class="wrap top">
+  <a class="brand" href="#home"><span class="jv" aria-hidden="true">ꦄ</span><b>Sinau Aksara</b></a>
+  <nav aria-label="Lessons">
+    <a href="#home">Home</a>
+    <a href="#story">1 · Story</a>
+    <a href="#letters">2 · Letters</a>
+    <a href="#m3">3 · Vowels</a>
+    <a href="#m4">4 · Finals</a>
+    <a href="#m5">5 · Pasangan</a>
+    <a href="#m6">6 · Clusters</a>
+    <a href="#m7">7 · Special</a>
+    <a href="#m8">8 · Pada</a>
+    <a href="#k1">Kawi</a>
+    <a href="#trace">Trace</a>
+    <a href="#quiz">Quiz</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-lang="en" aria-label="Switch to English" title="English"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukS"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="ukT"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#ukS)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#ukT)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg></button>
+    <button data-lang="id" aria-label="Switch to Indonesian" title="Bahasa Indonesia"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="1" fill="#CE1126"/><rect y="1" width="3" height="1" fill="#fff"/></svg></button>
+  </div>
+</header>
+<div class="rule"></div>
+
+<main class="wrap">
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center}
+.hero h1{font-size:clamp(34px,6vw,52px);letter-spacing:-.01em}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.plate{background:var(--kawung2) 0 0/36px 36px;border:2px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);padding:22px}
+.plate .inner{background:var(--cream);color:#2b2833;border-radius:10px;padding:18px 20px;text-align:center}
+.plate .big{font-size:clamp(40px,8vw,74px);display:block}
+.plate small{display:block;font-weight:700;letter-spacing:.02em;color:var(--dusk)}
+.prog{margin-top:18px;font-size:15px;color:var(--soft)}
+.bar{height:12px;border:2px solid var(--ink);border-radius:8px;overflow:hidden;margin-top:6px;background:var(--card)}
+.bar i{display:block;height:100%;background:var(--coral);width:0}
+.map{margin-top:40px}
+.map h2{font-size:26px;margin-bottom:6px}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:16px}
+.mod{padding:14px 16px;text-decoration:none;color:inherit;display:block}
+.mod .n{font-weight:700;color:var(--coral);font-size:14px}
+.mod h3{font-size:18px;margin:4px 0}
+.mod p{margin:0;font-size:14px;color:var(--soft)}
+.mod.lock{box-shadow:none;border-style:dashed;opacity:.75}
+.mod .tag{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--sage);color:#2b2833}
+.mod.lock .tag{background:transparent;border:1.5px solid var(--soft);color:var(--soft)}
+.track{margin:30px 0 6px;font-size:20px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.plate{order:-1}}
+</style>
+<section id="v-home" class="view">
+  <div class="hero">
+    <div>
+      <h1>Learn to read and write Javanese script</h1>
+      <p class="lede">Start with the twenty letters of hanacaraka, trace them by hand, and work up to reading real court poetry. A Kawi track follows for the script of Old Javanese inscriptions.</p>
+      <div class="actions">
+        <a class="btn hot" href="#story" style="text-decoration:none;display:inline-flex;align-items:center">Start with the story</a>
+        <a class="btn" href="#letters" style="text-decoration:none;display:inline-flex;align-items:center">Go to the letters</a>
+      </div>
+      <div class="prog"><span id="progTxt">0 of 20 letters traced</span><div class="bar"><i id="progBar"></i></div></div>
+    </div>
+    <div class="plate" aria-label="The four lines of hanacaraka">
+      <div class="inner">
+        <span class="jv big">ꦲꦤꦕꦫꦏ</span><small>ha na ca ra ka</small>
+        <span class="jv big">ꦢꦠꦱꦮꦭ</span><small>da ta sa wa la</small>
+        <span class="jv big">ꦥꦝꦗꦪꦚ</span><small>pa dha ja ya nya</small>
+        <span class="jv big">ꦩꦒꦧꦛꦔ</span><small>ma ga ba tha nga</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="map">
+    <h2>Course map</h2>
+    <p class="lede">All eight carakan modules and the six-module Kawi track are open.</p>
+    <h3 class="track">Carakan</h3>
+    <div class="mods" id="modsC"></div>
+    <h3 class="track">Kawi track</h3>
+    <div class="mods" id="modsK"></div>
+  </div>
+</section>
+
+<style>
+.lines{display:grid;gap:16px;margin-top:24px}
+.line{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:center;padding:16px 18px}
+.line .jv{font-size:clamp(34px,7vw,54px)}
+.line .lat{font-weight:700;font-size:18px}
+.line .mean{color:var(--soft)}
+.line .btn{margin-top:8px}
+.tale{max-width:68ch;margin-top:30px}
+.tale h2{font-size:24px;margin-bottom:8px}
+.tale p{margin:0 0 12px}
+@media(max-width:600px){.line{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="v-story" class="view">
+  <h1 style="font-size:clamp(32px,5vw,46px)">Module 1 · The story of hanacaraka</h1>
+  <p class="lede">The alphabet is recited as four lines of five letters. Read together, the syllables make a tiny story. Recordings of each line are coming soon.</p>
+  <div class="lines" id="lines"></div>
+  <div class="tale">
+    <h2>Aji Saka and his two servants</h2>
+    <p>In the legend, the wise traveller Aji Saka leaves his sacred kris with his servant Sembada, telling him to hand it to no one but Aji Saka himself. Later, Aji Saka sends his other servant, Dora, to fetch it.</p>
+    <p>Each servant keeps faith with his orders. Sembada refuses, Dora insists, and the two loyal men fight until both fall. Grieving, Aji Saka composes the four lines to remember them, and the story becomes the order of the alphabet.</p>
+    <p>Recited aloud, each letter ends in a sound close to the o in "hot": ho, no, co, ro, ko.</p>
+    <a class="btn hot" href="#letters" style="text-decoration:none;display:inline-flex;align-items:center;margin-top:6px">Next: meet the letters</a>
+  </div>
+</section>
+
+<style>
+.lt{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:22px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.cell{aspect-ratio:1/1.05;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px;border:2px solid var(--ink);border-radius:10px;background:var(--card);box-shadow:3px 3px 0 var(--ink);position:relative}
+.cell .jv{font-size:clamp(28px,5vw,44px);line-height:1.2}
+.cell span:last-child{font-size:14px;font-weight:700}
+.cell[aria-pressed=true]{background:var(--cream);color:#2b2833}
+.cell.done::after{content:"";position:absolute;top:6px;right:6px;width:10px;height:10px;border-radius:50%;background:var(--coral);border:1.5px solid var(--ink)}
+.detail{padding:20px;position:sticky;top:16px}
+.detail .gl{font-size:clamp(90px,16vw,140px);text-align:center;background:var(--cream);color:#2b2833;border-radius:10px;border:2px solid var(--ink);line-height:1.4}
+.detail h2{font-size:28px;margin-top:14px}
+.detail .say{color:var(--coral);font-weight:700}
+.detail p{margin:8px 0 0}
+.detail .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+@media(max-width:860px){.lt{grid-template-columns:minmax(0,1fr)}.detail{position:static;order:-1}}
+</style>
+<section id="v-letters" class="view">
+  <h1 style="font-size:clamp(32px,5vw,46px)">Module 2 · Aksara nglegena</h1>
+  <p class="lede">These are the twenty base letters. Each one already carries the vowel "a". Tap a letter to see it large and trace it.</p>
+  <div class="lt">
+    <div class="grid" id="grid"></div>
+    <div class="card detail" id="detail" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+.tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:24px;align-items:start;margin-top:22px}
+.pad{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;background:var(--cream);border:2px solid var(--ink);border-radius:12px;box-shadow:5px 5px 0 var(--ink);overflow:hidden;touch-action:none}
+.pad canvas{position:absolute;inset:0;width:100%;height:100%}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pick button{width:48px;height:48px;border:2px solid var(--ink);border-radius:8px;background:var(--card);font-family:var(--jv);font-size:22px;line-height:1}
+.pick button[aria-pressed=true]{background:var(--coral);color:#2b2833}
+.score{font-size:40px;font-weight:700;margin-top:6px}
+.side{padding:18px}
+.side .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+@media(max-width:760px){.tr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="v-trace" class="view">
+  <h1 style="font-size:clamp(32px,5vw,46px)">Trace the letters</h1>
+  <p class="lede">Draw over the faint letter with your finger or mouse, then press Check. Score 70% or more to mark the letter as traced.</p>
+  <div class="tr">
+    <div>
+      <div class="pad" id="pad"><canvas id="cvG"></canvas><canvas id="cvU"></canvas></div>
+    </div>
+    <div class="card side">
+      <div class="jv" id="trGl" style="font-size:44px;line-height:1.3">ꦲ</div>
+      <b id="trName">ha</b>
+      <div class="score" id="trScore">–</div>
+      <div id="trMsg" style="color:var(--soft)">Trace the letter, then check.</div>
+      <div class="row">
+        <button class="btn hot" id="trCheck">Check</button>
+        <button class="btn" id="trClear">Clear</button>
+        <button class="btn" id="trNext">Next letter</button>
+      </div>
+      <div class="pick" id="trPick" aria-label="Choose a letter"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.qz{max-width:640px;margin-top:22px;padding:22px}
+.qz .gl{font-size:clamp(90px,18vw,130px);text-align:center;line-height:1.4;background:var(--cream);color:#2b2833;border:2px solid var(--ink);border-radius:10px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.opts .btn{font-size:20px}
+.opts .ok{background:var(--sage);color:#2b2833}
+.opts .no{background:var(--coral);color:#2b2833}
+.qhead{display:flex;justify-content:space-between;font-weight:700;margin-bottom:12px}
+.miss{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.miss a{font-family:var(--jv);font-size:24px;text-decoration:none;color:inherit;padding:2px 12px;border:2px solid var(--ink);border-radius:8px;background:var(--cream);color:#2b2833}
+</style>
+<section id="v-quiz" class="view">
+  <h1 style="font-size:clamp(32px,5vw,46px)">Quiz · Name the letter</h1>
+  <p class="lede">Ten letters, four choices each. Letters you miss show up at the end so you can practise them.</p>
+  <div class="card qz" id="qz"></div>
+</section>
+
+<style>
+.mh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--coral);font-weight:700}
+.mtab{width:100%;border-collapse:collapse;margin-top:14px}
+.mtab td,.mtab th{border-bottom:1.5px solid var(--line);padding:8px 10px;text-align:left;vertical-align:middle}
+.mtab th{font-size:14px;color:var(--soft)}
+.mtab .jv{font-size:34px;line-height:1.5}
+.blk{margin-top:30px}
+.marks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:12px}
+.mk{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:center;padding:10px 14px}
+.mk .jv{font-size:40px;line-height:1.6;text-align:center;background:var(--cream);color:#2b2833;border-radius:8px;border:1.5px solid var(--ink)}
+.mk b{font-size:17px}.mk .snd{color:var(--coral);font-weight:700}
+.mk p{margin:2px 0 0;font-size:15px;color:var(--soft)}
+.blk h2{font-size:24px;margin-bottom:6px}
+.bld{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;padding:18px;margin-top:12px;align-items:center}
+.bout{background:var(--cream);color:#2b2833;border:2px solid var(--ink);border-radius:10px;text-align:center;padding:10px}
+.bout .jv{font-size:clamp(70px,14vw,110px);line-height:1.5;display:block}
+.bout b{font-size:22px}
+.bout small{display:block;color:var(--dusk);font-weight:700}
+.ctl label{display:block;font-weight:700;font-size:14px;margin:10px 0 6px}
+.ctl select{min-height:44px;width:100%;font:inherit;font-size:16px;padding:6px 10px;border:2px solid var(--ink);border-radius:10px;background:var(--card);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-width:48px;min-height:44px;padding:6px 12px;border:2px solid var(--ink);border-radius:10px;background:var(--card);font-weight:700}
+.chips button[aria-pressed=true]{background:var(--coral);color:#2b2833}
+.chips button:disabled{opacity:.4;cursor:default}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:12px}
+.word{padding:12px;text-align:center;border:2px solid var(--ink);border-radius:12px;background:var(--card);box-shadow:3px 3px 0 var(--ink)}
+.word .jv{font-size:34px;display:block;line-height:1.7}
+.word .ans{font-size:14px;color:var(--soft);min-height:42px}
+.word .ans b{color:var(--ink);font-size:16px}
+.word[data-open] {background:var(--cream);color:#2b2833}
+.word[data-open] .ans,.word[data-open] .ans b{color:#2b2833}
+.pgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:12px}
+.pgrid div{text-align:center;border:2px solid var(--ink);border-radius:10px;background:var(--card);padding:4px}
+.pgrid .jv{font-size:30px;line-height:1.9;display:block}
+.pgrid small{font-weight:700;font-size:13px}
+.verse{padding:18px;margin-top:12px}
+.verse .jv{font-size:clamp(26px,5vw,38px);line-height:1.9}
+.verse p{margin:4px 0 14px}
+.numin{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.numin input{min-height:44px;font:inherit;font-size:18px;width:160px;padding:6px 12px;border:2px solid var(--ink);border-radius:10px;background:var(--card);color:var(--ink)}
+.numout{font-size:clamp(40px,9vw,64px);margin-top:8px}
+.mq{max-width:640px;padding:18px;margin-top:12px}
+.mq .gl{font-size:clamp(54px,12vw,84px);text-align:center;line-height:1.7;background:var(--cream);color:#2b2833;border:2px solid var(--ink);border-radius:10px}
+.tl{display:grid;gap:0;margin-top:12px;border-left:3px solid var(--coral);padding-left:18px}
+.tli{position:relative;padding:6px 0 14px}.tli::before{content:"";position:absolute;left:-27px;top:11px;width:12px;height:12px;border-radius:50%;background:var(--card);border:3px solid var(--coral)}
+.tli b{font-size:17px}.tli p{margin:2px 0 0;color:var(--soft);max-width:65ch}
+.cmp{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px;margin-top:12px}
+.cpi{display:grid;grid-template-columns:1fr 1fr;align-items:center;text-align:center;padding:6px 4px}
+.cpi .jv,.cpi .kw{font-size:32px}.cpi .kw{color:var(--coral)}.cpi small{grid-column:1/-1;font-weight:700}
+.cmp[data-show=kawi] .jv,.cmp[data-show=jv] .kw{display:none}.cmp[data-show=kawi] .cpi,.cmp[data-show=jv] .cpi{grid-template-columns:1fr}
+.kl{border:2px solid var(--ink);border-radius:10px;background:var(--card);padding:4px}
+.kl .kw,.pgrid .kw{font-size:30px;display:block;line-height:1.8}
+.bout .kw{font-size:clamp(64px,13vw,100px);display:block;line-height:1.7}
+.word .kw{font-size:30px;display:block;line-height:1.9}
+.verse .kw{font-size:clamp(26px,5vw,38px);line-height:2}
+.mq .gl.kw{font-size:clamp(54px,12vw,84px)}
+.tips{max-width:68ch;padding-left:20px}.tips li{margin-bottom:8px}
+.pn{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:36px}
+@media(max-width:700px){.bld{grid-template-columns:minmax(0,1fr)}.pgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<section id="v-mod" class="view" aria-live="polite"></section>
+
+</main>
+
+<style>
+.prints{padding:34px 20px 40px}
+.prints h2{font-size:28px}
+.pgrid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:18px}
+.pc{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;padding:16px;align-items:start}
+.pcov{aspect-ratio:210/297;border:2px solid var(--ink);border-radius:6px;background:var(--kawung) 0 0/16px 16px;padding:6px}
+.pcov div{background:#fff;color:#2b2833;height:100%;border-radius:3px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;text-align:center;padding:4px}
+.pcov .g{font-size:20px;line-height:1.4;color:#5D576B}.pcov b{font-size:10px;line-height:1.1}
+.pc h3{font-size:20px}.pc p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.pc .meta{font-weight:700;color:var(--coral);font-size:14px;margin-top:6px}
+.dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.dl a{gap:8px}.dl svg{width:24px;height:16px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15);flex:none}
+</style>
+<section class="wrap prints" id="printables">
+  <h2>Printables</h2>
+  <p class="lede">Download the lessons as A4 workbooks to learn on paper, at home or in class. Answers are printed small and upside down at the bottom of each practice page.</p>
+  <div class="pgrid2">
+    <div class="card pc">
+      <div class="pcov" aria-hidden="true"><div><span class="jv g">ꦲꦤꦕ</span><b>Learn Carakan</b></div></div>
+      <div><h3>Learn Carakan</h3><p>From the first letter to a classic verse</p><div class="meta">Modules 1–8 · 21 pages</div>
+        <div class="dl"><a class="btn" href="printables/learn-carakan-en.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukS2"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="ukT2"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#ukS2)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#ukT2)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg><span>English</span></a><a class="btn" href="printables/belajar-carakan-id.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="1" fill="#CE1126"/><rect y="1" width="3" height="1" fill="#fff"/></svg><span>Indonesian</span></a></div></div>
+    </div>
+    <div class="card pc">
+      <div class="pcov" aria-hidden="true"><div><span class="kw g">𑼲𑼥𑼗</span><b>Learn Kawi</b></div></div>
+      <div><h3>Learn Kawi</h3><p>The script of inscriptions and palm-leaf manuscripts</p><div class="meta">Modules K1–K6 · 14 pages</div>
+        <div class="dl"><a class="btn" href="printables/learn-kawi-en.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukS2"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="ukT2"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#ukS2)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#ukT2)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg><span>English</span></a><a class="btn" href="printables/belajar-kawi-id.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="1" fill="#CE1126"/><rect y="1" width="3" height="1" fill="#fff"/></svg><span>Indonesian</span></a></div></div>
+    </div>
+  </div>
+  <p class="note">Free to print and share. Please don't sell them.</p>
+</section>
+
+<style>
+footer{border-top:2px solid var(--ink);padding:20px 0 28px;font-size:14px;color:var(--soft)}
+footer p{margin:0 0 6px;max-width:80ch}
+</style>
+<footer>
+  <div class="wrap">
+    <p>Audio recordings by Javanese readers are coming soon.</p>
+    <p>Part of <a data-home href="https://thecandiatlas.org/" style="color:inherit">The Candi Atlas</a>.</p>
+  </div>
+</footer>
+<div class="band" aria-hidden="true"></div>
+
+<script>
+{
+/* language: English / Indonesian. Text is written in English and translated in place. */
+const ID_TXT={"Home": "Beranda", "1 · Story": "1 · Kisah", "2 · Letters": "2 · Huruf", "3 · Vowels": "3 · Vokal", "4 · Finals": "4 · Akhiran", "5 · Pasangan": "5 · Pasangan", "6 · Clusters": "6 · Gugus", "7 · Special": "7 · Khusus", "8 · Pada": "8 · Pada", "Trace": "Tebalkan", "Quiz": "Kuis", "Kawi": "Kawi", "Lessons": "Pelajaran", "Choose a letter": "Pilih huruf", "The four lines of hanacaraka": "Empat baris hanacaraka", "Audio recordings by Javanese readers are coming soon.": "Rekaman suara oleh penutur bahasa Jawa segera hadir.", "A sister project of The Candi Atlas.": "Proyek saudara The Candi Atlas.", "Recording coming soon": "Rekaman segera hadir", "Learn to read and write Javanese script": "Belajar membaca dan menulis aksara Jawa", "Start with the twenty letters of hanacaraka, trace them by hand, and work up to reading real court poetry. A Kawi track follows for the script of Old Javanese inscriptions.": "Mulai dari dua puluh huruf hanacaraka, berlatih menulisnya dengan tangan, sampai akhirnya bisa membaca kitab kuno. Setelah itu, lanjutkan ke aksara Kawi, aksara prasasti Jawa Kuno.", "Start with the story": "Mulai dari ceritanya", "Go to the letters": "Lihat daftar huruf", "Course map": "Peta pelajaran", "All eight carakan modules and the six-module Kawi track are open.": "Delapan modul carakan dan enam modul Kawi sudah bisa dipelajari semuanya.", "Carakan": "Carakan", "Kawi track": "Bagian Kawi", "Open": "Buka", "Done": "Selesai", "The legend and the four lines": "Legenda dan empat barisnya", "The 20 base letters": "20 huruf dasar", "Vowel marks i, u, é, ê, o": "Tanda vokal i, u, é, ê, o", "Final ng, r, h and silent vowels": "Akhiran ng, r, h dan vokal mati", "Stacked consonants": "Konsonan bertumpuk", "Cakra, keret and pengkal": "Cakra, keret dan pengkal", "Honorifics, vowels, loanwords": "Huruf hormat, vokal, kata serapan", "Punctuation, digits, a classic verse": "Tanda baca, angka, tembang klasik", "How the script changed": "Perubahan bentuk aksara", "Letters and vowel marks": "Huruf dan tanda vokal", "The ancestors of pasangan": "Leluhur pasangan", "Reading inscriptions": "Membaca prasasti", "Words and grammar": "Kosakata dan tata bahasa", "Lontar and kakawin": "Lontar dan kakawin", "Kawi letters": "Huruf Kawi", "Clusters": "Gugus konsonan", "Stone and copper": "Batu dan tembaga", "Manuscripts": "Naskah", "The story of hanacaraka": "Cerita hanacaraka", "The alphabet is recited as four lines of five letters. Read together, the syllables make a tiny story.": "Aksara Jawa dihafalkan dalam empat baris, tiap baris lima huruf. Kalau dibaca berurutan, suku-suku katanya membentuk sebuah cerita singkat.", "The alphabet is recited as four lines of five letters. Read together, the syllables make a tiny story. Recordings of each line are coming soon.": "Aksara Jawa dihafalkan dalam empat baris, tiap baris lima huruf. Kalau dibaca berurutan, suku-suku katanya membentuk sebuah cerita singkat. Rekaman tiap baris segera hadir.", "There were two messengers.": "Ada dua utusan.", "They quarrelled.": "Mereka bertengkar.", "They were equally strong.": "Sama-sama sakti.", "And both lay dead.": "Keduanya sama-sama tewas.", "Aji Saka and his two servants": "Aji Saka dan dua abdinya", "In the legend, the wise traveller Aji Saka leaves his sacred kris with his servant Sembada, telling him to hand it to no one but Aji Saka himself. Later, Aji Saka sends his other servant, Dora, to fetch it.": "Konon, Aji Saka, seorang pengembara yang bijak, menitipkan keris pusakanya kepada abdinya, Sembada. Pesannya, keris itu jangan diberikan kepada siapa pun selain Aji Saka sendiri. Suatu hari, Aji Saka menyuruh abdinya yang lain, Dora, untuk mengambil keris tersebut.", "Each servant keeps faith with his orders. Sembada refuses, Dora insists, and the two loyal men fight until both fall. Grieving, Aji Saka composes the four lines to remember them, and the story becomes the order of the alphabet.": "Kedua abdi itu sama-sama memegang teguh perintah tuannya. Sembada menolak menyerahkan keris, Dora memaksa, dan keduanya berkelahi sampai sama-sama tewas. Aji Saka yang berduka lalu menggubah empat baris untuk mengenang mereka. Dari situlah urutan aksara Jawa berasal.", "Each servant keeps faith with his orders. Sembada refuses, Dora insists, and the two loyal men fight until both fall. Grieving, Aji Saka composes four lines to remember them, and the story becomes the order of the alphabet.": "Kedua abdi itu sama-sama memegang teguh perintah tuannya. Sembada menolak menyerahkan keris, Dora memaksa, dan keduanya berkelahi sampai sama-sama tewas. Aji Saka yang berduka lalu menggubah empat baris untuk mengenang mereka. Dari situlah urutan aksara Jawa berasal.", "Recited aloud, each letter ends in a sound close to the o in \"hot\": ho, no, co, ro, ko.": "Saat dihafalkan, bunyi a pada tiap huruf diucapkan seperti o: ho, no, co, ro, ko.", "Next: meet the letters": "Berikutnya: mengenal huruf", "The four lines": "Empat baris", "Aksara nglegena": "Aksara nglegena", "These are the twenty base letters. Each one already carries the vowel \"a\". Tap a letter to see it large and trace it.": "Inilah dua puluh huruf dasar aksara Jawa. Setiap huruf sudah berbunyi “a” dengan sendirinya. Ketuk salah satu huruf untuk melihatnya lebih besar dan berlatih menebalkannya.", "These are the twenty base letters. Each one already carries the vowel “a”.": "Inilah dua puluh huruf dasar aksara Jawa. Setiap huruf sudah berbunyi “a” dengan sendirinya.", "Trace it": "Tebalkan", "← Previous": "← Sebelumnya", "Next →": "Berikutnya →", "A soft h. At the start of a word it is often barely heard, so ꦲ also carries words that begin with a vowel.": "Bunyi h yang lembut, di awal kata sering nyaris tidak terdengar. Karena itu ꦲ juga dipakai untuk menulis kata yang diawali vokal.", "Like n in \"no\".": "Seperti n pada “nasi”.", "Like ch in \"church\", but lighter.": "Seperti c pada “cari”.", "A tapped or lightly rolled r.": "Seperti r pada “rumah”.", "Like k in \"skin\", with no puff of air. At the end of a word it often becomes a catch in the throat.": "Seperti k pada “kaki”. Di akhir kata, bunyinya biasanya seperti k pada “bapak”.", "A dental d: the tongue touches the back of the top teeth.": "d yang diucapkan dengan ujung lidah menempel di balik gigi atas.", "A dental t: the tongue touches the back of the top teeth.": "t yang diucapkan dengan ujung lidah menempel di balik gigi atas.", "Like s in \"sun\".": "Seperti s pada “sapi”.", "Like w in \"water\".": "Seperti w pada “warna”.", "Like l in \"lot\".": "Seperti l pada “lama”.", "Like p in \"spin\", with no puff of air.": "Seperti p pada “pagi”.", "A retroflex d: curl the tip of the tongue back. It sounds heavier than ꦢ da.": "d yang lebih berat: ujung lidah ditekuk ke belakang sampai menyentuh langit-langit. Bunyinya lebih tebal daripada ꦢ da.", "Like j in \"jam\".": "Seperti j pada “jalan”.", "Like y in \"yes\".": "Seperti y pada “yakin”.", "Like ny in \"canyon\".": "Seperti ny pada “nyanyi”.", "Like m in \"mother\".": "Seperti m pada “mata”.", "Like g in \"go\".": "Seperti g pada “gula”.", "Like b in \"bat\".": "Seperti b pada “batu”.", "A retroflex t: curl the tip of the tongue back. Compare ꦠ ta.": "t yang lebih berat: ujung lidah ditekuk ke belakang sampai menyentuh langit-langit. Bandingkan dengan ꦠ ta.", "Like ng in \"sing\", even at the start of a syllable.": "Seperti ng pada “bunga”. Dalam aksara Jawa, ng juga bisa berada di awal suku kata.", "Not traced yet.": "Belum ditebalkan.", "You have traced this letter.": "Huruf ini sudah pernah ditebalkan.", "Sounds to watch": "Bunyi yang perlu diperhatikan", "Trace the letters": "Tebalkan hurufnya", "Draw over the faint letter with your finger or mouse, then press Check. Score 70% or more to mark the letter as traced.": "Tebalkan huruf yang samar dengan jari atau tetikus, lalu tekan Periksa. Kalau skornya 70% atau lebih, huruf itu ditandai sudah ditebalkan.", "Trace the letter, then check.": "Tebalkan hurufnya, lalu periksa.", "Check": "Periksa", "Clear": "Hapus", "Next letter": "Huruf berikutnya", "Draw over the letter first.": "Tebalkan dulu hurufnya.", "Well done. This letter is marked as traced.": "Bagus! Huruf ini sudah ditandai.", "Try to cover more of the letter.": "Coba tebalkan bagian huruf yang lebih banyak.", "Stay closer to the letter's shape.": "Coba ikuti bentuk hurufnya lebih dekat.", "Quiz · Name the letter": "Kuis · Tebak hurufnya", "Ten letters, four choices each. Letters you miss show up at the end so you can practise them.": "Ada sepuluh huruf, masing-masing dengan empat pilihan jawaban. Huruf yang salah ditampilkan lagi di akhir supaya bisa dilatih.", "Correct.": "Benar.", "Next": "Lanjut", "See score": "Lihat skor", "Play again": "Main lagi", "Practise these:": "Ayo latih huruf-huruf ini:", "A perfect round.": "Sempurna!", "Strong work. A little more practice and you'll have them all.": "Bagus sekali. Sedikit latihan lagi, semuanya pasti hafal.", "Keep going. Tracing the letters helps them stick.": "Ayo terus berlatih. Menebalkan huruf membantu supaya lebih cepat hafal.", "Try again": "Coba lagi", "Module complete. It's marked as done on the course map.": "Modul selesai! Tanda selesai sudah muncul di peta pelajaran.", "Score 4 or more to complete the module.": "Jawab benar minimal 4 soal untuk menyelesaikan modul.", "The marks": "Tanda-tanda", "Build a syllable": "Susun suku kata", "Pick the parts and watch the syllable assemble.": "Pilih bagian-bagiannya, lalu lihat suku katanya tersusun.", "Read these": "Ayo membaca", "Try to read each one, then tap to check.": "Coba baca setiap kata, lalu ketuk untuk melihat jawabannya.", "tap to check": "ketuk untuk melihat", "Check yourself": "Uji kemampuan", "← Previous module": "← Modul sebelumnya", "Go to the quiz →": "Ke kuis →", "Letter": "Huruf", "Vowel": "Vokal", "Ending": "Akhiran", "Cluster": "Gugus", "none": "tanpa", "Dead consonant (end of a word)": "Konsonan mati (akhir kata)", "First letter": "Huruf pertama", "Joined letter": "Huruf sambungan", "cecak ng": "cecak ng", "layar r": "layar r", "wignyan h": "wignyan h", "pangkon": "pangkon", "cakra +r": "cakra +r", "keret +rê": "keret +rê", "pengkal +y": "pengkal +y", "anusvara ng": "anusvara ng", "visarga h": "visarga h", "repha r": "repha r", "killer": "pemati vokal", "Vowel marks": "Tanda vokal", "Final consonants": "Konsonan akhir", "Consonant clusters": "Gugus konsonan", "Special letters": "Huruf khusus", "Punctuation and numbers": "Tanda baca dan angka", "Sandhangan swara": "Sandhangan swara", "Every base letter says \"a\". To change the vowel, add a small mark called a sandhangan swara. The mark sits above, below or beside the letter, but you always read the letter first.": "Setiap huruf dasar berbunyi “a”. Untuk mengubah bunyi vokalnya, tambahkan tanda kecil yang disebut sandhangan swara. Letaknya bisa di atas, di bawah, atau di samping huruf, tetapi hurufnya tetap dibaca lebih dulu.", "A small circle above: ki": "Bulatan kecil di atas huruf: ki", "A hook below and to the right: ku": "Kaitan di bawah, agak ke kanan: ku", "Written before the letter, but read after it: ké": "Ditulis di depan huruf, tetapi dibaca sesudahnya: ké", "A curl above, for the short e in \"the\": kê": "Lengkungan di atas huruf, untuk bunyi e seperti pada “emas”: kê", "Taling before plus tarung after, wrapping the letter: ko": "Taling di depan dan tarung di belakang, mengapit huruf: ko", "book": "buku", "cow": "sapi", "stone": "batu", "table": "meja", "cooked rice": "nasi", "bread": "roti", "one": "satu", "two": "dua", "three": "tiga", "Panyigeg and pangkon": "Panyigeg dan pangkon", "Some syllables end in a consonant. Three common endings have their own marks. For any other ending, the pangkon silences the letter's vowel.": "Ada suku kata yang diakhiri konsonan. Tiga akhiran yang paling sering muncul punya tanda sendiri. Untuk akhiran lainnya, dipakai pangkon untuk mematikan vokal huruf.", "A small mark above: kang": "Tanda kecil di atas huruf: kang", "A small mark above, named after a sail: kar": "Tanda kecil di atas huruf, namanya diambil dari layar perahu: kar", "A mark after the letter: kah": "Tanda di belakang huruf: kah", "Silences the vowel, mainly at the end of a sentence: k": "Mematikan vokal, biasanya di akhir kalimat: k", "no vowel": "tanpa vokal", "Pangkon is mostly used at the end of a sentence. Inside a sentence, a dead consonant joins the next letter with a pasangan instead, which is Module 5.": "Pangkon biasanya hanya dipakai di akhir kalimat. Di tengah kalimat, konsonan mati disambungkan ke huruf berikutnya dengan pasangan, yang dibahas di Modul 5.", "mountain": "gunung", "market": "pasar", "house": "rumah", "shadow puppetry": "wayang kulit", "cat": "kucing", "chair": "kursi", "bird": "burung", "road": "jalan", "fish": "ikan", "When a word ends in a dead consonant and the next syllable begins with another, the second letter takes its pasangan form. The pasangan tucks under the first letter and silences its vowel, so no pangkon is needed.": "Kalau sebuah kata berakhir dengan konsonan mati lalu disambung suku kata yang diawali konsonan, huruf kedua ditulis sebagai pasangan. Pasangan ditulis di bawah huruf pertama dan sekaligus mematikan vokalnya, jadi pangkon tidak diperlukan.", "A few pasangan, such as those for ha, sa and pa, sit beside the letter rather than under it.": "Ada beberapa pasangan yang ditulis di samping huruf, bukan di bawahnya, misalnya pasangan ha, sa dan pa.", "All twenty pasangan": "Kedua puluh pasangan", "Each one shown under ꦏ ka, the way it appears after a dead k.": "Semuanya ditulis di bawah ꦏ ka, seperti bentuknya setelah k mati.", "All twenty pasangan, shown after a dead ka": "Kedua puluh pasangan, setelah ka mati", "temple": "candi", "the five Pandawa brothers": "lima bersaudara Pandawa", "eat rice": "makan nasi", "big road": "jalan besar", "the bird flies": "burung terbang", "love": "cinta", "Sandhangan wyanjana": "Sandhangan wyanjana", "Three marks add r, rê or y straight after a consonant, inside one syllable. They let you write clusters like kr- and ty- without a pasangan.": "Tiga tanda ini menambahkan bunyi r, rê atau y tepat setelah konsonan, masih dalam satu suku kata. Dengan tanda ini, gugus seperti kr- dan ty- bisa ditulis tanpa pasangan.", "Adds r after the letter: kra": "Menambahkan r setelah huruf: kra", "Adds rê after the letter: krê": "Menambahkan rê setelah huruf: krê", "Adds y after the letter: kya": "Menambahkan y setelah huruf: kya", "palace": "keraton", "realm, state": "kerajaan, negara", "bridge": "jembatan", "loyal": "setia", "knowledge": "pengetahuan", "Murda, swara, rekan": "Murda, swara, rekan", "Three sets of extra letters. Aksara murda honour names and titles, aksara swara write vowels at the start of borrowed words and names, and aksara rekan write sounds from Arabic and other languages.": "Ada tiga kelompok huruf tambahan. Aksara murda dipakai untuk menghormati nama dan gelar, aksara swara untuk vokal di awal kata serapan dan nama, dan aksara rekan untuk bunyi dari bahasa Arab dan bahasa lain.", "Aksara murda: honorific letters": "Aksara murda: huruf hormat", "Aksara swara: vowel letters": "Aksara swara: huruf vokal", "Aksara rekan: loanword sounds": "Aksara rekan: bunyi kata serapan", "Used in the names of respected people, places and titles. Many writers use one murda per name, on its first letter that has a murda form.": "Dipakai untuk menulis nama orang yang dihormati, nama tempat dan gelar. Biasanya cukup satu murda per nama, pada huruf pertama yang punya bentuk murda.", "Used for vowels at the start of foreign words and names. Native Javanese words starting with a vowel use ꦲ ha.": "Dipakai untuk vokal di awal kata dan nama asing. Kata Jawa asli yang diawali vokal tetap ditulis dengan ꦲ ha.", "A base letter plus three dots (cecak telu) gives a sound Javanese doesn't have natively.": "Huruf dasar yang diberi tiga titik (cecak telu), untuk menuliskan bunyi yang aslinya tidak ada dalam bahasa Jawa.", "the court city of Solo": "kota keraton Solo", "Indonesia": "Indonesia", "dawn": "fajar", "Pada and numerals": "Pada dan angka", "Javanese script is written without spaces between words. Pada marks show where phrases, sentences and verses begin and end, and the script has its own ten digits.": "Aksara Jawa ditulis tanpa spasi di antara kata. Tanda pada menunjukkan di mana frasa, kalimat dan bait dimulai dan berakhir. Aksara Jawa juga punya sepuluh angka sendiri.", "start": "awal", "pause": "jeda", "stop": "berhenti", "frame": "pembingkai", "ornament": "hiasan", "Opens a paragraph or a verse": "Membuka paragraf atau bait", "A short pause, like a comma; also ends a line of verse": "Jeda singkat, seperti koma; juga mengakhiri baris tembang", "Ends a sentence or a verse, like a full stop": "Mengakhiri kalimat atau bait, seperti titik", "Placed around numbers so they aren't read as letters": "Mengapit angka supaya tidak dikira huruf", "Decorative marks that frame a title": "Tanda hiasan yang membingkai judul", "Write a number": "Menulis angka", "Number": "Angka", "Read a classic verse": "Membaca tembang klasik", "The opening and closing lines of the Pangkur verse that begins Serat Wedhatama, by Mangkunegara IV.": "Baris pertama dan terakhir tembang Pangkur yang membuka Serat Wedhatama, karya Mangkunegara IV.", "Turning away from greed and anger": "Menjauhkan diri dari angkara murka", "Religion is the garment of the noble": "Agama adalah pakaian bagi orang yang luhur budinya", "To check against a published edition before launch.": "Perlu dicocokkan dengan edisi terbitan sebelum diluncurkan.", "seven": "tujuh", "twenty": "dua puluh", "1755, the founding of Yogyakarta": "1755, berdirinya Yogyakarta", "From Kawi to carakan": "Dari Kawi ke carakan", "Kawi is the ancestor of the carakan letters you learned in Part 1. It was written in Java for about 800 years, from the 700s to the 1400s, and its shapes slowly turned into the ones used today.": "Kawi adalah nenek moyang huruf carakan yang sudah dipelajari di Bagian 1. Aksara ini dipakai di Jawa selama kira-kira 800 tahun, dari abad ke-8 sampai abad ke-15, dan bentuknya lambat laun berubah menjadi aksara yang kita kenal sekarang.", "About 1,000 years of change": "Perubahan selama sekitar 1.000 tahun", "Scripts from South India's Pallava tradition are carved in Java, such as the Canggal inscription of 732 CE, in Sanskrit.": "Aksara dari tradisi Pallawa di India Selatan mulai dipahatkan di Jawa, misalnya pada prasasti Canggal tahun 732 M yang berbahasa Sanskerta.", "The Dinoyo inscription near Malang is an early example of Kawi script.": "Prasasti Dinoyo di dekat Malang termasuk contoh awal aksara Kawi.", "The Sukabumi inscription is often cited as the earliest dated text in the Old Javanese language.": "Prasasti Sukabumi sering disebut sebagai tulisan berbahasa Jawa Kuno tertua yang berangka tahun.", "Kawi is the script of Medang (Mataram), Kediri, Singhasari and Majapahit, on stone, copper plates and palm leaf.": "Kawi dipakai oleh kerajaan Medang (Mataram), Kediri, Singhasari dan Majapahit, pada batu, lempeng tembaga dan daun lontar.", "Mpu Prapanca completes the Nagarakretagama at the Majapahit court.": "Mpu Prapanca merampungkan Nagarakretagama di keraton Majapahit.", "Kawi letter shapes develop into the Javanese carakan you already know, and into Balinese script.": "Bentuk huruf Kawi berkembang menjadi carakan yang sudah kita kenal, juga menjadi aksara Bali.", "Dates are approximate. Explore these kingdoms and their temples on": "Semua tahun bersifat perkiraan. Lihat kerajaan-kerajaan ini beserta candi-candinya di", "Dates are approximate.": "Semua tahun bersifat perkiraan.", "Letter by letter": "Huruf demi huruf", "Each carakan letter beside its Kawi ancestor. Some shapes have barely changed, while others have changed a lot.": "Setiap huruf carakan berdampingan dengan leluhurnya dalam aksara Kawi. Ada yang bentuknya hampir tidak berubah, ada juga yang berubah jauh.", "Both": "Keduanya", "Kawi only": "Kawi saja", "Carakan only": "Carakan saja", "Kawi letters and vowel marks": "Huruf Kawi dan tanda vokal", "Kawi has more letters than carakan, because it also wrote Sanskrit. The extra letters cover aspirated sounds such as kh and bh, retroflex ṭ, ḍ and ṇ, and three kinds of s. Vowel marks work much as in carakan, and long vowels have their own marks.": "Huruf Kawi lebih banyak daripada carakan, karena Kawi juga dipakai untuk menulis bahasa Sanskerta. Huruf tambahannya untuk bunyi beraspirasi seperti kh dan bh, bunyi retrofleks ṭ, ḍ dan ṇ, serta tiga macam s. Tanda vokalnya mirip carakan, dan vokal panjang punya tanda tersendiri.", "The consonants": "Konsonan", "Coral names are letters carakan doesn't use for everyday Javanese.": "Huruf yang namanya berwarna merah tidak dipakai dalam carakan untuk bahasa Jawa sehari-hari.", "The anusvara, visarga and repha work like cecak, wignyan and layar. The killer works like pangkon.": "Anusvara, visarga dan repha fungsinya sama dengan cecak, wignyan dan layar. Tanda pemati vokal fungsinya sama dengan pangkon.", "ruler": "penguasa", "god": "dewa", "earth, land": "bumi, tanah", "teacher": "guru", "poet": "penyair", "honorific for a person": "sebutan kehormatan untuk orang", "king": "raja", "this": "ini", "Clusters and conjuncts": "Gugus dan huruf sambung", "Kawi joins consonants with a sign called the conjoiner, which turns the second letter into a small form tucked under the first. This is the ancestor of the carakan pasangan.": "Dalam Kawi, konsonan disambung dengan tanda penyambung. Tanda ini mengubah huruf kedua menjadi bentuk kecil yang terselip di bawah huruf pertama. Dari sinilah pasangan dalam carakan berasal.", "Build a cluster": "Susun gugus konsonan", "Joined forms after ka": "Bentuk sambung setelah ka", "hail, may it be well": "salam, semoga sejahtera", "glorious, an honorific": "mulia, gelar kehormatan", "person": "orang", "to be two": "menjadi dua", "different": "berbeda", "The joined letter is the ancestor of the carakan pasangan you met in Module 5.": "Huruf sambung ini adalah cikal bakal pasangan carakan yang sudah dipelajari di Modul 5.", "Reading stone and copper": "Membaca batu dan tembaga", "Most Kawi that survives from early Java is carved on stone or engraved on copper plates. Inscriptions usually open with a blessing and a date in the Saka era, then name the ruler and record a grant of land.": "Sebagian besar tulisan Kawi dari masa awal Jawa yang masih ada dipahat pada batu atau digoreskan pada lempeng tembaga. Prasasti biasanya diawali salam dan angka tahun Saka, lalu menyebut nama raja dan mencatat pemberian tanah.", "The opening formula": "Rumusan pembuka", "Hail! Years of the Saka era elapsed…": "Salam sejahtera! Tahun Saka yang telah lewat…", "Convert a Saka year": "Ubah tahun Saka", "Add 78 to a Saka year to get the approximate year CE.": "Tambahkan 78 pada tahun Saka untuk memperoleh perkiraan tahun Masehi.", "Saka year": "Tahun Saka", "Sukabumi inscription": "Prasasti Sukabumi", "Majapahit founded": "Majapahit berdiri", "Nagarakretagama": "Nagarakretagama", "Tips for worn surfaces": "Tips membaca tulisan yang sudah aus", "Work from a rubbing or a photo lit from the side, which makes shallow strokes stand out.": "Bacalah dari hasil cetak gosok (abklats) atau foto yang disinari dari samping, supaya goresan yang tipis lebih kelihatan.", "Find the date and the ruler's name first: they follow set patterns and anchor the rest.": "Cari dulu angka tahun dan nama rajanya. Bagian ini mengikuti pola yang tetap, jadi bisa menjadi patokan untuk membaca sisanya.", "Expect letter shapes to change with period and place. Early Kawi is rounder, and later East Javanese hands are squarer.": "Bentuk huruf berbeda-beda menurut zaman dan daerah. Kawi masa awal lebih bulat, sedangkan tulisan Jawa Timur dari masa yang lebih muda lebih kotak.", "hail": "salam", "the Saka era": "tarikh Saka", "year": "tahun", "glorious": "mulia", "great king": "maharaja", "a high title": "gelar bangsawan tinggi", "Old Javanese basics": "Dasar-dasar Jawa Kuno", "Old Javanese is the ancestor of modern Javanese. Its grammar is Austronesian, but much of its vocabulary comes from Sanskrit, often keeping Sanskrit's long vowels. The speech levels of modern Javanese, ngoko and krama, are largely absent.": "Bahasa Jawa Kuno adalah nenek moyang bahasa Jawa sekarang. Tata bahasanya termasuk rumpun Austronesia, tetapi banyak kosakatanya diambil dari bahasa Sanskerta, sering lengkap dengan vokal panjangnya. Undak-usuk bahasa seperti ngoko dan krama pada bahasa Jawa sekarang hampir belum dikenal.", "Words you'll meet often": "Kata yang sering muncul", "Word": "Kata", "Meaning": "Arti", "land, earth": "tanah, bumi", "that": "itu", "at, in, to": "di, pada, ke", "there is, exists": "ada", "not": "tidak", "thus, so": "demikian, begitu", "duty, law, truth": "kewajiban, hukum, kebenaran", "there is": "ada", "thus": "demikian", "Manuscripts and kakawin": "Naskah dan kakawin", "Kakawin are long Old Javanese poems in Indian metres, written on lontar, strips of palm leaf. Many survived because they were copied in Bali and Lombok, often in Balinese script, which also grew out of Kawi.": "Kakawin adalah syair panjang berbahasa Jawa Kuno yang memakai metrum India, ditulis di atas lontar, yaitu lembaran daun siwalan. Banyak kakawin yang selamat sampai sekarang karena disalin di Bali dan Lombok, sering dengan aksara Bali yang juga berasal dari Kawi.", "Four famous kakawin": "Empat kakawin terkenal", "Old Javanese retelling of the Ramayana, usually dated to the Medang period": "Kisah Ramayana yang digubah dalam bahasa Jawa Kuno, biasanya diperkirakan berasal dari zaman Medang", "By Mpu Kanwa, 11th century, at the court of Airlangga": "Karya Mpu Kanwa pada abad ke-11, di masa pemerintahan Airlangga", "By Mpu Tantular, 14th century, Majapahit": "Karya Mpu Tantular pada abad ke-14, zaman Majapahit", "By Mpu Prapanca, 1365, a portrait of Majapahit": "Karya Mpu Prapanca tahun 1365, yang menggambarkan Majapahit", "A line from Sutasoma": "Kutipan dari Sutasoma", "The source of Indonesia's national motto, from Mpu Tantular's kakawin. Spaces between words are added here to help you read.": "Asal semboyan negara Indonesia, dari kakawin karya Mpu Tantular. Spasi di antara kata ditambahkan di sini supaya lebih mudah dibaca.", "The source of Indonesia's national motto, from Mpu Tantular's kakawin. Spaces between words are added to help you read.": "Asal semboyan negara Indonesia, dari kakawin karya Mpu Tantular. Spasi di antara kata ditambahkan supaya lebih mudah dibaca.", "Different, yet one": "Berbeda-beda tetapi tetap satu", "There is no duality in truth": "Tidak ada kebenaran yang mendua", "Old Javanese court poem": "kitab kuno", "palm-leaf manuscript": "naskah daun lontar", "duty, truth": "kewajiban, kebenaran", "Kakawin were written on lontar, strips of palm leaf, and many survive as copies made in Bali and Lombok.": "Kakawin ditulis di atas lontar, yaitu lembaran daun siwalan. Banyak yang masih ada berkat salinan dari Bali dan Lombok.", "Sinau Aksara · Carakan": "Sinau Aksara · Carakan", "Sinau Aksara · Kawi": "Sinau Aksara · Kawi", "Sinau Aksara · learn the script": "Sinau Aksara · belajar aksara", "Free from The Candi Atlas · Please don't sell this sheet": "Gratis dari The Candi Atlas · Mohon jangan diperjualbelikan", "Free to download and print for learning at home or in class. Please don't sell these sheets.": "Boleh diunduh dan dicetak gratis untuk belajar di rumah atau di kelas. Mohon jangan diperjualbelikan.", "Answers are printed small and upside down at the bottom of each practice page.": "Kunci jawaban dicetak kecil dan terbalik di bagian bawah tiap halaman latihan.", "Answers": "Kunci jawaban", "Learn Carakan": "Belajar Carakan", "Learn Kawi": "Belajar Kawi", "Practice sheets for reading and writing Javanese script, from the first letter to a classic verse.": "Lembar latihan membaca dan menulis aksara Jawa, mulai dari huruf pertama sampai tembang klasik.", "Practice sheets for the script of Old Javanese inscriptions and palm-leaf manuscripts. Best after the Carakan sheets.": "Lembar latihan untuk aksara prasasti dan naskah lontar Jawa Kuno. Paling cocok dikerjakan setelah lembar Carakan.", "Learn": "Pelajari", "Practise": "Latihan", "Chart": "Tabel", "Copy the four lines": "Salin keempat baris", "Trace the grey line, then write it yourself on the lines below.": "Tebalkan baris yang berwarna abu-abu, lalu tulis sendiri di garis di bawahnya.", "Trace the letters: lines 1 and 2": "Tebalkan hurufnya: baris 1 dan 2", "Trace the letters: lines 3 and 4": "Tebalkan hurufnya: baris 3 dan 4", "Trace the grey letters, then write each one in the empty boxes.": "Tebalkan huruf yang berwarna abu-abu, lalu tulis sendiri di kotak yang kosong.", "Keep this chart beside you while you practise.": "Gunakan tabel ini sebagai pegangan selama berlatih.", "Every letter with every vowel": "Setiap huruf dengan setiap vokal", "Endings on every letter": "Akhiran pada setiap huruf", "Clusters on every letter": "Gugus pada setiap huruf", "Practise vowel marks": "Latihan tanda vokal", "Practise final consonants": "Latihan konsonan akhir", "Practise pasangan": "Latihan pasangan", "Practise consonant clusters": "Latihan gugus konsonan", "Practise special letters": "Latihan huruf khusus", "Practise pada and numbers": "Latihan pada dan angka", "Read and write": "Baca dan tulis", "Write each word in Latin letters.": "Tulis setiap kata dengan huruf Latin.", "Write in Javanese script": "Tulis dalam aksara Jawa", "Write in Kawi": "Tulis dalam aksara Kawi", "The ten digits": "Sepuluh angka", "Numbers are framed with pada pangkat so they aren't read as letters:": "Angka diapit pada pangkat supaya tidak dikira huruf:", "Write these years in Javanese digits": "Tulis tahun-tahun berikut dengan angka Jawa", "Copy a classic verse": "Salin tembang klasik", "Opening and closing lines of the Pangkur verse in Serat Wedhatama, by Mangkunegara IV.": "Baris pertama dan terakhir tembang Pangkur dalam Serat Wedhatama, karya Mangkunegara IV.", "Trace the Kawi ancestors: part 1": "Tebalkan leluhur Kawi: bagian 1", "Trace the Kawi ancestors: part 2": "Tebalkan leluhur Kawi: bagian 2", "Vowel marks on ten common letters": "Tanda vokal pada sepuluh huruf yang umum", "Practise Kawi letters": "Latihan huruf Kawi", "Practise clusters": "Latihan gugus", "Kawi digits": "Angka Kawi", "Saka years": "Tahun Saka", "Inscriptions are dated in the Saka era. Add 78 to a Saka year to get the approximate year CE.": "Prasasti memakai tahun Saka. Tambahkan 78 pada tahun Saka untuk memperoleh perkiraan tahun Masehi.", "Read the Saka year, then convert it": "Baca tahun Saka, lalu ubah ke tahun Masehi", "Write the Saka year in ordinary digits, then add 78.": "Tulis tahun Saka dengan angka biasa, lalu tambahkan 78.", "Saka": "Saka", "≈ CE": "≈ M", "Copy the opening formula": "Salin rumusan pembuka", "Practise reading inscriptions": "Latihan membaca prasasti", "Match each word to its meaning": "Pasangkan setiap kata dengan artinya", "Draw a line from each Kawi word to its meaning.": "Tarik garis dari setiap kata Kawi ke artinya.", "Practise Old Javanese words": "Latihan kata-kata Jawa Kuno", "Copy the Sutasoma line": "Salin baris Sutasoma", "Printables": "Lembar kerja", "Download the lessons as A4 workbooks to learn on paper, at home or in class. Answers are printed small and upside down at the bottom of each practice page.": "Unduh pelajaran ini sebagai buku latihan ukuran A4 untuk belajar di atas kertas, di rumah maupun di kelas. Kunci jawaban dicetak kecil dan terbalik di bagian bawah tiap halaman latihan.", "Modules 1–8 · 21 pages": "Modul 1–8 · 21 halaman", "Modules K1–K6 · 14 pages": "Modul K1–K6 · 14 halaman", "English": "Bahasa Inggris", "Indonesian": "Bahasa Indonesia", "Free to print and share. Please don't sell them.": "Gratis untuk dicetak dan dibagikan. Mohon jangan diperjualbelikan.", "From the first letter to a classic verse": "Dari huruf pertama sampai tembang klasik", "The script of inscriptions and palm-leaf manuscripts": "Aksara prasasti dan naskah lontar", "Switch to English": "Ganti ke bahasa Inggris", "Switch to Indonesian": "Ganti ke bahasa Indonesia", "Language": "Bahasa", "700s CE": "Abad ke-8 M", "800s–1400s": "Abad ke-9 sampai ke-15", "1500s–1600s": "Abad ke-16 sampai ke-17", "Part of": "Bagian dari"};
+const ID_RX=[["^(\\d+) of 20 letters traced$", "$1 dari 20 huruf sudah ditebalkan"], ["^(\\d+) out of (\\d+)$", "$1 dari $2"], ["^(\\d+) pages$", "$1 halaman"], ["^Letter (\\d+) of (\\d+)$", "Huruf $1 dari $2"], ["^Question (\\d+) of (\\d+)$", "Soal $1 dari $2"], ["^Score (\\d+)$", "Skor $1"], ["^Your best so far: (\\d+)\\.$", "Skor terbaik sejauh ini: $1."], ["^Module (\\S+)$", "Modul $1"], ["^Module (\\S+) · (.+)$", "Modul $1 · {T2}"], ["^(K\\d) · (.+)$", "$1 · {T2}"], ["^Next: (.+) →$", "Berikutnya: {T1} →"], ["^That one is (.+)\\.$", "Yang benar: $1."], ["^Recited as “(.+)”$", "Dibaca “$1”"], ["^recited “(.+)”$", "dibaca “$1”"], ["^(.+) · recited “(.+)”$", "$1 · dibaca “$2”"], ["^(Not traced yet\\.|You have traced this letter\\.) Line (\\d) of the hanacaraka verse\\.$", "{T1} Baris ke-$2 syair hanacaraka."], ["^≈ (\\d+) CE$", "≈ $1 M"], ["^(\\d+)s CE$", "Tahun $1-an M"], ["^(\\d+) CE$", "$1 M"], ["^(\\d+)s–(\\d+)s$", "Tahun $1-an–$2-an"], ["^· (.+)$", "· {T1}"]].map(r=>[new RegExp(r[0]),r[1]]);
+const trId=s=>{const t=s.trim();if(!t)return s;let r=ID_TXT[t];if(r===undefined){for(const [re,rep] of ID_RX){const m=t.match(re);if(m){r=rep;for(let i=m.length-1;i>0;i--)r=r.split("{T"+i+"}").join(trId(m[i])).split("$"+i).join(m[i]);break}}}return r===undefined?s:s.replace(t,r)};
+let LANG="en";try{LANG=localStorage.getItem("sa-lang")||((navigator.language||"").toLowerCase().startsWith("id")?"id":"en")}catch(e){}
+try{const q=new URLSearchParams(location.search).get("lang");if(q==="id"||q==="en")LANG=q}catch(e){}
+const ATTRS=["aria-label","placeholder","title"];
+const trNode=root=>{
+  if(root.nodeType===3){const n=root;if(n.parentNode&&n.parentNode.closest&&n.parentNode.closest("script,style"))return;if(n.__en===undefined)n.__en=n.nodeValue;const v=LANG==="id"?trId(n.__en):n.__en;if(n.nodeValue!==v)n.nodeValue=v;return}
+  if(root.nodeType!==1||root.matches("script,style"))return;
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;const list=[];while(n=w.nextNode())list.push(n);list.forEach(trNode);
+  for(const e of [root,...root.querySelectorAll("[aria-label],[placeholder],[title]")])for(const a of ATTRS){if(!e.hasAttribute(a))continue;e.__enA=e.__enA||{};if(e.__enA[a]===undefined)e.__enA[a]=e.getAttribute(a);const v=LANG==="id"?trId(e.__enA[a]):e.__enA[a];if(e.getAttribute(a)!==v)e.setAttribute(a,v)}
+};
+const setLang=l=>{LANG=l;try{localStorage.setItem("sa-lang",l)}catch(e){}document.documentElement.lang=l;for(const a of document.querySelectorAll("[data-home]"))a.href=l==="id"?"https://thecandiatlas.org/id/":"https://thecandiatlas.org/";for(const b of document.querySelectorAll("[data-lang]"))b.setAttribute("aria-pressed",b.dataset.lang===l);trNode(document.body)};
+new MutationObserver(ms=>{if(LANG!=="id")return;for(const m of ms)for(const n of m.addedNodes)trNode(n)}).observe(document.body,{childList:true,subtree:true});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(b)setLang(b.dataset.lang)});
+
+const L=[
+["ha","ꦲ","ho","A soft h. At the start of a word it is often barely heard, so ꦲ also carries words that begin with a vowel."],
+["na","ꦤ","no","Like n in \"no\"."],
+["ca","ꦕ","co","Like ch in \"church\", but lighter."],
+["ra","ꦫ","ro","A tapped or lightly rolled r."],
+["ka","ꦏ","ko","Like k in \"skin\", with no puff of air. At the end of a word it often becomes a catch in the throat."],
+["da","ꦢ","do","A dental d: the tongue touches the back of the top teeth."],
+["ta","ꦠ","to","A dental t: the tongue touches the back of the top teeth."],
+["sa","ꦱ","so","Like s in \"sun\"."],
+["wa","ꦮ","wo","Like w in \"water\"."],
+["la","ꦭ","lo","Like l in \"lot\"."],
+["pa","ꦥ","po","Like p in \"spin\", with no puff of air."],
+["dha","ꦝ","dho","A retroflex d: curl the tip of the tongue back. It sounds heavier than ꦢ da."],
+["ja","ꦗ","jo","Like j in \"jam\"."],
+["ya","ꦪ","yo","Like y in \"yes\"."],
+["nya","ꦚ","nyo","Like ny in \"canyon\"."],
+["ma","ꦩ","mo","Like m in \"mother\"."],
+["ga","ꦒ","go","Like g in \"go\"."],
+["ba","ꦧ","bo","Like b in \"bat\"."],
+["tha","ꦛ","tho","A retroflex t: curl the tip of the tongue back. Compare ꦠ ta."],
+["nga","ꦔ","ngo","Like ng in \"sing\", even at the start of a syllable."]
+];
+const LINES=[["ana caraka","There were two messengers."],["padha suwala","They quarrelled."],["padha jayanya","They were equally strong."],["maga bathanga","And both lay dead."]];
+const MODS_C=[["1","The story of hanacaraka","The legend and the four lines","#story"],["2","Aksara nglegena","The 20 base letters","#letters"],["3","Sandhangan swara","Vowel marks i, u, é, ê, o","#m3"],["4","Panyigeg and pangkon","Final ng, r, h and silent vowels","#m4"],["5","Pasangan","Stacked consonants","#m5"],["6","Sandhangan wyanjana","Cakra, keret and pengkal","#m6"],["7","Murda, swara, rekan","Honorifics, vowels, loanwords","#m7"],["8","Pada and numerals","Punctuation, digits, a classic verse","#m8"]];
+const MODS_K=[["K1","From Kawi to carakan","How the script changed","#k1"],["K2","Kawi letters","Letters and vowel marks","#k2"],["K3","Clusters","The ancestors of pasangan","#k3"],["K4","Stone and copper","Reading inscriptions","#k4"],["K5","Old Javanese basics","Words and grammar","#k5"],["K6","Manuscripts","Lontar and kakawin","#k6"]];
+
+const $=id=>document.getElementById(id);
+let done={};
+try{done=JSON.parse(localStorage.getItem("sa-done")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("sa-done",JSON.stringify(done))}catch(e){}};
+
+/* audio: recordings by Javanese readers go in AUDIO, keyed by the Latin text (for example AUDIO["ka"]="audio/ka.mp3").
+   Until a recording exists, its button reads "Recording coming soon" and nothing plays. */
+const AUDIO={};
+const akey=t=>String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
+const say=t=>{const src=AUDIO[akey(t)];if(!src)return;try{new Audio(src).play().catch(()=>{})}catch(e){}};
+const markAudio=root=>{for(const b of root.querySelectorAll("button[data-say]")){if(AUDIO[akey(b.dataset.say)]||b.dataset.soon)continue;b.dataset.soon="1";b.disabled=true;b.classList.remove("hot");if(!b.classList.contains("kl"))b.textContent="Recording coming soon"}};
+new MutationObserver(()=>markAudio(document.body)).observe(document.body,{childList:true,subtree:true});
+/* progress */
+const prog=()=>{const n=L.filter(l=>done[l[0]]).length;$("progTxt").textContent=n+" of 20 letters traced";$("progBar").style.width=(n*5)+"%"};
+
+/* home */
+const modHTML=(m,open)=>open?`<a class="card mod" href="${m[3]}"><div class="n">Module ${m[0]}</div><h3>${m[1]}</h3><p>${m[2]}</p><span class="tag">${mdone[(/^K/.test(m[0])?"":"m")+m[0].toLowerCase()]?"Done":"Open"}</span></a>`:`<div class="card mod lock"><div class="n">Module ${m[0]}</div><h3>${m[1]}</h3><p>${m[2]}</p><span class="tag">Coming soon</span></div>`;
+let mdone={};try{mdone=JSON.parse(localStorage.getItem("sa-mods")||"{}")}catch(e){}
+const drawMap=()=>{$("modsC").innerHTML=MODS_C.map(m=>modHTML(m,!!m[3])).join("");$("modsK").innerHTML=MODS_K.map(m=>modHTML(m,!!m[3])).join("")};
+
+
+/* story */
+$("lines").innerHTML=LINES.map((ln,i)=>{const s=L.slice(i*5,i*5+5);return `<div class="card line"><div class="jv">${s.map(x=>x[1]).join("")}</div><div><div class="lat">${s.map(x=>x[0]).join(" ")}</div><div class="mean"><i>${ln[0]}</i> · ${ln[1]}</div><button class="btn" data-say="${s.map(x=>x[2]).join(" ")}">Listen</button></div></div>`}).join("");
+document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)say(b.dataset.say)});
+
+/* letters */
+let cur=0;
+const drawGrid=()=>{$("grid").innerHTML=L.map((l,i)=>`<button class="cell${done[l[0]]?" done":""}" data-i="${i}" aria-pressed="${i===cur}" aria-label="${l[0]}"><span class="jv">${l[1]}</span><span>${l[0]}</span></button>`).join("")};
+const drawDetail=()=>{const l=L[cur];$("detail").innerHTML=`<div class="gl jv">${l[1]}</div><h2>${l[0]}</h2><div class="say">Recited as “${l[2]}”</div><p>${l[3]}</p><div class="row"><button class="btn hot" data-say="${l[2]}">Listen</button><a class="btn" href="#trace" data-tr="${cur}" style="text-decoration:none;display:inline-flex;align-items:center">Trace it</a></div><div class="row"><button class="btn" id="prev">← Previous</button><button class="btn" id="next">Next →</button></div><p class="note">${done[l[0]]?"You have traced this letter.":"Not traced yet."} Line ${Math.floor(cur/5)+1} of the hanacaraka verse.</p>`};
+const setCur=i=>{cur=(i+20)%20;drawGrid();drawDetail()};
+$("grid").addEventListener("click",e=>{const c=e.target.closest(".cell");if(!c)return;setCur(+c.dataset.i);say(L[cur][2]);if(innerWidth<860)$("detail").scrollIntoView({behavior:"smooth",block:"start"})});
+$("detail").addEventListener("click",e=>{if(e.target.id==="prev")setCur(cur-1);if(e.target.id==="next")setCur(cur+1);const t=e.target.closest("[data-tr]");if(t)trSet(+t.dataset.tr)});
+
+/* trace */
+const cvG=$("cvG"),cvU=$("cvU"),gx=cvG.getContext("2d"),ux=cvU.getContext("2d");
+let ti=0,W=0,drawing=false,last=null,strokes=0;
+const fontReady=document.fonts?document.fonts.load('200px "Noto Sans Javanese"',"ꦲꦤ").catch(()=>{}):Promise.resolve();
+const glyphFont=()=>`${Math.round(W*.55)}px "Noto Sans Javanese", serif`;
+const placeGlyph=(ctx)=>{ctx.font=glyphFont();ctx.textAlign="center";ctx.textBaseline="alphabetic";const m=ctx.measureText(L[ti][1]);const h=(m.actualBoundingBoxAscent||W*.4)+(m.actualBoundingBoxDescent||0);const y=W/2+h/2-(m.actualBoundingBoxDescent||0);return y};
+const sizePad=()=>{const r=$("pad").getBoundingClientRect();const d=Math.min(devicePixelRatio||1,2);W=Math.round(r.width*d);for(const c of[cvG,cvU]){c.width=W;c.height=W}drawGuide();ux.clearRect(0,0,W,W);strokes=0};
+const drawGuide=()=>{gx.clearRect(0,0,W,W);gx.strokeStyle="rgba(93,87,107,.25)";gx.lineWidth=Math.max(1,W/300);gx.setLineDash([W/60,W/60]);gx.beginPath();gx.moveTo(0,W/2);gx.lineTo(W,W/2);gx.moveTo(W/2,0);gx.lineTo(W/2,W);gx.stroke();gx.setLineDash([]);gx.fillStyle="rgba(93,87,107,.28)";const y=placeGlyph(gx);gx.fillText(L[ti][1],W/2,y)};
+const pos=e=>{const r=cvU.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*W/r.height]};
+cvU.addEventListener("pointerdown",e=>{drawing=true;last=pos(e);strokes++;cvU.setPointerCapture(e.pointerId);dot(last)});
+cvU.addEventListener("pointermove",e=>{if(!drawing)return;const p=pos(e);ux.strokeStyle="#ED6A5A";ux.lineWidth=W/22;ux.lineCap="round";ux.lineJoin="round";ux.beginPath();ux.moveTo(last[0],last[1]);ux.lineTo(p[0],p[1]);ux.stroke();last=p});
+const stop=()=>{drawing=false};cvU.addEventListener("pointerup",stop);cvU.addEventListener("pointercancel",stop);
+const dot=p=>{ux.fillStyle="#ED6A5A";ux.beginPath();ux.arc(p[0],p[1],W/44,0,7);ux.fill()};
+const check=()=>{
+  const m=document.createElement("canvas");m.width=m.height=W;const mx=m.getContext("2d");mx.fillStyle="#000";const y=placeGlyph(mx);mx.fillText(L[ti][1],W/2,y);
+  const g=mx.getImageData(0,0,W,W).data,u=ux.getImageData(0,0,W,W).data;
+  /* tolerant zone around the glyph */
+  const z=document.createElement("canvas");z.width=z.height=W;const zx=z.getContext("2d");zx.filter=`blur(${Math.round(W/40)}px)`;zx.drawImage(m,0,0);const zd=zx.getImageData(0,0,W,W).data;
+  let gl=0,cov=0,us=0,out=0;const st=3;
+  for(let yy=0;yy<W;yy+=st)for(let xx=0;xx<W;xx+=st){const k=(yy*W+xx)*4+3;const isG=g[k]>100,isU=u[k]>60;if(isG){gl++;if(isU)cov++}if(isU){us++;if(zd[k]<20)out++}}
+  if(!us){$("trMsg").textContent="Draw over the letter first.";return}
+  const c=cov/Math.max(gl,1),s=out/us,score=Math.max(0,Math.round(100*Math.min(1,c*1.15)*(1-s)));
+  $("trScore").textContent=score+"%";
+  if(score>=70){done[L[ti][0]]=1;save();prog();drawGrid();drawPick();$("trMsg").textContent="Well done. This letter is marked as traced."}
+  else $("trMsg").textContent=c<.6?"Try to cover more of the letter.":"Stay closer to the letter's shape.";
+};
+const drawPick=()=>{$("trPick").innerHTML=L.map((l,i)=>`<button data-p="${i}" aria-pressed="${i===ti}" aria-label="${l[0]}${done[l[0]]?", traced":""}" style="${done[l[0]]?"border-color:var(--coral)":""}">${l[1]}</button>`).join("")};
+const trSet=i=>{ti=(i+20)%20;$("trGl").textContent=L[ti][1];$("trName").textContent=L[ti][0]+" · recited “"+L[ti][2]+"”";$("trScore").textContent="–";$("trMsg").textContent="Trace the letter, then check.";drawPick();if(W){drawGuide();ux.clearRect(0,0,W,W)}};
+$("trPick").addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(b)trSet(+b.dataset.p)});
+$("trCheck").onclick=check;
+$("trClear").onclick=()=>{ux.clearRect(0,0,W,W);$("trScore").textContent="–";$("trMsg").textContent="Trace the letter, then check."};
+$("trNext").onclick=()=>trSet(ti+1);
+const roPad=new ResizeObserver(()=>{if($("v-trace").classList.contains("on"))fontReady.then(sizePad)});roPad.observe($("pad"));
+
+/* quiz */
+let Q=[],qi=0,qs=0,missed=[],answered=false;
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const qStart=()=>{Q=shuffle(L.map((_,i)=>i)).slice(0,10);qi=0;qs=0;missed=[];qShow()};
+const qShow=()=>{
+  if(qi>=Q.length){
+    let best=0;try{best=+localStorage.getItem("sa-best")||0;if(qs>best)localStorage.setItem("sa-best",qs)}catch(e){}
+    $("qz").innerHTML=`<h2 style="font-size:30px">${qs} out of 10</h2><p class="lede"><span>${qs===10?"A perfect round.":qs>=7?"Strong work. A little more practice and you'll have them all.":"Keep going. Tracing the letters helps them stick."}</span>${best?` <span>Your best so far: ${Math.max(best,qs)}.</span>`:""}</p>${missed.length?`<p style="margin:14px 0 0;font-weight:700">Practise these:</p><div class="miss">${missed.map(i=>`<a href="#letters" data-go="${i}" aria-label="${L[i][0]}">${L[i][1]}</a>`).join("")}</div>`:""}<div style="margin-top:18px"><button class="btn hot" id="qAgain">Play again</button></div>`;
+    return}
+  answered=false;const a=Q[qi];const opts=shuffle([a,...shuffle(L.map((_,i)=>i).filter(i=>i!==a)).slice(0,3)]);
+  $("qz").innerHTML=`<div class="qhead"><span>Letter ${qi+1} of 10</span><span>Score ${qs}</span></div><div class="gl jv">${L[a][1]}</div><div class="opts">${opts.map(o=>`<button class="btn" data-o="${o}">${L[o][0]}</button>`).join("")}</div><div id="qFb" style="margin-top:14px;min-height:48px"></div>`};
+$("qz").addEventListener("click",e=>{
+  if(e.target.id==="qAgain"){qStart();return}
+  const g=e.target.closest("[data-go]");if(g){setCur(+g.dataset.go);return}
+  const b=e.target.closest("[data-o]");if(!b||answered)return;answered=true;
+  const a=Q[qi],o=+b.dataset.o;
+  for(const x of $("qz").querySelectorAll("[data-o]")){if(+x.dataset.o===a)x.classList.add("ok");else if(x===b)x.classList.add("no")}
+  if(o===a)qs++;else missed.push(a);
+  say(L[a][2]);
+  $("qFb").innerHTML=`<span>${o===a?"Correct.":"That one is "+L[a][0]+"."}</span> <button class="btn hot" id="qNext" style="margin-left:8px">${qi<9?"Next":"See score"}</button>`;
+  $("qNext").onclick=()=>{qi++;qShow()};
+});
+
+/* script helpers */
+const CONS={h:"ꦲ",n:"ꦤ",c:"ꦕ",r:"ꦫ",k:"ꦏ",d:"ꦢ",t:"ꦠ",s:"ꦱ",w:"ꦮ",l:"ꦭ",p:"ꦥ",dh:"ꦝ",j:"ꦗ",y:"ꦪ",ny:"ꦚ",m:"ꦩ",g:"ꦒ",b:"ꦧ",th:"ꦛ",ng:"ꦔ"};
+const VS={a:"",i:"\uA9B6",u:"\uA9B8","é":"\uA9BA","ê":"\uA9BC",o:"\uA9BA\uA9B4"};
+const FIN={"":"",ng:"\uA981",r:"\uA982",h:"\uA983"};
+const PK="\uA9C0",CAKRA="\uA9BF",KERET="\uA9BD",PENGKAL="\uA9BE";
+/* J("ca.n·.dhi") turns dotted syllables into Javanese script */
+const J=src=>src.split(/[ .]/).filter(Boolean).map(sy=>{
+  let c=["ng","ny","dh","th"].find(k=>sy.startsWith(k))||sy[0],i=c.length,out=CONS[c];
+  if(sy[i]==="·")return out+PK;
+  if(sy[i]==="r"&&sy[i+1]==="ê")return out+KERET+FIN[sy.slice(i+2)];
+  let med="";
+  if(sy[i]==="r"&&VS[sy[i+1]]!==undefined){med=CAKRA;i++}
+  else if(sy[i]==="y"&&VS[sy[i+1]]!==undefined){med=PENGKAL;i++}
+  return out+med+VS[sy[i]]+FIN[sy.slice(i+1)];
+}).join("");
+const stem=i=>L[i][0].replace(/a$/,"");
+const plain=t=>t.replace(/[éê]/g,"e");
+const Wd=(d,lat,mean)=>[d.startsWith("=")?d.slice(1):J(d),lat,mean];
+
+const MODS=[
+{id:"m3",n:3,title:"Sandhangan swara",sub:"Vowel marks",
+ lede:"Every base letter says \"a\". To change the vowel, add a small mark called a sandhangan swara. The mark sits above, below or beside the letter, but you always read the letter first.",
+ items:[["ꦏꦶ","wulu","i","A small circle above: ki"],["ꦏꦸ","suku","u","A hook below and to the right: ku"],["ꦏꦺ","taling","é","Written before the letter, but read after it: ké"],["ꦏꦼ","pepet","ê","A curl above, for the short e in \"the\": kê"],["ꦏꦺꦴ","taling tarung","o","Taling before plus tarung after, wrapping the letter: ko"]],
+ builder:"vowel",
+ words:[Wd("bu.ku","buku","book"),Wd("sa.pi","sapi","cow"),Wd("ba.tu","batu","stone"),Wd("mé.ja","méja","table"),Wd("sê.ga","sêga","cooked rice"),Wd("ro.ti","roti","bread"),Wd("si.ji","siji","one"),Wd("lo.ro","loro","two"),Wd("tê.lu","têlu","three")]},
+{id:"m4",n:4,title:"Panyigeg and pangkon",sub:"Final consonants",
+ lede:"Some syllables end in a consonant. Three common endings have their own marks. For any other ending, the pangkon silences the letter's vowel.",
+ items:[["ꦏꦁ","cecak","-ng","A small mark above: kang"],["ꦏꦂ","layar","-r","A small mark above, named after a sail: kar"],["ꦏꦃ","wignyan","-h","A mark after the letter: kah"],["ꦏ꧀","pangkon","no vowel","Silences the vowel, mainly at the end of a sentence: k"]],
+ builder:"final",
+ note:"Pangkon is mostly used at the end of a sentence. Inside a sentence, a dead consonant joins the next letter with a pasangan instead, which is Module 5.",
+ words:[Wd("gu.nung","gunung","mountain"),Wd("pa.sar","pasar","market"),Wd("ho.mah","omah","house"),Wd("wa.yang","wayang","shadow puppetry"),Wd("ku.cing","kucing","cat"),Wd("kur.si","kursi","chair"),Wd("ma.nu.k·","manuk","bird"),Wd("da.la.n·","dalan","road"),Wd("hi.wa.k·","iwak","fish")]},
+{id:"m5",n:5,title:"Pasangan",sub:"Stacked consonants",
+ lede:"When a word ends in a dead consonant and the next syllable begins with another, the second letter takes its pasangan form. The pasangan tucks under the first letter and silences its vowel, so no pangkon is needed.",
+ builder:"pas",
+ note:"A few pasangan, such as those for ha, sa and pa, sit beside the letter rather than under it.",
+ words:[Wd("ca.n·.dhi","candhi","temple"),Wd("pa.n·.dha.wa","Pandhawa","the five Pandawa brothers"),Wd("ma.nga.n· sê.ga","mangan sêga","eat rice"),Wd("da.la.n· gê.dhé","dalan gêdhé","big road"),Wd("ma.nu.k· ma.bur","manuk mabur","the bird flies"),Wd("trê.s·.na","trêsna","love")]},
+{id:"m6",n:6,title:"Sandhangan wyanjana",sub:"Consonant clusters",
+ lede:"Three marks add r, rê or y straight after a consonant, inside one syllable. They let you write clusters like kr- and ty- without a pasangan.",
+ items:[["ꦏꦿ","cakra","+r","Adds r after the letter: kra"],["ꦏꦽ","keret","+rê","Adds rê after the letter: krê"],["ꦏꦾ","pengkal","+y","Adds y after the letter: kya"]],
+ builder:"wy",
+ words:[Wd("kra.to.n·","kraton","palace"),Wd("pra.ja","praja","realm, state"),Wd("krê.tê.g·","krêtêg","bridge"),Wd("trê.s·.na","trêsna","love"),Wd("sa.tya","satya","loyal"),Wd("wi.dya","widya","knowledge")]},
+{id:"m7",n:7,title:"Murda, swara, rekan",sub:"Special letters",
+ lede:"Three sets of extra letters. Aksara murda honour names and titles, aksara swara write vowels at the start of borrowed words and names, and aksara rekan write sounds from Arabic and other languages.",
+ groups:[
+  ["Aksara murda: honorific letters",[["ꦟ","Na"],["ꦑ","Ka"],["ꦡ","Ta"],["ꦯ","Sa"],["ꦦ","Pa"],["ꦘ","Nya"],["ꦓ","Ga"],["ꦨ","Ba"]],"Used in the names of respected people, places and titles. Many writers use one murda per name, on its first letter that has a murda form."],
+  ["Aksara swara: vowel letters",[["ꦄ","A"],["ꦆ","I"],["ꦈ","U"],["ꦌ","E"],["ꦎ","O"]],"Used for vowels at the start of foreign words and names. Native Javanese words starting with a vowel use ꦲ ha."],
+  ["Aksara rekan: loanword sounds",[["ꦏ꦳","kh"],["ꦥ꦳","f"],["ꦢ꦳","dz"],["ꦒ꦳","gh"],["ꦗ꦳","z"]],"A base letter plus three dots (cecak telu) gives a sound Javanese doesn't have natively."]],
+ words:[Wd("=\uA9AF\uA9B8"+J("ra.kar.ta"),"Surakarta","the court city of Solo"),Wd("=\uA986"+J("n·.do.né.si.ya"),"Indonesia","Indonesia"),Wd("=ꦥ꦳"+J("jar"),"fajar","dawn")],
+ quizItems:true},
+{id:"m8",n:8,title:"Pada and numerals",sub:"Punctuation and numbers",
+ lede:"Javanese script is written without spaces between words. Pada marks show where phrases, sentences and verses begin and end, and the script has its own ten digits.",
+ items:[["꧋","pada adeg-adeg","start","Opens a paragraph or a verse"],["꧈","pada lingsa","pause","A short pause, like a comma; also ends a line of verse"],["꧉","pada lungsi","stop","Ends a sentence or a verse, like a full stop"],["꧇","pada pangkat","frame","Placed around numbers so they aren't read as letters"],["꧁ ꧂","rerenggan","ornament","Decorative marks that frame a title"]],
+ numbers:true,verse:true,
+ words:[["꧇꧗꧇","7","seven"],["꧇꧒꧐꧇","20","twenty"],["꧇꧑꧗꧕꧕꧇","1755","1755, the founding of Yogyakarta"],["꧇꧒꧐꧒꧖꧇","2026","2026"]],
+ quizItems:true}
+];
+const DIG="꧐꧑꧒꧓꧔꧕꧖꧗꧘꧙";
+/* Kawi helpers */
+const KX=n=>String.fromCodePoint(0x11F00+n);
+const KC={k:0x12,kh:0x13,g:0x14,gh:0x15,ng:0x16,c:0x17,ch:0x18,j:0x19,jh:0x1A,ny:0x1B,"ṭ":0x1C,"ṭh":0x1D,"ḍ":0x1E,"ḍh":0x1F,"ṇ":0x20,t:0x21,th:0x22,d:0x23,dh:0x24,n:0x25,p:0x26,ph:0x27,b:0x28,bh:0x29,m:0x2A,y:0x2B,r:0x2C,l:0x2D,w:0x2E,"ś":0x2F,"ṣ":0x30,s:0x31,h:0x32};
+const KVS={a:"",ā:KX(0x34),i:KX(0x36),ī:KX(0x37),u:KX(0x38),ū:KX(0x39),e:KX(0x3E),ai:KX(0x3F),ê:KX(0x40),o:KX(0x3E)+KX(0x34)};
+const KIV={a:0x04,ā:0x05,i:0x06,ī:0x07,u:0x08,ū:0x09,e:0x0E,ai:0x0F,o:0x10};
+const KFIN={"":"",ng:KX(0x01),h:KX(0x03),r:KX(0x02)};
+const KILL=KX(0x41),CONJ=KX(0x42);
+const KCK=Object.keys(KC).sort((a,b)=>b.length-a.length);
+const KVK=Object.keys(KVS).sort((a,b)=>b.length-a.length);
+/* JK("s+.wa.s+.ti"): "+" joins to the next letter, "·" kills the vowel */
+const JK=src=>src.split(" ").map(w=>w.split(".").filter(Boolean).map(sy=>{
+  let c=KCK.find(k=>sy.startsWith(k)),i=c?c.length:0,out;
+  if(!c){const v=KVK.find(k=>sy.startsWith(k));return KX(KIV[v])+KFIN[sy.slice(v.length)]}
+  out=KX(KC[c]);
+  if(sy[i]==="+")return out+CONJ;
+  if(sy[i]==="·")return out+KILL;
+  const v=KVK.find(k=>sy.slice(i).startsWith(k));
+  return out+KVS[v]+KFIN[sy.slice(i+v.length)];
+}).join("")).join(" ");
+const KW=(d,lat,mean)=>[JK(d),lat,mean];
+const KLET=["ka","kha","ga","gha","nga","ca","cha","ja","jha","nya","ṭa","ṭha","ḍa","ḍha","ṇa","ta","tha","da","dha","na","pa","pha","ba","bha","ma","ya","ra","la","wa","śa","ṣa","sa","ha"];
+const kg=l=>KX(KC[l.replace(/a$/,"")]);
+/* carakan letter -> Kawi ancestor */
+const ANC={ha:"h",na:"n",ca:"c",ra:"r",ka:"k",da:"d",ta:"t",sa:"s",wa:"w",la:"l",pa:"p",dha:"ḍ",ja:"j",ya:"y",nya:"ny",ma:"m",ga:"g",ba:"b",tha:"ṭ",nga:"ng"};
+const KDIG=n=>[...String(n)].map(d=>KX(0x50+ +d)).join("");
+let KB={c:0,v:"a",f:"",c2:27};
+const kbOut=k=>{const s=KLET[KB.c].replace(/a$/,""),g=kg(KLET[KB.c]);
+  if(k==="kv")return KB.f==="·"?[g+KILL,s]:[g+KVS[KB.v]+KFIN[KB.f],s+KB.v+KB.f];
+  return[g+CONJ+kg(KLET[KB.c2])+KVS[KB.v],s+KLET[KB.c2].replace(/a$/,"")+KB.v]};
+const ksel=(id,val,lab)=>`<label for="${id}">${lab}</label><select id="${id}">${KLET.map((l,i)=>`<option value="${i}"${i===val?" selected":""}>${kg(l)}  ${l}</option>`).join("")}</select>`;
+const KVO=[["a","a"],["ā","ā"],["i","i"],["ī","ī"],["u","u"],["ū","ū"],["e","e"],["ê","ê"],["o","o"],["ai","ai"]];
+const kbHTML=k=>{const [g,lat]=kbOut(k);
+  let ctl=k==="kv"?ksel("kbC",KB.c,"Letter")+`<label>Ending</label>`+chips("kf",[["","none"],["ng","anusvara ng"],["h","visarga h"],["r","repha r"],["·","killer"]],KB.f):ksel("kbC",KB.c,"First letter")+ksel("kbC2",KB.c2,"Joined letter");
+  ctl+=`<label>Vowel</label>`+chips("kv",KVO,KB.v,k==="kv"&&KB.f==="·");
+  return `<div class="bout"><span class="kw">${g}</span><b>${lat}</b><small>${k==="kc"?kg(KLET[KB.c])+" + conjoiner + "+kg(KLET[KB.c2]):""}</small><button class="btn hot" style="margin-top:8px" data-say="${plain2(lat)}">Listen</button></div><div class="ctl">${ctl}</div>`};
+const plain2=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const TL=[["700s CE","Scripts from South India's Pallava tradition are carved in Java, such as the Canggal inscription of 732 CE, in Sanskrit."],["760 CE","The Dinoyo inscription near Malang is an early example of Kawi script."],["804 CE","The Sukabumi inscription is often cited as the earliest dated text in the Old Javanese language."],["800s–1400s","Kawi is the script of Medang (Mataram), Kediri, Singhasari and Majapahit, on stone, copper plates and palm leaf."],["1365 CE","Mpu Prapanca completes the Nagarakretagama at the Majapahit court."],["1500s–1600s","Kawi letter shapes develop into the Javanese carakan you already know, and into Balinese script."]];
+const KAKAWIN=[["Kakawin Ramayana","Old Javanese retelling of the Ramayana, usually dated to the Medang period"],["Arjunawiwaha","By Mpu Kanwa, 11th century, at the court of Airlangga"],["Sutasoma","By Mpu Tantular, 14th century, Majapahit"],["Nagarakretagama (Deśawarṇana)","By Mpu Prapanca, 1365, a portrait of Majapahit"]];
+const SUTA=[JK("bhi.n+.ne.ka tu.ng+.ga.l· i.ka"),"Bhinneka tunggal ika","Different, yet one"],SUTA2=[JK("ta.n· ha.na dhar.ma ma.ng+.r+.wa"),"tan hana dharma mangrwa","There is no duality in truth"];
+const kawiMods=[
+{id:"k1",n:"K1",kawi:1,title:"From Kawi to carakan",sub:"Kawi track",
+ lede:"Kawi is the ancestor of the carakan letters you learned in Part 1. It was written in Java for about 800 years, from the 700s to the 1400s, and its shapes slowly turned into the ones used today.",
+ custom:()=>`<div class="blk"><h2>About 1,000 years of change</h2><div class="tl">${TL.map(t=>`<div class="tli"><b>${t[0]}</b><p>${t[1]}</p></div>`).join("")}</div><p class="note">Dates are approximate. Explore these kingdoms and their temples on <a href="https://candi-atlas.netlify.app">The Candi Atlas</a>.</p></div>
+ <div class="blk"><h2>Letter by letter</h2><p class="lede" style="margin-top:0">Each carakan letter beside its Kawi ancestor. Some shapes have barely changed, while others have changed a lot.</p><div class="chips" data-cmp><button data-cmpv="both" aria-pressed="true">Both</button><button data-cmpv="kawi" aria-pressed="false">Kawi only</button><button data-cmpv="jv" aria-pressed="false">Carakan only</button></div><div class="cmp" id="cmp">${L.map(l=>`<div class="card cpi"><span class="jv">${l[1]}</span><span class="kw">${kg(ANC[l[0]]+"a")}</span><small>${l[0]}</small></div>`).join("")}</div></div>`,
+ words:L.map(l=>[kg(ANC[l[0]]+"a"),l[0],"carakan "+l[1]]).slice(0,8),
+ pool:L.map(l=>[kg(ANC[l[0]]+"a"),l[0]])},
+{id:"k2",n:"K2",kawi:1,title:"Kawi letters and vowel marks",sub:"Kawi track",
+ lede:"Kawi has more letters than carakan, because it also wrote Sanskrit. The extra letters cover aspirated sounds such as kh and bh, retroflex ṭ, ḍ and ṇ, and three kinds of s. Vowel marks work much as in carakan, and long vowels have their own marks.",
+ custom:()=>`<div class="blk"><h2>The consonants</h2><p class="lede" style="margin-top:0">Coral names are letters carakan doesn't use for everyday Javanese. </p><div class="pgrid">${KLET.map(l=>`<button class="kl" data-say="${plain2(l)}"><span class="kw">${kg(l)}</span><small style="${ANCV.includes(l)?"":"color:var(--coral)"}">${l}</small></button>`).join("")}</div></div>
+ <div class="blk"><h2>Build a syllable</h2><p class="lede" style="margin-top:0">The anusvara, visarga and repha work like cecak, wignyan and layar. The killer works like pangkon.</p><div class="card bld" id="bld" data-k="kv">${kbHTML("kv")}</div></div>`,
+ words:[KW("ra.tu","ratu","ruler"),KW("de.wa","dewa","god"),KW("bhū.mi","bhūmi","earth, land"),KW("gu.ru","guru","teacher"),KW("ka.wi","kawi","poet"),KW("sang","sang","honorific for a person"),KW("rā.ja","rāja","king"),KW("i.ki","iki","this")]},
+{id:"k3",n:"K3",kawi:1,title:"Clusters and conjuncts",sub:"Kawi track",
+ lede:"Kawi joins consonants with a sign called the conjoiner, which turns the second letter into a small form tucked under the first. This is the ancestor of the carakan pasangan.",
+ custom:()=>`<div class="blk"><h2>Build a cluster</h2><div class="card bld" id="bld" data-k="kc">${kbHTML("kc")}</div></div>
+ <div class="blk"><h2>Joined forms after ka</h2><div class="pgrid">${Object.keys(ANC).map(k=>ANC[k]+"a").map(l=>`<div><span class="kw">${kg("ka")+CONJ+kg(l)}</span><small>k + ${l}</small></div>`).join("")}</div></div>`,
+ words:[KW("s+.wa.s+.ti","swasti","hail, may it be well"),KW("ś+.rī","śrī","glorious, an honorific"),KW("w+.wang","wwang","person"),KW("r+.wa","rwa","two"),KW("ma.ng+.r+.wa","mangrwa","to be two"),KW("bhi.n+.ne.ka","bhinneka","different")]},
+{id:"k4",n:"K4",kawi:1,title:"Reading stone and copper",sub:"Kawi track",
+ lede:"Most Kawi that survives from early Java is carved on stone or engraved on copper plates. Inscriptions usually open with a blessing and a date in the Saka era, then name the ruler and record a grant of land.",
+ custom:()=>`<div class="blk"><h2>The opening formula</h2><div class="card verse"><div class="kw">${JK("s+.wa.s+.ti śa.ka.war.ṣā.tī.ta")}</div><p><b>swasti śakawarṣātīta</b> · Hail! Years of the Saka era elapsed… <button class="btn" data-say="swasti sakawarsatita">Listen</button></p></div></div>
+ <div class="blk"><h2>Convert a Saka year</h2><p class="lede" style="margin-top:0">Add 78 to a Saka year to get the approximate year CE.</p><div class="card" style="padding:18px;margin-top:12px"><div class="numin"><label for="sakaIn" style="font-weight:700">Saka year</label><input id="sakaIn" inputmode="numeric" value="726" maxlength="5"></div><div class="kw numout" id="sakaKw"></div><p id="sakaCe" style="font-weight:700;margin:4px 0 0"></p><div class="chips" style="margin-top:12px">${[[726,"Sukabumi inscription"],[1215,"Majapahit founded"],[1287,"Nagarakretagama"]].map(x=>`<button data-saka="${x[0]}">${x[1]}</button>`).join("")}</div><div class="pgrid" style="margin-top:14px">${[...Array(10)].map((_,i)=>`<div><span class="kw">${KX(0x50+i)}</span><small>${i}</small></div>`).join("")}</div></div></div>
+ <div class="blk"><h2>Tips for worn surfaces</h2><ul class="tips"><li>Work from a rubbing or a photo lit from the side, which makes shallow strokes stand out.</li><li>Find the date and the ruler's name first: they follow set patterns and anchor the rest.</li><li>Expect letter shapes to change with period and place. Early Kawi is rounder, and later East Javanese hands are squarer.</li></ul></div>`,
+ words:[KW("s+.wa.s+.ti","swasti","hail"),KW("śa.ka","śaka","the Saka era"),KW("war.ṣa","warṣa","year"),KW("ś+.rī","śrī","glorious"),KW("ma.hā.rā.ja","mahārāja","great king"),KW("ra.k+.r+.yā.n·","rakryān","a high title")]},
+{id:"k5",n:"K5",kawi:1,title:"Old Javanese basics",sub:"Kawi track",
+ lede:"Old Javanese is the ancestor of modern Javanese. Its grammar is Austronesian, but much of its vocabulary comes from Sanskrit, often keeping Sanskrit's long vowels. The speech levels of modern Javanese, ngoko and krama, are largely absent.",
+ custom:()=>`<div class="blk"><h2>Words you'll meet often</h2><div class="card" style="padding:4px 14px 10px;margin-top:12px"><table class="mtab"><thead><tr><th>Kawi</th><th>Word</th><th>Meaning</th></tr></thead><tbody>${VOC.map(v=>`<tr><td class="kw" style="font-size:28px">${v[0]}</td><td><b>${v[1]}</b></td><td>${v[2]}</td></tr>`).join("")}</tbody></table></div></div>`,
+ words:[KW("w+.wang","wwang","person"),KW("ha.na","hana","there is"),KW("ta.n·","tan","not"),KW("mang.ka.na","mangkana","thus"),KW("ri","ri","at, in, to"),KW("i.ka","ika","that")]},
+{id:"k6",n:"K6",kawi:1,title:"Manuscripts and kakawin",sub:"Kawi track",
+ lede:"Kakawin are long Old Javanese poems in Indian metres, written on lontar, strips of palm leaf. Many survived because they were copied in Bali and Lombok, often in Balinese script, which also grew out of Kawi.",
+ custom:()=>`<div class="blk"><h2>Four famous kakawin</h2><div class="marks">${KAKAWIN.map(k=>`<div class="card" style="padding:12px 16px"><b style="font-size:17px">${k[0]}</b><p style="margin:4px 0 0;color:var(--soft);font-size:15px">${k[1]}</p></div>`).join("")}</div></div>
+ <div class="blk"><h2>A line from Sutasoma</h2><p class="lede" style="margin-top:0">The source of Indonesia's national motto, from Mpu Tantular's kakawin. Spaces between words are added here to help you read.</p><div class="card verse">${[SUTA,SUTA2].map(v=>`<div class="kw">${v[0]}</div><p><b>${v[1]}</b> · ${v[2]} <button class="btn" data-say="${v[1]}">Listen</button></p>`).join("")}</div><p class="note">To check against a published edition before launch.</p></div>`,
+ words:[KW("ka.ka.wi.n·","kakawin","Old Javanese court poem"),KW("lo.n·.ta.r·","lontar","palm-leaf manuscript"),KW("ka.wi","kawi","poet"),KW("s+.wa.s+.ti","swasti","hail"),KW("dhar.ma","dharma","duty, truth"),KW("tu.ng+.ga.l·","tunggal","one")]}
+];
+const ANCV=Object.values(ANC).map(x=>x+"a");
+const VOC=[[JK("w+.wang"),"wwang","person"],[JK("ra.tu"),"ratu","ruler"],[JK("bhū.mi"),"bhūmi","land, earth"],[JK("sang"),"sang","honorific for a person"],[JK("i.ki"),"iki","this"],[JK("i.ka"),"ika","that"],[JK("ri"),"ri","at, in, to"],[JK("ha.na"),"hana","there is, exists"],[JK("ta.n·"),"tan","not"],[JK("mang.ka.na"),"mangkana","thus, so"],[JK("dhar.ma"),"dharma","duty, law, truth"],[JK("r+.wa"),"rwa","two"]];
+MODS.push(...kawiMods);
+const sakaUpd=()=>{const i=$("sakaIn");if(!i)return;const d=i.value.replace(/\D/g,"");$("sakaKw").textContent=d?KDIG(d):"";$("sakaCe").textContent=d?"≈ "+(+d+78)+" CE":""};
+
+const VERSE=[[J("ming.kar ming.ku.ring hang.ka.ra"),"Mingkar-mingkuring angkara","Turning away from greed and anger"],[J("ha.ga.ma ha.gê.ming ha.ji"),"agama ageming aji","Religion is the garment of the noble"]];
+
+let B={c:4,v:"a",f:"",w:"cakra",c2:2};
+const bOut=k=>{const c=L[B.c][1],s=stem(B.c);
+  if(k==="vowel")return[c+VS[B.v],s+B.v];
+  if(k==="final")return B.f==="·"?[c+PK,s]:[c+VS[B.v]+FIN[B.f],s+B.v+B.f];
+  if(k==="wy")return B.w==="keret"?[c+KERET,s+"rê"]:B.w==="cakra"?[c+CAKRA+VS[B.v],s+"r"+B.v]:[c+PENGKAL+VS[B.v],s+"y"+B.v];
+  return[c+PK+L[B.c2][1],s+L[B.c2][0]]};
+const sel=(id,val,lab)=>`<label for="${id}">${lab}</label><select id="${id}">${L.map((l,i)=>`<option value="${i}"${i===val?" selected":""}>${l[1]}  ${l[0]}</option>`).join("")}</select>`;
+const chips=(key,opts,val,dis)=>`<div class="chips" data-k="${key}">${opts.map(o=>`<button data-val="${o[0]}" aria-pressed="${o[0]===val}"${dis?" disabled":""}>${o[1]}</button>`).join("")}</div>`;
+const VOPTS=[["a","a"],["i","i"],["u","u"],["é","é"],["ê","ê"],["o","o"]];
+const bHTML=k=>{
+  const [g,lat]=bOut(k);
+  let ctl="";
+  if(k==="pas")ctl=sel("bC",B.c,"Dead consonant (end of a word)")+sel("bC2",B.c2,"Next letter");
+  else{ctl=sel("bC",B.c,"Letter");
+    if(k==="wy")ctl+=`<label>Cluster</label>`+chips("w",[["cakra","cakra +r"],["keret","keret +rê"],["pengkal","pengkal +y"]],B.w);
+    if(k==="final")ctl+=`<label>Ending</label>`+chips("f",[["","none"],["ng","cecak ng"],["r","layar r"],["h","wignyan h"],["·","pangkon"]],B.f);
+    ctl+=`<label>Vowel</label>`+chips("v",VOPTS,B.v,(k==="final"&&B.f==="·")||(k==="wy"&&B.w==="keret"));}
+  return `<div class="bout"><span class="jv">${g}</span><b>${lat}</b><small>${k==="pas"?L[B.c][1]+" + pasangan "+L[B.c2][1]:""}</small><button class="btn hot" style="margin-top:8px" data-say="${plain(lat)}">Listen</button></div><div class="ctl">${ctl}</div>`};
+
+let MQ=null;
+const mQuiz=m=>{const pool=m.pool?m.pool.concat(m.words.map(w=>[w[0],w[1]])).filter((x,i,a)=>a.findIndex(y=>y[1]===x[1])===i):m.quizItems?(m.groups?m.groups.flatMap(g=>g[1].map(x=>[x[0],x[1]])):m.items.map(x=>[x[0],x[1]])).concat(m.words.map(w=>[w[0],w[1]])):m.words.map(w=>[w[0],w[1]]);
+  const qs=shuffle(pool).slice(0,5);MQ={m,pool,qs,i:0,s:0,done:false};mqShow()};
+const mqShow=()=>{const q=MQ;const el=$("mq");if(!el)return;
+  if(q.i>=q.qs.length){if(q.s>=4){mdone[q.m.id]=1;try{localStorage.setItem("sa-mods",JSON.stringify(mdone))}catch(e){}drawMap()}
+    el.innerHTML=`<h3 style="font-size:24px">${q.s} out of ${q.qs.length}</h3><p class="lede">${q.s>=4?"Module complete. It's marked as done on the course map.":"Score 4 or more to complete the module."}</p><button class="btn hot" id="mqAgain" style="margin-top:12px">Try again</button>`;return}
+  const a=q.qs[q.i];const opts=shuffle([a,...shuffle(q.pool.filter(x=>x[1]!==a[1])).slice(0,3)]);
+  el.innerHTML=`<div class="qhead"><span>Question ${q.i+1} of ${q.qs.length}</span><span>Score ${q.s}</span></div><div class="gl ${q.m.kawi?"kw":"jv"}">${a[0]}</div><div class="opts">${opts.map(o=>`<button class="btn" data-mo="${o[1]}">${o[1]}</button>`).join("")}</div><div id="mqFb" style="margin-top:14px;min-height:48px"></div>`;q.done=false};
+
+const renderMod=id=>{
+  const k=MODS.findIndex(m=>m.id===id),m=MODS[k];
+  const F=m.kawi?"kw":"jv";let h=`<div class="mh">Module ${m.n} · ${m.sub}</div><h1 style="font-size:clamp(32px,5vw,46px);margin-top:6px">${m.title}</h1><p class="lede">${m.lede}</p>`;
+  if(m.items)h+=`<div class="blk"><h2>The marks</h2><div class="marks">${m.items.map(x=>`<div class="card mk"><span class="jv">${x[0]}</span><div><b>${x[1]}</b> <span class="snd">${x[2]}</span><p>${x[3]}</p></div></div>`).join("")}</div></div>`;
+  if(m.groups)h+=m.groups.map(g=>`<div class="blk"><h2>${g[0]}</h2><p class="lede" style="margin-top:0">${g[2]}</p><div class="pgrid">${g[1].map(x=>`<div><span class="jv">${x[0]}</span><small>${x[1]}</small></div>`).join("")}</div></div>`).join("");
+  if(m.builder)h+=`<div class="blk"><h2>Build a syllable</h2><p class="lede" style="margin-top:0">Pick the parts and watch the syllable assemble.</p><div class="card bld" id="bld" data-k="${m.builder}">${bHTML(m.builder)}</div>${m.note?`<p class="note">${m.note}</p>`:""}</div>`;
+  if(m.builder==="pas")h+=`<div class="blk"><h2>All twenty pasangan</h2><p class="lede" style="margin-top:0">Each one shown under ꦏ ka, the way it appears after a dead k.</p><div class="pgrid">${L.map(l=>`<div><span class="jv">ꦏ${PK}${l[1]}</span><small>k + ${l[0]}</small></div>`).join("")}</div></div>`;
+  if(m.numbers)h+=`<div class="blk"><h2>Write a number</h2><div class="card" style="padding:18px;margin-top:12px"><div class="numin"><label for="numIn" style="font-weight:700">Number</label><input id="numIn" inputmode="numeric" value="2026" maxlength="12"></div><div class="jv numout" id="numOut"></div><div class="pgrid" style="margin-top:12px">${[...DIG].map((d,i)=>`<div><span class="jv">${d}</span><small>${i}</small></div>`).join("")}</div></div></div>`;
+  if(m.custom)h+=m.custom();
+  if(m.verse)h+=`<div class="blk"><h2>Read a classic verse</h2><p class="lede" style="margin-top:0">The opening and closing lines of the Pangkur verse that begins Serat Wedhatama, by Mangkunegara IV. </p><div class="card verse">${VERSE.map((v,i)=>`<div class="jv">${i?"":"꧋"}${v[0]}${i?"꧉":"꧈"}</div><p><b>${v[1]}</b> · ${v[2]} <button class="btn" data-say="${plain(v[1])}" style="margin-left:6px">Listen</button></p>`).join("")}</div><p class="note">To check against a published edition before launch.</p></div>`;
+  h+=`<div class="blk"><h2>Read these</h2><p class="lede" style="margin-top:0">Try to read each one, then tap to check.</p><div class="words">${m.words.map((w,i)=>`<button class="word" data-w="${i}"><span class="${F}">${w[0]}</span><span class="ans">tap to check</span></button>`).join("")}</div></div>`;
+  h+=`<div class="blk"><h2>Check yourself</h2><div class="card mq" id="mq"></div></div>`;
+  const prev=k?"#"+MODS[k-1].id:"#letters",next=MODS[k+1]?"#"+MODS[k+1].id:"#quiz";
+  h+=`<div class="pn"><a class="btn" href="${prev}">← Previous module</a><a class="btn hot" href="${next}">${MODS[k+1]?"Next: "+MODS[k+1].sub:"Go to the quiz"} →</a></div>`;
+  const v=$("v-mod");v.innerHTML=h;v.dataset.m=id;
+  if(m.numbers)numUpd();
+  sakaUpd();
+  mQuiz(m);
+};
+const numUpd=()=>{const i=$("numIn"),o=$("numOut");if(!i||!o)return;const d=i.value.replace(/\D/g,"");o.textContent=d?"꧇"+[...d].map(x=>DIG[+x]).join("")+"꧇":""};
+$("v-mod").addEventListener("input",e=>{if(e.target.id==="numIn")numUpd();if(e.target.id==="sakaIn")sakaUpd()});
+const rb=()=>{const b=$("bld"),k=b.dataset.k,kw=k[0]==="k";b.innerHTML=(kw?kbHTML:bHTML)(k);return (kw?kbOut:bOut)(k)[1]};
+$("v-mod").addEventListener("change",e=>{const id=e.target.id,v=+e.target.value;if(id==="bC")B.c=v;else if(id==="bC2")B.c2=v;else if(id==="kbC")KB.c=v;else if(id==="kbC2")KB.c2=v;else return;rb()});
+$("v-mod").addEventListener("click",e=>{
+  const ch=e.target.closest(".chips button");
+  const cm=e.target.closest("[data-cmpv]");
+  if(cm){for(const x of cm.parentNode.children)x.setAttribute("aria-pressed",x===cm);$("cmp").dataset.show=cm.dataset.cmpv;return}
+  const sk=e.target.closest("[data-saka]");if(sk){$("sakaIn").value=sk.dataset.saka;sakaUpd();return}
+  if(ch&&ch.parentNode.dataset.k){const key=ch.parentNode.dataset.k;if(key[0]==="k")KB[key.slice(1)]=ch.dataset.val;else B[key]=ch.dataset.val;say(plain2(rb()));return}
+  const w=e.target.closest(".word");
+  if(w){const m=MODS.find(x=>x.id===$("v-mod").dataset.m),it=m.words[+w.dataset.w];w.dataset.open="";w.querySelector(".ans").innerHTML=`<b>${it[1]}</b><br>${it[2]}`;say(plain2(it[1]));return}
+  if(e.target.id==="mqAgain"){mQuiz(MQ.m);return}
+  const o=e.target.closest("[data-mo]");
+  if(o&&MQ&&!MQ.done){MQ.done=true;const a=MQ.qs[MQ.i];for(const x of $("mq").querySelectorAll("[data-mo]")){if(x.dataset.mo===a[1])x.classList.add("ok");else if(x===o)x.classList.add("no")}
+    if(o.dataset.mo===a[1])MQ.s++;
+    $("mqFb").innerHTML=`<span>${o.dataset.mo===a[1]?"Correct.":"That one is "+a[1]+"."}</span> <button class="btn hot" id="mqNext" style="margin-left:8px">${MQ.i<MQ.qs.length-1?"Next":"See score"}</button>`;
+    $("mqNext").onclick=()=>{MQ.i++;mqShow()}}
+});
+
+/* routes */
+const views=["home","story","letters","trace","quiz","mod"];
+const route=()=>{const h=location.hash.slice(1);const isM=MODS.some(m=>m.id===h);const v=isM?"mod":views.includes(h)?h:"home";if(isM)renderMod(h);for(const x of views)$("v-"+x).classList.toggle("on",x===v);for(const a of document.querySelectorAll("nav a")){const on=a.getAttribute("href")==="#"+(isM?(h[0]==="k"?"k1":h):v);a.setAttribute("aria-current",on?"page":"false");if(on)a.scrollIntoView({block:"nearest",inline:"nearest"})}if(v==="trace")fontReady.then(sizePad);if(v==="quiz"&&!Q.length)qStart();scrollTo(0,0)};
+addEventListener("hashchange",route);
+
+prog();drawMap();drawGrid();drawDetail();trSet(0);route();setLang(LANG);
+}
+</script>
+</body>
+</html>

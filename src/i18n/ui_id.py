@@ -2,6 +2,10 @@ HTML_PAIRS = [
     ('<a class="kbub" href="/downloads/">Check out the free e‑books at the Downloadables page!</a>', '<a class="kbub" href="/id/downloads/">Lihat e‑book gratis di halaman Unduhan!</a>'),
 
     ('<a class="mdl" href="/downloads/">Downloads</a>', '<a class="mdl" href="/id/downloads/">Unduhan</a>'),
+    ('<a class="msa" href="/sinauaksara/">', '<a class="msa" href="/sinauaksara/?lang=id">'),
+    ('<a class="ebk esa" href="/sinauaksara/"><span class="ebnew">New</span><span>Learn to read Javanese script</span>', '<a class="ebk esa" href="/sinauaksara/?lang=id"><span class="ebnew">Baru</span><span>Belajar membaca aksara Jawa</span>'),
+    ('<a href="/sinauaksara/" class="fnsa">', '<a href="/sinauaksara/?lang=id" class="fnsa">'),
+    ('<span>Learn Javanese script</span>', '<span>Belajar aksara Jawa</span>'),
     ('<a class="ebk" href="/downloads/"><span class="ebnew">New</span><span>Free ebooks to download</span>', '<a class="ebk" href="/id/downloads/"><span class="ebnew">Baru</span><span>E-book gratis untuk diunduh</span>'),
     ('<a href="/downloads/" class="fndl">', '<a href="/id/downloads/" class="fndl">'),
     ('<span>Free ebooks</span>', '<span>E-book gratis</span>'),

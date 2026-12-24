@@ -127,9 +127,12 @@ open(DIST + '/sitemap.xml', 'w').write(
     f'<url><loc>{BASE}/trip/</loc><lastmod>{today}</lastmod></url>\n'
     f'<url><loc>{BASE}/id/trip/</loc><lastmod>{today}</lastmod></url>\n'
     f'<url><loc>{BASE}/about/</loc><lastmod>{today}</lastmod></url>\n'
-    f'<url><loc>{BASE}/id/about/</loc><lastmod>{today}</lastmod></url>\n</urlset>\n')
+    f'<url><loc>{BASE}/id/about/</loc><lastmod>{today}</lastmod></url>\n'
+    f'<url><loc>{BASE}/sinauaksara/</loc><lastmod>{today}</lastmod></url>\n</urlset>\n')
 open(DIST + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
 print('built', len(en), len(idv), 'BASE', BASE)
+# Sinau Aksara (src/sinauaksara) is a self-contained page with its own EN/ID switch; copy it as is
+shutil.copytree(os.path.join(HERE, '..', 'sinauaksara'), os.path.join(DIST, 'sinauaksara'), dirs_exist_ok=True)
 exec(open(os.path.join(HERE, '..', 'downloads.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'downloads.py')})
 
 exec(open(os.path.join(HERE, '..', 'about.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'about.py')})
