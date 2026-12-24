@@ -11,6 +11,10 @@ PAGES['trip'] = {'en': dict(src='index.html', out='trip/index.html', home='/', h
                 desc='Plan a trip to the ancient temples of Indonesia: add temples from The Candi Atlas and get a driving order, day by day, with Google Maps routes.'),
      'id': dict(src='id/index.html', out='id/trip/index.html', home='/id/', here='/id/trip/', title='Perjalanan saya · The Candi Atlas',
                 desc='Rencanakan perjalanan ke candi-candi kuno di Indonesia: tambahkan candi dari The Candi Atlas dan dapatkan urutan perjalanan per hari, dengan rute Google Maps.')}
+PAGES['kingdoms'] = {'en': dict(src='index.html', out='kingdoms/index.html', home='/', here='/kingdoms/', title='Kingdoms and dynasties of ancient Indonesia · The Candi Atlas',
+                desc='The kingdoms and dynasties behind the temples of Indonesia, from Kutai around 400 to the end of Majapahit: their stories, rulers, records and temples.'),
+     'id': dict(src='id/index.html', out='id/kingdoms/index.html', home='/id/', here='/id/kingdoms/', title='Kerajaan dan wangsa Nusantara kuno · The Candi Atlas',
+                desc='Kerajaan dan wangsa di balik candi-candi Indonesia, dari Kutai sekitar tahun 400 hingga akhir Majapahit: kisah, raja, sumber sejarah, dan candinya.')}
 PAGES['styles'] = {'en': dict(src='index.html', out='styles/index.html', home='/', here='/styles/', title='How to tell the temple styles apart · The Candi Atlas',
                 desc='How the ancient temples of Indonesia differ by period and island: compare two styles side by side, then test yourself with the style quiz.'),
      'id': dict(src='id/index.html', out='id/styles/index.html', home='/id/', here='/id/styles/', title='Cara membedakan gaya candi · The Candi Atlas',
@@ -19,8 +23,9 @@ PAGES['glossary'] = {'en': dict(src='index.html', out='glossary/index.html', hom
                 desc='Words used across The Candi Atlas, from temple parts to gods and royal titles, explained simply.'),
      'id': dict(src='id/index.html', out='id/glossary/index.html', home='/id/', here='/id/glossary/', title='Glosarium istilah candi · The Candi Atlas',
                 desc='Istilah yang dipakai di The Candi Atlas, dari bagian candi hingga nama dewa dan gelar raja, dijelaskan dengan sederhana.')}
-MODE = {'trip': 'tripmode', 'styles': 'stylesmode', 'glossary': 'glossmode'}
+MODE = {'trip': 'tripmode', 'kingdoms': 'kingsmode', 'styles': 'stylesmode', 'glossary': 'glossmode'}
 NAV = {'trip': ('<a class="mtrip" href="{h}" id="tripnav">', '<a class="mtrip" href="{h}" id="tripnav" aria-current="true">'),
+       'kingdoms': ('<a class="msub" href="{h}" id="kingsnav">', '<a class="msub" href="{h}" id="kingsnav" aria-current="true">'),
        'styles': ('<a class="msub" href="{h}" id="stylesnav">', '<a class="msub" href="{h}" id="stylesnav" aria-current="true">'),
        'glossary': None}
 def one(name, k):

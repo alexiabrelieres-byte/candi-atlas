@@ -15,6 +15,8 @@ HTML_PAIRS = [
     ('<a href="/trip/" class="fntrip">', '<a href="/id/trip/" class="fntrip">'),
     ('<a class="msub" href="/styles/" id="stylesnav">', '<a class="msub" href="/id/styles/" id="stylesnav">'),
     ('<a href="/styles/" class="fnsty">', '<a href="/id/styles/" class="fnsty">'),
+    ('<a class="msub" href="/kingdoms/" id="kingsnav">', '<a class="msub" href="/id/kingdoms/" id="kingsnav">'),
+    ('<a href="/kingdoms/" class="fnking">', '<a href="/id/kingdoms/" class="fnking">'),
     ('<a href="/glossary/" class="fngl">', '<a href="/id/glossary/" class="fngl">'),
     ('<a class="tbtn" href="/#explore">← Find temples on the map</a><a class="tbtn" href="/#list">Browse the temple list</a>', '<a class="tbtn" href="/id/#explore">← Cari candi di peta</a><a class="tbtn" href="/id/#list">Lihat daftar candi</a>'),
 
