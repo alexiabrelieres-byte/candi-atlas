@@ -13,6 +13,9 @@ HTML_PAIRS = [
     ('<p class="fcreator"><a href="/about/">About the creator of this website →</a></p>', '<p class="fcreator"><a href="/id/about/">Tentang pembuat situs ini →</a></p>'),
     ('<a href="/about/" class="fnabout">', '<a href="/id/about/" class="fnabout">'), ('<span>About the creator</span>', '<span>Tentang pembuat</span>'),
     ('<a href="/trip/" class="fntrip">', '<a href="/id/trip/" class="fntrip">'),
+    ('<a class="msub" href="/styles/" id="stylesnav">', '<a class="msub" href="/id/styles/" id="stylesnav">'),
+    ('<a href="/styles/" class="fnsty">', '<a href="/id/styles/" class="fnsty">'),
+    ('<a href="/glossary/" class="fngl">', '<a href="/id/glossary/" class="fngl">'),
     ('<a class="tbtn" href="/#explore">← Find temples on the map</a><a class="tbtn" href="/#list">Browse the temple list</a>', '<a class="tbtn" href="/id/#explore">← Cari candi di peta</a><a class="tbtn" href="/id/#list">Lihat daftar candi</a>'),
 
 ('aria-label="View" hidden><button type="button" data-v="draw" aria-pressed="true">Drawing</button><button type="button" data-v="3d" aria-pressed="false">3D model</button>', 'aria-label="Tampilan" hidden><button type="button" data-v="draw" aria-pressed="true">Gambar</button><button type="button" data-v="3d" aria-pressed="false">Model 3D</button>'),
