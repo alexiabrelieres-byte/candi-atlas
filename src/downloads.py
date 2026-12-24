@@ -91,7 +91,9 @@ T = {
    descPI='The same paper models in Bahasa Indonesia.', metaP='10 A4 pages · print at 100% on thick paper · {mb} MB',
    h2m='Maps', tagME='English and Indonesian labels', tagMI='Indonesian edition',
    descME='All 122 temples on one accurate map of Indonesia, with close-ups of Central Java, East Java and Bali, a legend and a numbered list of sites. Print it for a wall or a classroom.',
-   descMI='The same map, with every label in Bahasa Indonesia.', metaM='1 page · PDF to print · A3 or A4 (A3 is easier to read)', a3='A3', a4='A4',
+   descMI='The same map, with every label in Bahasa Indonesia.',
+   descTE='Majapahit’s capital in its golden age, about 1350–1389: canals, pools, the possible palace area and 13 sites you can visit today, with a timeline. Site positions are approximate.',
+   descTI='The same map of Trowulan in Bahasa Indonesia.', metaM='1 page · PDF to print · A3 or A4 (A3 is easier to read)', a3='A3', a4='A4',
    noteH='Free, and free to share', note='You may copy, print and share everything on this page, unchanged and with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC-ND 4.0. Please do not sell them, in print or as files. Picture credits are inside each file.',
    foot='The Candi Atlas · made by Alexia Brelière-Sulistyono · <a href="/">thecandiatlas.org</a>',
    desc='Free ebooks, colouring books, word cards, paper models and maps from The Candi Atlas to download, in English and Indonesian.'),
@@ -115,7 +117,9 @@ T = {
    descPI='Gunting, lipat, dan lem tiga candi: Candi Bajang Ratu, stupa Borobudur, dan candi Siwa di Prambanan. Setiap bagian bernomor, lengkap dengan langkah-langkah pembuatan dan gambar model yang sudah jadi.', metaP='10 halaman A4 · cetak 100% di kertas tebal · {mb} MB',
    h2m='Peta', tagME='Label bahasa Inggris dan Indonesia', tagMI='Edisi bahasa Indonesia',
    descME='Peta yang sama, dengan label dalam bahasa Inggris dan Indonesia.',
-   descMI='Semua 122 candi dalam satu peta Indonesia yang akurat, dengan peta kecil Jawa Tengah, Jawa Timur, dan Bali, keterangan, serta daftar situs bernomor. Cetak untuk dinding atau kelas.', metaM='1 halaman · PDF untuk dicetak · A3 atau A4 (A3 lebih mudah dibaca)', a3='A3', a4='A4',
+   descMI='Semua 122 candi dalam satu peta Indonesia yang akurat, dengan peta kecil Jawa Tengah, Jawa Timur, dan Bali, keterangan, serta daftar situs bernomor. Cetak untuk dinding atau kelas.',
+   descTE='Peta Trowulan yang sama dalam bahasa Inggris.',
+   descTI='Ibu kota Majapahit di masa kejayaannya, sekitar 1350–1389: kanal, kolam, perkiraan kawasan istana, dan 13 situs yang bisa dikunjungi sekarang, lengkap dengan garis waktu. Letak situs kira-kira.', metaM='1 halaman · PDF untuk dicetak · A3 atau A4 (A3 lebih mudah dibaca)', a3='A3', a4='A4',
    noteH='Gratis, dan boleh dibagikan', note='Kamu boleh menyalin, mencetak, dan membagikan semua yang ada di halaman ini tanpa diubah dan dengan menyebut The Candi Atlas, di bawah lisensi Creative Commons CC BY-NC-ND 4.0. Mohon jangan dijual, baik cetak maupun berkas. Kredit gambar ada di dalam setiap berkas.',
    foot='The Candi Atlas · dibuat oleh Alexia Brelière-Sulistyono · <a href="/id/">thecandiatlas.org</a>',
    desc='E-book, buku mewarnai, kartu kata, model kertas, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
@@ -150,7 +154,9 @@ def page(k):
     pcards = mk([pE, pI] if k == 'en' else [pI, pE], t['metaP'])
     mE = ('Ancient-Temples-of-Indonesia-map', '/downloads/map-thumb-en.webp', 'Ancient Temples of Indonesia', t['tagME'], t['descME'], 'en')
     mI = ('Peta-Candi-Candi-Kuno-Indonesia', '/downloads/map-thumb-id.webp', 'Peta Candi-Candi Kuno Indonesia', t['tagMI'], t['descMI'], 'id')
-    maps = [mE, mI] if k == 'en' else [mI, mE]
+    tE = ('Trowulan-Majapahit-Royal-City-Map', '/downloads/trowulan-thumb-en.webp', 'Trowulan: Majapahit’s Royal City', t['tagE'], t['descTE'], 'en')
+    tI = ('Peta-Trowulan-Kota-Raja-Majapahit', '/downloads/trowulan-thumb-id.webp', 'Trowulan: Kota Raja Majapahit', t['tagI'], t['descTI'], 'id')
+    maps = [mE, mI, tE, tI] if k == 'en' else [mI, mE, tI, tE]
     mcards = ''.join(
         f'<article class="book map"><img src="{cv}" alt="" width="900" height="637" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
         f'<span class="tag">{tg}</span><p>{ds}</p><p class="meta">{t["metaM"]}</p><div class="dls">'
