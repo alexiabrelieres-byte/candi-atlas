@@ -19,7 +19,7 @@
 <meta property="og:locale" content="id_ID">
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "The Candi Atlas", "url": "https://thecandiatlas.org/", "inLanguage": ["en", "id"], "description": "Atlas interaktif 122 candi Hindu dan Buddha kuno di Indonesia, dari Sumatra dan Jawa hingga Bali, Sumbawa dan Kalimantan. Jelajahi menurut kerajaan dan zaman di peta dan garis waktu, baca kisah tiap candi, bandingkan gaya arsitektur dan rencanakan perjalanan.", "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono", "url": "https://alexiabrelieres.framer.website/"}}, {"@context": "https://schema.org", "@type": "Dataset", "name": "The Candi Atlas (Bahasa Indonesia)", "description": "Atlas interaktif 122 candi Hindu dan Buddha kuno di Indonesia, dari Sumatra dan Jawa hingga Bali, Sumbawa dan Kalimantan. Jelajahi menurut kerajaan dan zaman di peta dan garis waktu, baca kisah tiap candi, bandingkan gaya arsitektur dan rencanakan perjalanan.", "url": "https://thecandiatlas.org/id/", "inLanguage": "id", "keywords": ["candi", "candi Hindu", "candi Buddha", "Indonesia", "Jawa", "Majapahit", "Borobudur", "Prambanan", "arkeologi"], "spatialCoverage": {"@type": "Place", "name": "Indonesia"}, "temporalCoverage": "0400/1527", "creator": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"}, "isAccessibleForFree": true, "dateModified": "2026-12-24"}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "The Candi Atlas", "url": "https://thecandiatlas.org/", "inLanguage": ["en", "id"], "description": "Atlas interaktif 122 candi Hindu dan Buddha kuno di Indonesia, dari Sumatra dan Jawa hingga Bali, Sumbawa dan Kalimantan. Jelajahi menurut kerajaan dan zaman di peta dan garis waktu, baca kisah tiap candi, bandingkan gaya arsitektur dan rencanakan perjalanan.", "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono", "url": "https://alexiabrelieres.framer.website/"}}, {"@context": "https://schema.org", "@type": "Dataset", "name": "The Candi Atlas (Bahasa Indonesia)", "description": "Atlas interaktif 122 candi Hindu dan Buddha kuno di Indonesia, dari Sumatra dan Jawa hingga Bali, Sumbawa dan Kalimantan. Jelajahi menurut kerajaan dan zaman di peta dan garis waktu, baca kisah tiap candi, bandingkan gaya arsitektur dan rencanakan perjalanan.", "url": "https://thecandiatlas.org/id/", "inLanguage": "id", "keywords": ["candi", "candi Hindu", "candi Buddha", "Indonesia", "Jawa", "Majapahit", "Borobudur", "Prambanan", "arkeologi"], "spatialCoverage": {"@type": "Place", "name": "Indonesia"}, "temporalCoverage": "0400/1527", "creator": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"}, "isAccessibleForFree": true, "dateModified": "2026-12-25"}]</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -325,6 +325,8 @@ button,input,select{font:inherit;color:inherit}
 <style>
 .dbtns{display:flex;gap:8px;margin-bottom:14px}
 .dbtns .gbtn{flex:1;margin:0}
+.dshare{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:-4px 0 14px}.tshare{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:24px;border:2px solid var(--ink);background:var(--coral);color:#2b2833;font:inherit;font-weight:800;font-size:15px;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}.tshare:hover{transform:translate(-1px,-1px)}.tpage{font-weight:700;font-size:14px;color:inherit}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:400;background:#2b2833;color:#fff;font-weight:700;padding:10px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .tadd{flex:1;min-height:48px;border-radius:24px;border:2px solid var(--ink);background:var(--card);font-weight:700;font-size:15px;cursor:pointer}
 .tadd[aria-pressed=true]{background:var(--sage)}
 .intrip{font-size:13px;font-weight:700;color:#3d6324}
@@ -488,6 +490,7 @@ dt{color:var(--soft);font-size:14px}dd{margin:0}
       <div>
         <div class="mini" id="mini"></div>
         <div class="dbtns"><a class="gbtn" id="gmap" href="#" target="_blank" rel="noopener">Buka di Google Maps</a><button type="button" class="tadd" id="tadd" aria-pressed="false"></button></div>
+        <div class="dshare"><button type="button" class="tshare" id="tshare"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Bagikan candi ini</span></button><a class="tpage" id="tpage" href="#">Buka halaman candi ini →</a></div>
         <div class="vtabs" id="vtabs" role="group" aria-label="Tampilan" hidden><button type="button" data-v="draw" aria-pressed="true">Gambar</button><button type="button" data-v="3d" aria-pressed="false">Model 3D</button></div>
         <figure class="m3d" id="m3d" hidden><div class="m3dbox" id="m3dbox"></div><figcaption id="m3dcap"></figcaption></figure>
         <figure class="draw" id="dfig"><div id="drawing"></div><figcaption id="dcap"></figcaption><div class="dterms" id="dterms"></div></figure>
@@ -714,7 +717,7 @@ footer .fb .mark{width:28px;height:28px;color:var(--dusk)}
 }
 @media print{.fnav{display:none}}
 </style>
-<footer id="about"><div class="wrap"><div><div class="fb"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="6" width="88" height="88" fill="none" stroke="currentColor" stroke-width="5"/><rect x="20" y="20" width="60" height="60" fill="none" stroke="currentColor" stroke-width="5"/><rect x="34" y="34" width="32" height="32" fill="#ED6A5A"/><rect x="42" y="80" width="16" height="18" fill="#9BC1BC"/><rect x="42" y="2" width="16" height="18" fill="#9BC1BC"/><rect x="2" y="42" width="18" height="16" fill="#9BC1BC"/><rect x="80" y="42" width="18" height="16" fill="#9BC1BC"/></svg><b>The Candi Atlas</b></div>Tahun, kerajaan dan catatan telah dicek pada Desember 2026 dengan prasasti, UNESCO, jurnal arkeologi BRIN, Wikipedia dan katalog candi Perpustakaan Nasional (candi.perpusnas.go.id). Tahun yang masih diperdebatkan diberi tanda. Garis peta dari Natural Earth; titik dengan garis putus-putus masih perkiraan. Lihat <a href="#glossary">glosarium</a> untuk istilah yang dipakai. Gambar menunjukkan contoh umum tiap jenis situs, bukan denah terukur tiap candi.<p class="fcreator"><a href="/id/about/">Tentang pembuat situs ini →</a></p></div></div></footer>
+<footer id="about"><div class="wrap"><div><div class="fb"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="6" width="88" height="88" fill="none" stroke="currentColor" stroke-width="5"/><rect x="20" y="20" width="60" height="60" fill="none" stroke="currentColor" stroke-width="5"/><rect x="34" y="34" width="32" height="32" fill="#ED6A5A"/><rect x="42" y="80" width="16" height="18" fill="#9BC1BC"/><rect x="42" y="2" width="16" height="18" fill="#9BC1BC"/><rect x="2" y="42" width="18" height="16" fill="#9BC1BC"/><rect x="80" y="42" width="18" height="16" fill="#9BC1BC"/></svg><b>The Candi Atlas</b></div>Tahun, kerajaan dan catatan telah dicek pada Desember 2026 dengan prasasti, UNESCO, jurnal arkeologi BRIN, Wikipedia dan katalog candi Perpustakaan Nasional (candi.perpusnas.go.id). Tahun yang masih diperdebatkan diberi tanda. Garis peta dari Natural Earth; titik dengan garis putus-putus masih perkiraan. Lihat <a href="/id/glossary/">glosarium</a> untuk istilah yang dipakai. Gambar menunjukkan contoh umum tiap jenis situs, bukan denah terukur tiap candi.<p class="fcreator"><a href="/id/temples/">Semua halaman candi →</a></p><p class="fcreator"><a href="/id/about/">Tentang pembuat situs ini →</a></p></div></div></footer>
 
 <script>
 {
@@ -1717,7 +1720,7 @@ function open(t){
  const l=$("dlink");if(t.l){l.href=t.l;l.textContent=t.o.s.includes("Sketchfab")?"Lihat pindaian di Sketchfab":"Baca sumbernya";l.style.display=""}else l.style.display="none";
  $("ov").classList.add("open");$("close").focus();
  const mx=t.px??X(t.lon),my=t.py??Y(t.lat);$("mini").innerHTML=`<svg viewBox="0 0 760 460" role="img" aria-label="Lokasi ${esc(tr(t.n))} ">${base}<circle cx="${mx}" cy="${my-6}" r="22" class="ring"/><g transform="translate(${mx} ${my+4}) scale(1.8) translate(${-mx} ${-my-4})" stroke="#2b2833" stroke-width="1" stroke-linejoin="round">${mark(mx,my+4,kc[t.k])}</g></svg>`;
- $("gmap").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(placeText(t));tbtn(t);
+ $("gmap").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(placeText(t));tbtn(t);$("tpage").href=tpageURL(t);
  cur3d=t;visRender(t);$("m3dbox").innerHTML="";$("m3dbox").dataset.u="";$("vtabs").hidden=!M3D[t.n];view3d("draw");
  $("drawing").innerHTML=drawing(t);$("dcap").textContent=`${SP.includes(t.n)?"Gambar sederhana "+names[kind(t.o.t)]:"Contoh umum "+names[kind(t.o.t)]} dari ${t.m.toLowerCase()}${(t.reg==="central"||t.reg==="west")&&["temple","memorial","complex","ruin"].includes(kind(t.o.t))?", gaya Jawa Tengah":""}. ${kind(t.o.t)==="rock"&&(ROCK[t.n]||["candi"])[0]==="candi"?"Setiap candi dipahat sebagai relief di dalam ceruk di tebing. ":""}${kind(t.o.t)==="ruin"||t.n==="Candi Jago"?"Garis putus-putus menunjukkan bagian yang hilang. ":""}${SP.includes(t.n)?"Tata letak digambar khusus untuk situs ini, disederhanakan. ":""}Gambar skematis, tidak berskala; bukan gambar terukur ${tr(t.n)}.`;
  {const k=kind(t.o.t),ex=[];if(["temple","memorial","complex","ruin"].includes(k))ex.push("candi","kaki","tubuh","atap");if(k==="mandala")ex.push("mandala","stupa");if(k==="stupa")ex.push("stupa","harmika");if(k==="gate")ex.push("paduraksa");if(k==="split")ex.push("bentar");if(k==="bath")ex.push("petirtaan");
@@ -1725,6 +1728,12 @@ function open(t){
   const ks=[...new Set([...ex,...termsIn([...$("drawing").querySelectorAll("text")].map(x=>x.textContent).join(" "))])].filter(x=>GK[x]);
   $("dterms").innerHTML=ks.length?"Dalam gambar ini: "+ks.map(x=>`<button type="button" class="gl" data-g="${x}">${esc(GK[x][1])}</button>`).join(""):""}
 }
+const TSLUG=(()=>{const c={},m={};ALLT.forEach(t=>c[t.n]=(c[t.n]||0)+1);ALLT.forEach(t=>{let s=t.n.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");if(c[t.n]>1)s+="-"+t.reg;m[tid(t)]=s});return m})(),BYSLUG=Object.fromEntries(Object.entries(TSLUG).map(([k,v])=>[v,k]));
+const tpageURL=t=>location.origin+(location.pathname.startsWith("/id/")?"/id":"")+"/temples/"+TSLUG[tid(t)]+"/";
+function toast(m){const d=document.createElement("div");d.className="toast";d.setAttribute("role","status");d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),2200)}
+async function shareURL(title,url){if(navigator.share){try{await navigator.share({title,url});return}catch(e){if(e&&e.name==="AbortError")return}}try{await navigator.clipboard.writeText(url);toast("Tautan disalin")}catch(_){prompt("Salin tautan ini:",url)}}
+$("tshare").onclick=()=>{const t=cur3d;if(t)shareURL(tr(t.n)+" · The Candi Atlas",tpageURL(t))};
+window.CA={ALLT,open,tr,tid,TSLUG,KPID,REG};
 function shut(){$("ov").classList.remove("open");$("m3dbox").innerHTML="";$("m3dbox").dataset.u="";last&&last.focus()}
 $("close").onclick=shut;
 $("vshare").onclick=shOpen;$("shx").onclick=shClose;$("prx").onclick=prClose;
@@ -1757,6 +1766,7 @@ drawStyles();quiz();
  addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);
  new MutationObserver(upd).observe($("ov"),{attributes:true,attributeFilter:["class"]});new MutationObserver(upd).observe($("kov"),{attributes:true,attributeFilter:["class"]});upd()}
 if(location.hash.startsWith("#kingdom-"))openKing(location.hash.slice(9),false);
+if(location.hash.startsWith("#t-")&&BYSLUG[location.hash.slice(3)])open(byId[BYSLUG[location.hash.slice(3)]]);
 }
 {const H=document.documentElement,B=location.pathname.startsWith("/id/")?"/id/":"/";
  if(!H.classList.contains("subpage")&&(location.hash==="#kingdoms"||location.hash==="#styles"||location.hash==="#glossary"))location.replace(B+location.hash.slice(1)+"/");

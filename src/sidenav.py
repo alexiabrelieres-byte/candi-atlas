@@ -28,6 +28,12 @@ def add(path, lang):
     assert s.count('</body>') == 1, f
     open(f, 'w', encoding='utf-8').write(s.replace('</body>', block(lang) + '</body>'))
 
-for p, k in (('downloads/index.html', 'en'), ('id/downloads/index.html', 'id'), ('about/index.html', 'en'), ('id/about/index.html', 'id')):
+PAGES = [('downloads/index.html', 'en'), ('id/downloads/index.html', 'id'), ('about/index.html', 'en'), ('id/about/index.html', 'id')]
+for pre, k in (('', 'en'), ('id/', 'id')):
+    d = os.path.join(DIST, pre + 'temples')
+    if os.path.isdir(d):
+        PAGES.append((pre + 'temples/index.html', k))
+        PAGES += [(f'{pre}temples/{n}/index.html', k) for n in sorted(os.listdir(d)) if os.path.exists(os.path.join(d, n, 'index.html'))]
+for p, k in PAGES:
     add(p, k)
-print('side menu added to downloads and about pages')
+print(f'side menu added to {len(PAGES)} pages')

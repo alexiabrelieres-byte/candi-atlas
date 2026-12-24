@@ -19,7 +19,7 @@
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="id_ID">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "The Candi Atlas", "url": "https://thecandiatlas.org/", "inLanguage": ["en", "id"], "description": "An interactive atlas of 122 ancient Hindu and Buddhist temples (candi) in Indonesia, from Sumatra and Java to Bali, Sumbawa and Kalimantan. Explore them by kingdom and era on a map and timeline, read about each temple, compare architectural styles and plan a trip.", "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono", "url": "https://alexiabrelieres.framer.website/"}}, {"@context": "https://schema.org", "@type": "Dataset", "name": "The Candi Atlas", "description": "An interactive atlas of 122 ancient Hindu and Buddhist temples (candi) in Indonesia, from Sumatra and Java to Bali, Sumbawa and Kalimantan. Explore them by kingdom and era on a map and timeline, read about each temple, compare architectural styles and plan a trip.", "url": "https://thecandiatlas.org/", "inLanguage": "en", "keywords": ["candi", "Hindu temples", "Buddhist temples", "Indonesia", "Java", "Majapahit", "Borobudur", "Prambanan", "archaeology"], "spatialCoverage": {"@type": "Place", "name": "Indonesia"}, "temporalCoverage": "0400/1527", "creator": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"}, "isAccessibleForFree": true, "dateModified": "2026-12-24"}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "The Candi Atlas", "url": "https://thecandiatlas.org/", "inLanguage": ["en", "id"], "description": "An interactive atlas of 122 ancient Hindu and Buddhist temples (candi) in Indonesia, from Sumatra and Java to Bali, Sumbawa and Kalimantan. Explore them by kingdom and era on a map and timeline, read about each temple, compare architectural styles and plan a trip.", "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono", "url": "https://alexiabrelieres.framer.website/"}}, {"@context": "https://schema.org", "@type": "Dataset", "name": "The Candi Atlas", "description": "An interactive atlas of 122 ancient Hindu and Buddhist temples (candi) in Indonesia, from Sumatra and Java to Bali, Sumbawa and Kalimantan. Explore them by kingdom and era on a map and timeline, read about each temple, compare architectural styles and plan a trip.", "url": "https://thecandiatlas.org/", "inLanguage": "en", "keywords": ["candi", "Hindu temples", "Buddhist temples", "Indonesia", "Java", "Majapahit", "Borobudur", "Prambanan", "archaeology"], "spatialCoverage": {"@type": "Place", "name": "Indonesia"}, "temporalCoverage": "0400/1527", "creator": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"}, "isAccessibleForFree": true, "dateModified": "2026-12-25"}]</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -325,6 +325,8 @@ button,input,select{font:inherit;color:inherit}
 <style>
 .dbtns{display:flex;gap:8px;margin-bottom:14px}
 .dbtns .gbtn{flex:1;margin:0}
+.dshare{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:-4px 0 14px}.tshare{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:24px;border:2px solid var(--ink);background:var(--coral);color:#2b2833;font:inherit;font-weight:800;font-size:15px;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}.tshare:hover{transform:translate(-1px,-1px)}.tpage{font-weight:700;font-size:14px;color:inherit}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:400;background:#2b2833;color:#fff;font-weight:700;padding:10px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .tadd{flex:1;min-height:48px;border-radius:24px;border:2px solid var(--ink);background:var(--card);font-weight:700;font-size:15px;cursor:pointer}
 .tadd[aria-pressed=true]{background:var(--sage)}
 .intrip{font-size:13px;font-weight:700;color:#3d6324}
@@ -488,6 +490,7 @@ dt{color:var(--soft);font-size:14px}dd{margin:0}
       <div>
         <div class="mini" id="mini"></div>
         <div class="dbtns"><a class="gbtn" id="gmap" href="#" target="_blank" rel="noopener">Open in Google Maps</a><button type="button" class="tadd" id="tadd" aria-pressed="false"></button></div>
+        <div class="dshare"><button type="button" class="tshare" id="tshare"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share this temple</span></button><a class="tpage" id="tpage" href="#">Open this temple’s page →</a></div>
         <div class="vtabs" id="vtabs" role="group" aria-label="View" hidden><button type="button" data-v="draw" aria-pressed="true">Drawing</button><button type="button" data-v="3d" aria-pressed="false">3D model</button></div>
         <figure class="m3d" id="m3d" hidden><div class="m3dbox" id="m3dbox"></div><figcaption id="m3dcap"></figcaption></figure>
         <figure class="draw" id="dfig"><div id="drawing"></div><figcaption id="dcap"></figcaption><div class="dterms" id="dterms"></div></figure>
@@ -714,7 +717,7 @@ footer .fb .mark{width:28px;height:28px;color:var(--dusk)}
 }
 @media print{.fnav{display:none}}
 </style>
-<footer id="about"><div class="wrap"><div><div class="fb"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="6" width="88" height="88" fill="none" stroke="currentColor" stroke-width="5"/><rect x="20" y="20" width="60" height="60" fill="none" stroke="currentColor" stroke-width="5"/><rect x="34" y="34" width="32" height="32" fill="#ED6A5A"/><rect x="42" y="80" width="16" height="18" fill="#9BC1BC"/><rect x="42" y="2" width="16" height="18" fill="#9BC1BC"/><rect x="2" y="42" width="18" height="16" fill="#9BC1BC"/><rect x="80" y="42" width="18" height="16" fill="#9BC1BC"/></svg><b>The Candi Atlas</b></div>Dates, kingdoms and notes were checked in December 2026 against inscriptions, UNESCO, BRIN archaeology journals, Wikipedia and the Indonesian National Library's temple catalogue (candi.perpusnas.go.id). Disputed dates are marked as such. Map outlines come from Natural Earth; pins with a dashed outline are still approximate. See the <a href="/#glossary">glossary</a> for the terms used. Drawings show a typical example of each type of site, not measured plans of each temple.<p class="fcreator"><a href="/about/">About the creator of this website →</a></p></div></div></footer>
+<footer id="about"><div class="wrap"><div><div class="fb"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="6" width="88" height="88" fill="none" stroke="currentColor" stroke-width="5"/><rect x="20" y="20" width="60" height="60" fill="none" stroke="currentColor" stroke-width="5"/><rect x="34" y="34" width="32" height="32" fill="#ED6A5A"/><rect x="42" y="80" width="16" height="18" fill="#9BC1BC"/><rect x="42" y="2" width="16" height="18" fill="#9BC1BC"/><rect x="2" y="42" width="18" height="16" fill="#9BC1BC"/><rect x="80" y="42" width="18" height="16" fill="#9BC1BC"/></svg><b>The Candi Atlas</b></div>Dates, kingdoms and notes were checked in December 2026 against inscriptions, UNESCO, BRIN archaeology journals, Wikipedia and the Indonesian National Library's temple catalogue (candi.perpusnas.go.id). Disputed dates are marked as such. Map outlines come from Natural Earth; pins with a dashed outline are still approximate. See the <a href="/glossary/">glossary</a> for the terms used. Drawings show a typical example of each type of site, not measured plans of each temple.<p class="fcreator"><a href="/temples/">All temple pages →</a></p><p class="fcreator"><a href="/about/">About the creator of this website →</a></p></div></div></footer>
 
 <script>
 {
@@ -1717,7 +1720,7 @@ function open(t){
  const l=$("dlink");if(t.l){l.href=t.l;l.textContent=t.o.s.includes("Sketchfab")?"See the scan on Sketchfab":"Read the source";l.style.display=""}else l.style.display="none";
  $("ov").classList.add("open");$("close").focus();
  const mx=t.px??X(t.lon),my=t.py??Y(t.lat);$("mini").innerHTML=`<svg viewBox="0 0 760 460" role="img" aria-label="Location of ${esc(tr(t.n))} ">${base}<circle cx="${mx}" cy="${my-6}" r="22" class="ring"/><g transform="translate(${mx} ${my+4}) scale(1.8) translate(${-mx} ${-my-4})" stroke="#2b2833" stroke-width="1" stroke-linejoin="round">${mark(mx,my+4,kc[t.k])}</g></svg>`;
- $("gmap").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(placeText(t));tbtn(t);
+ $("gmap").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(placeText(t));tbtn(t);$("tpage").href=tpageURL(t);
  cur3d=t;visRender(t);$("m3dbox").innerHTML="";$("m3dbox").dataset.u="";$("vtabs").hidden=!M3D[t.n];view3d("draw");
  $("drawing").innerHTML=drawing(t);$("dcap").textContent=`${SP.includes(t.n)?"Simplified "+names[kind(t.o.t)]:"Typical "+names[kind(t.o.t)]} in ${t.m.toLowerCase()}${(t.reg==="central"||t.reg==="west")&&["temple","memorial","complex","ruin"].includes(kind(t.o.t))?", Central Javanese style":""}. ${kind(t.o.t)==="rock"&&(ROCK[t.n]||["candi"])[0]==="candi"?"Each candi is carved in relief inside a niche cut into the cliff. ":""}${kind(t.o.t)==="ruin"||t.n==="Candi Jago"?"Dashed lines show missing parts. ":""}${SP.includes(t.n)?"Layout drawn for this site, simplified. ":""}Schematic and not to scale; not a measured drawing of ${tr(t.n)}.`;
  {const k=kind(t.o.t),ex=[];if(["temple","memorial","complex","ruin"].includes(k))ex.push("candi","kaki","tubuh","atap");if(k==="mandala")ex.push("mandala","stupa");if(k==="stupa")ex.push("stupa","harmika");if(k==="gate")ex.push("paduraksa");if(k==="split")ex.push("bentar");if(k==="bath")ex.push("petirtaan");
@@ -1725,6 +1728,12 @@ function open(t){
   const ks=[...new Set([...ex,...termsIn([...$("drawing").querySelectorAll("text")].map(x=>x.textContent).join(" "))])].filter(x=>GK[x]);
   $("dterms").innerHTML=ks.length?"In this drawing: "+ks.map(x=>`<button type="button" class="gl" data-g="${x}">${esc(GK[x][1])}</button>`).join(""):""}
 }
+const TSLUG=(()=>{const c={},m={};ALLT.forEach(t=>c[t.n]=(c[t.n]||0)+1);ALLT.forEach(t=>{let s=t.n.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");if(c[t.n]>1)s+="-"+t.reg;m[tid(t)]=s});return m})(),BYSLUG=Object.fromEntries(Object.entries(TSLUG).map(([k,v])=>[v,k]));
+const tpageURL=t=>location.origin+(location.pathname.startsWith("/id/")?"/id":"")+"/temples/"+TSLUG[tid(t)]+"/";
+function toast(m){const d=document.createElement("div");d.className="toast";d.setAttribute("role","status");d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),2200)}
+async function shareURL(title,url){if(navigator.share){try{await navigator.share({title,url});return}catch(e){if(e&&e.name==="AbortError")return}}try{await navigator.clipboard.writeText(url);toast("Link copied")}catch(_){prompt("Copy this link:",url)}}
+$("tshare").onclick=()=>{const t=cur3d;if(t)shareURL(tr(t.n)+" · The Candi Atlas",tpageURL(t))};
+window.CA={ALLT,open,tr,tid,TSLUG,KPID,REG};
 function shut(){$("ov").classList.remove("open");$("m3dbox").innerHTML="";$("m3dbox").dataset.u="";last&&last.focus()}
 $("close").onclick=shut;
 $("vshare").onclick=shOpen;$("shx").onclick=shClose;$("prx").onclick=prClose;
@@ -1757,6 +1766,7 @@ drawStyles();quiz();
  addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);
  new MutationObserver(upd).observe($("ov"),{attributes:true,attributeFilter:["class"]});new MutationObserver(upd).observe($("kov"),{attributes:true,attributeFilter:["class"]});upd()}
 if(location.hash.startsWith("#kingdom-"))openKing(location.hash.slice(9),false);
+if(location.hash.startsWith("#t-")&&BYSLUG[location.hash.slice(3)])open(byId[BYSLUG[location.hash.slice(3)]]);
 }
 {const H=document.documentElement,B=location.pathname.startsWith("/id/")?"/id/":"/";
  if(!H.classList.contains("subpage")&&(location.hash==="#kingdoms"||location.hash==="#styles"||location.hash==="#glossary"))location.replace(B+location.hash.slice(1)+"/");
