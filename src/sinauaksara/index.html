@@ -51,15 +51,17 @@ nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 nav a{flex:none;padding:10px 14px 8px;border:2px solid var(--ink);border-bottom:0;border-radius:10px 10px 0 0;background:var(--sage);color:#2b2833;text-decoration:none;font-weight:700;font-size:15px}
 nav a[aria-current=page]{background:var(--card);color:var(--ink)}
 .rule{border-top:2px solid var(--ink)}
-.top .brand{order:1}.top nav{order:2}.lang{order:3;display:flex;gap:6px;padding-bottom:10px}
+.lang{display:flex;gap:6px}
 .lang button{width:44px;height:36px;padding:4px;border:2px solid var(--ink);border-radius:8px;background:var(--card);display:flex;align-items:center;justify-content:center;opacity:.55}
 .lang button svg{width:30px;height:20px;display:block;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
 .lang button[aria-pressed=true]{opacity:1;box-shadow:2px 2px 0 var(--ink)}
-@media(max-width:760px){.top .brand{flex:1}.lang{order:2}.top nav{order:3;width:100%}}
+
 </style>
 <div class="band" aria-hidden="true"></div>
-<style>.crumb{padding-top:10px;font-size:14px;font-weight:700}.crumb a{color:var(--soft);text-decoration:none}.crumb a:hover{color:var(--coral);text-decoration:underline}</style>
-<div class="wrap crumb"><a data-home href="https://thecandiatlas.org/">← The Candi Atlas</a></div>
+<style>.crumb{padding-top:10px;font-size:14px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:12px}.crumb a{color:var(--soft);text-decoration:none}.crumb a:hover{color:var(--coral);text-decoration:underline}</style>
+<div class="wrap crumb"><a data-home href="https://thecandiatlas.org/">← The Candi Atlas</a><div class="lang" role="group" aria-label="Language">
+    <button data-lang="en" aria-label="Switch to English" title="English"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukS"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="ukT"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#ukS)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#ukT)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg></button>
+    <button data-lang="id" aria-label="Switch to Indonesian" title="Bahasa Indonesia"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="1" fill="#CE1126"/><rect y="1" width="3" height="1" fill="#fff"/></svg></button></div></div>
 <header class="wrap top">
   <a class="brand" href="#home"><span class="jv" aria-hidden="true">ꦄ</span><b>Sinau Aksara</b></a>
   <nav aria-label="Lessons">
@@ -76,10 +78,6 @@ nav a[aria-current=page]{background:var(--card);color:var(--ink)}
     <a href="#trace">Trace</a>
     <a href="#quiz">Quiz</a>
   </nav>
-  <div class="lang" role="group" aria-label="Language">
-    <button data-lang="en" aria-label="Switch to English" title="English"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukS"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="ukT"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#ukS)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#ukT)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg></button>
-    <button data-lang="id" aria-label="Switch to Indonesian" title="Bahasa Indonesia"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="1" fill="#CE1126"/><rect y="1" width="3" height="1" fill="#fff"/></svg></button>
-  </div>
 </header>
 <div class="rule"></div>
 
