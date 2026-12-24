@@ -23,6 +23,7 @@ HTML_PAIRS = [
 ('>Map<', '>Peta<'), ('>Kingdoms<', '>Kerajaan<'), ('>Styles<', '>Gaya<'), ('>Temples<', '>Candi<'), ('>Trip<', '>Perjalanan<'),
 ('<h1>Ancient temples of Indonesia</h1>', '<h1>Candi kuno Indonesia</h1>'),
 ('>Mapped by kingdom and era, starting with Java.<', '>Peta candi menurut kerajaan dan zamannya.<'),
+('>This website is dedicated to my father, Hari, whose knowledge of and passion for culture and history continue to inspire me to preserve, share and fiercely love our heritage.<', '>Situs ini saya persembahkan untuk ayah saya, Hari. Pengetahuan dan kecintaannya pada budaya dan sejarah selalu menginspirasi saya untuk menjaga, membagikan, dan mencintai warisan kita sepenuh hati.<'),
 ('aria-label="Region"', 'aria-label="Wilayah"'),
 ('>West Java and Banten<', '>Jawa Barat dan Banten<'), ('>Central Java and Yogyakarta<', '>Jawa Tengah dan Yogyakarta<'), ('>East Java<', '>Jawa Timur<'),
 ('>Ancient temples of East Java<', '>Candi kuno di Jawa Timur<'),
