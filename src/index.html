@@ -315,9 +315,9 @@ button,input,select{font:inherit;color:inherit}
 .trip{padding:6px 0 40px}
 html:not(.tripmode) #trip{display:none}
 html:not(.kingsmode) #kingdoms,html:not(.stylesmode) #styles,html:not(.glossmode) #glossary{display:none}
-html.subpage :is(header.hero,section.src,#explore,#list,#latest,#beyond,#fnav){display:none}
+html.subpage :is(header.hero,section.src,#explore,#list,#latest,#beyond){display:none}
 html.kingsmode #kingdoms,html.stylesmode #styles,html.glossmode #glossary{padding-top:clamp(24px,5vw,48px);padding-bottom:60px;min-height:55vh}
-html.tripmode :is(header.hero,section.src,#explore,#list,#latest,#kingdoms,#styles,#beyond,#glossary,#fnav){display:none}
+html.tripmode :is(header.hero,section.src,#explore,#list,#latest,#kingdoms,#styles,#beyond,#glossary){display:none}
 html.tripmode .trip{padding:clamp(24px,5vw,48px) 0 60px;min-height:55vh}
 .fcreator{margin:14px 0 0;font-weight:700}.fcreator a{color:inherit}
 .tonly{display:none}html.tripmode .tonly{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 28px}
@@ -1727,14 +1727,16 @@ drawStyles();quiz();
 {const fn=$("fnav"),secs=["explore","list","latest","beyond"],links=[...fn.querySelectorAll("[data-fn]")];
  const setOpen=o=>{fn.classList.toggle("open",o);$("fnbtn").setAttribute("aria-expanded",o);$("fnbtn").setAttribute("aria-label",o?"Close the section menu":"Open the section menu")};
  $("fnbtn").onclick=()=>setOpen(!fn.classList.contains("open"));
- fn.addEventListener("click",e=>{const a=e.target.closest("[data-fn]");if(!a)return;e.preventDefault();setOpen(false);
+ const SUB=document.documentElement.classList.contains("subpage");
+ fn.querySelectorAll("a[href]").forEach(a=>{if(SUB&&a.getAttribute("href")===location.pathname){a.classList.add("on");a.setAttribute("aria-current","page")}});
+ fn.addEventListener("click",e=>{const a=e.target.closest("[data-fn]");if(!a)return;if(SUB&&a.dataset.fn!=="top")return;e.preventDefault();setOpen(false);
   const k=a.dataset.fn,sm=matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
   if(k==="top")scrollTo({top:0,behavior:sm});else $(k).scrollIntoView({behavior:sm,block:"start"})});
  document.addEventListener("click",e=>{if(!e.target.closest("#fnav"))setOpen(false)});
  addEventListener("keydown",e=>{if(e.key==="Escape"&&fn.classList.contains("open")){setOpen(false);$("fnbtn").focus()}});
- const upd=()=>{const y=scrollY,hdr=document.querySelector("header"),past=y>(hdr?hdr.offsetHeight*0.6:300),modal=$("ov").classList.contains("open")||$("kov").classList.contains("open");
+ const upd=()=>{const y=scrollY,hdr=document.querySelector("header"),past=SUB||y>(hdr?hdr.offsetHeight*0.6:300),modal=$("ov").classList.contains("open")||$("kov").classList.contains("open");
   fn.classList.toggle("hide",!past||modal);if(!past||modal)setOpen(false);
-  let cur2="explore";for(const s of secs){const el=$(s);if(el&&el.getBoundingClientRect().top<innerHeight*0.35)cur2=s}
+  if(SUB)return;let cur2="explore";for(const s of secs){const el=$(s);if(el&&el.getBoundingClientRect().top<innerHeight*0.35)cur2=s}
   links.forEach(a=>{const on=a.dataset.fn===cur2;a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")})};
  addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);
  new MutationObserver(upd).observe($("ov"),{attributes:true,attributeFilter:["class"]});new MutationObserver(upd).observe($("kov"),{attributes:true,attributeFilter:["class"]});upd()}

@@ -220,4 +220,6 @@ os.makedirs(os.path.join(DIST, 'downloads'), exist_ok=True)
 os.makedirs(os.path.join(DIST, 'id', 'downloads'), exist_ok=True)
 open(os.path.join(DIST, 'downloads', 'index.html'), 'w', encoding='utf-8').write(page('en'))
 open(os.path.join(DIST, 'id', 'downloads', 'index.html'), 'w', encoding='utf-8').write(page('id'))
+if __name__ == '__main__' or __file__.endswith('downloads.py'):
+    exec(open(os.path.join(HERE, 'sidenav.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, 'sidenav.py')})
 print('downloads pages written')
