@@ -52,9 +52,12 @@ main h2.h2c{margin-top:44px}
 @media(max-width:620px){.book.map{grid-template-columns:1fr}.book.map img{max-width:100%}}
 .dls{display:flex;flex-wrap:wrap;gap:10px}
 main h2{font-size:clamp(26px,4vw,34px);margin-bottom:20px}
-.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
-.book{background:var(--card);border:2px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);padding:20px;display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:start}
-@media(max-width:420px){.book{grid-template-columns:1fr}.book img{max-width:200px}}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:24px}
+.book{background:var(--card);border:2px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);padding:20px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:start}
+.book:not(.map)>div{align-self:stretch;display:flex;flex-direction:column;align-items:flex-start}
+.book:not(.map) .meta{margin-bottom:14px}
+.book:not(.map) .dl{margin-top:auto}
+@media(max-width:420px){.book{grid-template-columns:minmax(0,1fr)}.book img{max-width:200px}}
 .book img{width:100%;height:auto;border:2px solid #2b2833;border-radius:6px;display:block;background:#fff}
 .book h3{font-size:22px}
 .tag{display:inline-block;margin:8px 0 6px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
@@ -62,7 +65,7 @@ main h2{font-size:clamp(26px,4vw,34px);margin-bottom:20px}
 .meta{font-size:14px;color:var(--soft)}
 .dl{display:inline-flex;align-items:center;gap:8px;margin-top:14px;min-height:48px;padding:10px 18px;border:2px solid #2b2833;border-radius:12px;background:#ED6A5A;color:#2b2833;font-weight:800;font-size:16px;text-decoration:none;box-shadow:3px 3px 0 #2b2833}
 .dl:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #2b2833}
-.dl svg{width:20px;height:20px}
+.dl svg{width:20px;height:20px;flex:none}
 .note{margin-top:32px;background:var(--card);border:2px dashed var(--ink);border-radius:14px;padding:18px 20px;font-size:15px}
 .note b{display:block;margin-bottom:4px}
 footer.wrap{border-top:2px solid var(--line);padding-block:22px 40px;font-size:14px;color:var(--soft)}
