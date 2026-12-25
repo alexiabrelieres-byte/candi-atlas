@@ -101,7 +101,7 @@ T = {
    descMI='The same map, with every label in Bahasa Indonesia.',
    descTE='Majapahit’s capital in its golden age, about 1350–1389: canals, pools, the possible palace area and 13 sites you can visit today, with a timeline. Site positions are approximate.',
    descTI='The same map of Trowulan in Bahasa Indonesia.', metaM='1 page · PDF to print · A3 or A4 (A3 is easier to read)', a3='A3', a4='A4',
-   noteH='Free, and free to share', note='You may copy, print and share everything on this page, unchanged and with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC-ND 4.0. Please do not sell them, in print or as files. Picture credits are inside each file.',
+   noteH='Free, and free to share', note='You may copy, print and share everything on this page, with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC 4.0. Please do not sell them, in print or as files. Picture credits are inside each file.',
    foot='The Candi Atlas · made by Alexia Brelière-Sulistyono · <a href="/">thecandiatlas.org</a>',
    desc='Free ebooks, colouring books, word cards, paper models and maps from The Candi Atlas to download, in English and Indonesian.'),
  'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Kembali ke atlas',
@@ -131,7 +131,7 @@ T = {
    descMI='Semua 122 candi dalam satu peta Indonesia yang akurat, dengan peta kecil Jawa Tengah, Jawa Timur, dan Bali, keterangan, serta daftar situs bernomor. Cetak untuk dinding atau kelas.',
    descTE='Peta Trowulan yang sama dalam bahasa Inggris.',
    descTI='Ibu kota Majapahit di masa kejayaannya, sekitar 1350–1389: kanal, kolam, perkiraan kawasan istana, dan 13 situs yang bisa dikunjungi sekarang, lengkap dengan garis waktu. Letak situs hanya perkiraan.', metaM='1 halaman · PDF untuk dicetak · A3 atau A4 (A3 lebih mudah dibaca)', a3='A3', a4='A4',
-   noteH='Gratis, dan boleh dibagikan', note='Kamu boleh menyalin, mencetak, dan membagikan semua yang ada di halaman ini tanpa diubah dan dengan menyebut The Candi Atlas, di bawah lisensi Creative Commons CC BY-NC-ND 4.0. Mohon jangan dijual, baik cetak maupun berkas. Kredit gambar ada di dalam setiap berkas.',
+   noteH='Gratis, dan boleh dibagikan', note='Kamu boleh menyalin, mencetak, dan membagikan semua yang ada di halaman ini dengan menyebut The Candi Atlas, di bawah lisensi Creative Commons CC BY-NC 4.0. Mohon jangan dijual, baik cetak maupun berkas. Kredit gambar ada di dalam setiap berkas.',
    foot='The Candi Atlas · dibuat oleh Alexia Brelière-Sulistyono · <a href="/id/">thecandiatlas.org</a>',
    desc='E-book, buku mewarnai, kartu kata, model kertas, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
