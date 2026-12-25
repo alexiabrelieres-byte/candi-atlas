@@ -147,3 +147,4 @@ exec(open(os.path.join(HERE, '..', 'trippage.py'), encoding='utf-8').read(), {'_
 exec(open(os.path.join(HERE, '..', 'prerender.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'prerender.py')})
 exec(open(os.path.join(HERE, '..', 'templepages.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'templepages.py')})
 exec(open(os.path.join(HERE, '..', 'sidenav.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'sidenav.py')})
+exec(open(os.path.join(HERE, '..', 'counter.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'counter.py')})
