@@ -83,6 +83,8 @@ T = {
    h2c='Colouring books', tagCE='English edition', tagCI='Indonesian edition',
    descCE='20 pictures to colour, from Borobudur and Prambanan to Sriwijaya and the brick city of Majapahit, with a short story in the corner of every page. Print it on A4.',
    descCI='The same colouring book in Bahasa Indonesia.', metaC='22 pages · A4 PDF to print · {mb} MB',
+   descSE='For grown-ups: 12 detailed relief and pattern pages inspired by Borobudur and Candi Penataran, from Queen Maya’s dream to Hanuman in Lanka, each with the story behind it.',
+   descSI='The same adult colouring book in Bahasa Indonesia.', metaS='15 pages · A4 PDF to print · {mb} MB',
    h2k='Word cards', tagKE='English edition', tagKI='Indonesian edition',
    descKE='24 picture cards of candi words, from kala and makara to stupa, prasasti and anastylosis. A picture and the word on the front; the meaning and a fun fact on the back.',
    descKI='The same word cards in Bahasa Indonesia.', metaK='3 A4 sheets, 8 cards each · print double-sided, flip on the short edge, then cut · {mb} MB',
@@ -108,6 +110,8 @@ T = {
    desc2I='Bagaimana candi dibangun? Batu gunung berapi, bata merah, sambungan batu tanpa perekat, dan orang-orang di baliknya, bersama Si Kancil, lengkap dengan mitos atau fakta dan tiga belas kegiatan seru.', meta2='52 halaman · PDF · {mb} MB',
    h2c='Buku mewarnai', tagCE='Edisi bahasa Inggris', tagCI='Edisi bahasa Indonesia',
    descCE='Buku mewarnai yang sama dalam bahasa Inggris.',
+   descSE='Buku mewarnai untuk dewasa yang sama dalam bahasa Inggris.',
+   descSI='Untuk orang dewasa: 12 halaman relief dan ornamen yang detail, terinspirasi dari Borobudur dan Candi Penataran, dari mimpi Ratu Maya sampai Hanuman di Alengka, lengkap dengan kisah di baliknya.', metaS='15 halaman · PDF A4 siap cetak · {mb} MB',
    descCI='20 gambar untuk diwarnai, dari Borobudur dan Prambanan sampai Sriwijaya dan kota bata Majapahit, dengan cerita singkat di sudut setiap halaman. Cetak di kertas A4.', metaC='22 halaman · PDF A4 untuk dicetak · {mb} MB',
    h2k='Kartu kata', tagKE='Edisi bahasa Inggris', tagKI='Edisi bahasa Indonesia',
    descKE='Kartu kata yang sama dalam bahasa Inggris.',
@@ -141,7 +145,9 @@ def page(k):
         f'<span class="tag">{tg}</span><p>{ds}</p><p class="meta">{meta.format(mb=m)}</p>'
         f'<a class="dl" href="{pdf}" download>{DLICON}{t["dl"]}</a></div></article>'
         for pdf, cv, ttl, tg, ds, m, bl in bs)
-    ccards = mk(cbooks, t['metaC'])
+    sE = ('/downloads/Stories-in-Stone-Colouring-Book.pdf', '/downloads/stones-cover-en.webp', 'Stories in Stone', t['tagCE'], t['descSE'], mb('Stories-in-Stone-Colouring-Book.pdf'), 'en')
+    sI = ('/downloads/Kisah-di-Atas-Batu-Buku-Mewarnai.pdf', '/downloads/stones-cover-id.webp', 'Kisah di Atas Batu', t['tagCI'], t['descSI'], mb('Kisah-di-Atas-Batu-Buku-Mewarnai.pdf'), 'id')
+    ccards = mk(cbooks, t['metaC']) + mk([sE, sI] if k == 'en' else [sI, sE], t['metaS'])
     kE = ('/downloads/Candi-Word-Cards.pdf', '/downloads/cards-thumb-en.webp', 'Candi Word Cards', t['tagKE'], t['descKE'], mb('Candi-Word-Cards.pdf'), 'en')
     kI = ('/downloads/Kartu-Kata-Candi.pdf', '/downloads/cards-thumb-id.webp', 'Kartu Kata Candi', t['tagKI'], t['descKI'], mb('Kartu-Kata-Candi.pdf'), 'id')
     kcards = ''.join(
