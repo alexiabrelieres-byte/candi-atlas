@@ -75,7 +75,7 @@ DLICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-widt
 
 T = {
  'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Back to the atlas',
-   lead='Free ebooks, colouring books, word cards, paper models and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
+   lead='Free ebooks, colouring books, word cards, paper crafts and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
    free='Free for everyone', bubble='Knowledge should be free for all!',
    h2='Ebooks', tagE='English edition', tagI='Indonesian edition',
    descE='An illustrated guide to the temples of Majapahit, with Si Kancil: kings and queens, the brick city of Trowulan, stories on the walls, mountain shrines, a timeline and eight detective tasks.',
@@ -93,7 +93,8 @@ T = {
    h2k='Word cards', tagKE='English edition', tagKI='Indonesian edition',
    descKE='24 picture cards of candi words, from kala and makara to stupa, prasasti and anastylosis. A picture and the word on the front; the meaning and a fun fact on the back.',
    descKI='The same word cards in Bahasa Indonesia.', metaK='3 A4 sheets, 8 cards each · print double-sided, flip on the short edge, then cut · {mb} MB',
-   h2p='Paper models', tagPE='English edition', tagPI='Indonesian edition',
+   h2p='Paper craft',
+   descBE='Eight bookmarks to cut, fold and glue: Borobudur, Prambanan, Candi Sewu, Candi Tikus, Candi Sambisari, Candi Sukuh, Goa Gajah and Muara Takus. Each has a picture on the front and a fun fact or an old legend on the back.', metaB='8 bookmarks · 3 A4 pages · print single-sided at 100% · {mb} MB', tagPE='English edition', tagPI='Indonesian edition',
    descPE='Cut, fold and glue three temples: Candi Bajang Ratu, a Borobudur stupa and Prambanan’s Shiva temple. Every part is numbered, with step-by-step instructions and a picture of each finished model.',
    descPI='The same paper models in Bahasa Indonesia.', metaP='10 A4 pages · print at 100% on thick paper · {mb} MB',
    h2m='Maps', tagME='English and Indonesian labels', tagMI='Indonesian edition',
@@ -103,9 +104,9 @@ T = {
    descTI='The same map of Trowulan in Bahasa Indonesia.', metaM='1 page · PDF to print · A3 or A4 (A3 is easier to read)', a3='A3', a4='A4',
    noteH='Free, and free to share', note='You may copy, print and share everything on this page, with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC 4.0. Please do not sell them, in print or as files. Picture credits are inside each file.',
    foot='The Candi Atlas · made by Alexia Brelière-Sulistyono · <a href="/">thecandiatlas.org</a>',
-   desc='Free ebooks, colouring books, word cards, paper models and maps from The Candi Atlas to download, in English and Indonesian.'),
+   desc='Free ebooks, colouring books, word cards, paper crafts and maps from The Candi Atlas to download, in English and Indonesian.'),
  'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Kembali ke atlas',
-   lead='E-book, buku mewarnai, kartu kata, model kertas, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
+   lead='E-book, buku mewarnai, kartu kata, prakarya kertas, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
    free='Gratis untuk semua', bubble='Pengetahuan harus gratis untuk semua!',
    h2='E-book', tagE='Edisi bahasa Inggris', tagI='Edisi bahasa Indonesia',
    descE='Panduan bergambar candi-candi Majapahit bersama Si Kancil, dalam bahasa Inggris.',
@@ -123,7 +124,8 @@ T = {
    h2k='Kartu kata', tagKE='Edisi bahasa Inggris', tagKI='Edisi bahasa Indonesia',
    descKE='Kartu kata yang sama dalam bahasa Inggris.',
    descKI='24 kartu bergambar berisi kata-kata seputar candi, dari kala dan makara sampai stupa, prasasti, dan anastilosis. Di depan ada gambar dan katanya; di belakang ada artinya dan satu fakta menarik.', metaK='3 lembar A4, masing-masing 8 kartu · cetak bolak-balik (balik di sisi pendek), lalu gunting · {mb} MB',
-   h2p='Model kertas', tagPE='Edisi bahasa Inggris', tagPI='Edisi bahasa Indonesia',
+   h2p='Prakarya kertas',
+   descBE='Pembatas buku yang sama dalam bahasa Inggris.', descBI='Delapan pembatas buku untuk digunting, dilipat, dan dilem: Borobudur, Prambanan, Candi Sewu, Candi Tikus, Candi Sambisari, Candi Sukuh, Goa Gajah, dan Muara Takus. Di depannya ada gambar, di belakangnya ada fakta unik atau legenda.', metaB='8 pembatas buku · 3 halaman A4 · cetak satu sisi, 100% · {mb} MB', tagPE='Edisi bahasa Inggris', tagPI='Edisi bahasa Indonesia',
    descPE='Model kertas yang sama dalam bahasa Inggris.',
    descPI='Gunting, lipat, dan lem tiga candi: Candi Bajang Ratu, stupa Borobudur, dan candi Siwa di Prambanan. Setiap bagian bernomor, lengkap dengan langkah-langkah pembuatan dan gambar model yang sudah jadi.', metaP='10 halaman A4 · cetak 100% di kertas tebal · {mb} MB',
    h2m='Peta', tagME='Label bahasa Inggris dan Indonesia', tagMI='Edisi bahasa Indonesia',
@@ -133,10 +135,10 @@ T = {
    descTI='Ibu kota Majapahit di masa kejayaannya, sekitar 1350–1389: kanal, kolam, perkiraan kawasan istana, dan 13 situs yang bisa dikunjungi sekarang, lengkap dengan garis waktu. Letak situs hanya perkiraan.', metaM='1 halaman · PDF untuk dicetak · A3 atau A4 (A3 lebih mudah dibaca)', a3='A3', a4='A4',
    noteH='Gratis, dan boleh dibagikan', note='Kamu boleh menyalin, mencetak, dan membagikan semua yang ada di halaman ini dengan menyebut The Candi Atlas, di bawah lisensi Creative Commons CC BY-NC 4.0. Mohon jangan dijual, baik cetak maupun berkas. Kredit gambar ada di dalam setiap berkas.',
    foot='The Candi Atlas · dibuat oleh Alexia Brelière-Sulistyono · <a href="/id/">thecandiatlas.org</a>',
-   desc='E-book, buku mewarnai, kartu kata, model kertas, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
+   desc='E-book, buku mewarnai, kartu kata, prakarya kertas, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
 # Indonesian editions are described in Indonesian on both pages
-ID_DESC = ('descI', 'desc2I', 'desc3I', 'descCI', 'descSI', 'descKI', 'descPI', 'descMI', 'descTI')
+ID_DESC = ('descI', 'desc2I', 'desc3I', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI')
 T['en'].update({d: T['id'][d] for d in ID_DESC})
 def mb(f): return f'{os.path.getsize(os.path.join(DIST, "downloads", f))/1e6:.0f}'
 def page(k):
@@ -171,6 +173,9 @@ def page(k):
     pE = ('/downloads/Build-a-Candi-Paper-Models.pdf', '/downloads/models-cover-en.webp', 'Build a Candi! Paper Models', t['tagPE'], t['descPE'], mb('Build-a-Candi-Paper-Models.pdf'), 'en')
     pI = ('/downloads/Ayo-Membuat-Candi-Model-Kertas.pdf', '/downloads/models-cover-id.webp', 'Ayo Membuat Candi! Model Kertas', t['tagPI'], t['descPI'], mb('Ayo-Membuat-Candi-Model-Kertas.pdf'), 'id')
     pcards = mk([pE, pI] if k == 'en' else [pI, pE], t['metaP'])
+    bmE = ('/downloads/Candi-Atlas-Bookmarks.pdf', '/downloads/bookmarks-cover-en.webp', 'Temple Bookmarks', t['tagPE'], t['descBE'], mb('Candi-Atlas-Bookmarks.pdf'), 'en')
+    bmI = ('/downloads/Candi-Atlas-Pembatas-Buku.pdf', '/downloads/bookmarks-cover-id.webp', 'Pembatas Buku Candi', t['tagPI'], t['descBI'], mb('Candi-Atlas-Pembatas-Buku.pdf'), 'id')
+    bmcards = mk([bmE, bmI] if k == 'en' else [bmI, bmE], t['metaB'])
     mE = ('Ancient-Temples-of-Indonesia-map', '/downloads/map-thumb-en.webp', 'Ancient Temples of Indonesia', t['tagME'], t['descME'], 'en')
     mI = ('Peta-Candi-Candi-Kuno-Indonesia', '/downloads/map-thumb-id.webp', 'Peta Candi-Candi Kuno Indonesia', t['tagMI'], t['descMI'], 'id')
     tE = ('Trowulan-Majapahit-Royal-City-Map', '/downloads/trowulan-thumb-en.webp', 'Trowulan: Majapahit’s Royal City', t['tagE'], t['descTE'], 'en')
@@ -228,7 +233,8 @@ def page(k):
   <h2 class="h2c">{t['h2k']}</h2>
   <div class="books maps">{kcards}</div>
   <h2 class="h2c">{t['h2p']}</h2>
-  <div class="books">{pcards}</div>
+  <div class="books">{bmcards}</div>
+  <div class="books" style="margin-top:22px">{pcards}</div>
   <h2 class="h2c">{t['h2m']}</h2>
   <div class="books maps">{mcards}</div>
   <div class="note"><b>{t['noteH']}</b>{t['note']}</div>
