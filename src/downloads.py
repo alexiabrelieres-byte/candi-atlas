@@ -83,6 +83,8 @@ T = {
    meta='45 pages · PDF · {mb} MB', dl='Download free PDF',
    desc2E='How were the temples built? Volcanic stone, fired brick, joints that lock without glue, and the people behind the stones, with Si Kancil, myth-busters and thirteen things to try.',
    desc2I='The same book in Bahasa Indonesia.', meta2='52 pages · PDF · {mb} MB',
+   desc3E='Become a time detective with Si Kancil: how archaeologists find, dig, study, rebuild and protect Indonesia’s lost places, with real discoveries from Liyangan, Candi Kedulan, Leang Karampuang and Wonoboyo, and activity pages to try at home.',
+   desc3I='The same book in Bahasa Indonesia.', meta3='35 pages · PDF · {mb} MB',
    h2c='Colouring books', tagCE='English edition', tagCI='Indonesian edition',
    descCE='20 pictures to colour, from Borobudur and Prambanan to Sriwijaya and the brick city of Majapahit, with a short story in the corner of every page. Print it on A4.',
    descCI='The same colouring book in Bahasa Indonesia.', metaC='22 pages · A4 PDF to print · {mb} MB',
@@ -110,6 +112,8 @@ T = {
    descI='Panduan bergambar candi-candi Majapahit bersama Si Kancil: raja dan ratu, kota bata Trowulan, kisah di dinding candi, candi di gunung, lini masa, dan delapan tugas detektif.',
    meta='45 halaman · PDF · {mb} MB', dl='Unduh PDF gratis',
    desc2E='Buku yang sama dalam bahasa Inggris.',
+   desc3E='Buku yang sama dalam bahasa Inggris.',
+   desc3I='Jadilah detektif waktu bersama Si Kancil: bagaimana caranya arkeolog menemukan, menggali, meneliti, membangun kembali, dan menjaga tempat-tempat yang hilang di Indonesia, dengan penemuan nyata dari Liyangan, Candi Kedulan, Leang Karampuang, dan Wonoboyo, serta halaman kegiatan untuk dicoba di rumah.', meta3='35 halaman · PDF · {mb} MB',
    desc2I='Bagaimana candi dibangun? Batu gunung berapi, bata merah, sambungan batu tanpa perekat, dan orang-orang di baliknya, bersama Si Kancil, lengkap dengan mitos atau fakta dan tiga belas kegiatan seru.', meta2='52 halaman · PDF · {mb} MB',
    h2c='Buku mewarnai', tagCE='Edisi bahasa Inggris', tagCI='Edisi bahasa Indonesia',
    descCE='Buku mewarnai yang sama dalam bahasa Inggris.',
@@ -132,7 +136,7 @@ T = {
    desc='E-book, buku mewarnai, kartu kata, model kertas, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
 # Indonesian editions are described in Indonesian on both pages
-ID_DESC = ('descI', 'desc2I', 'descCI', 'descSI', 'descKI', 'descPI', 'descMI', 'descTI')
+ID_DESC = ('descI', 'desc2I', 'desc3I', 'descCI', 'descSI', 'descKI', 'descPI', 'descMI', 'descTI')
 T['en'].update({d: T['id'][d] for d in ID_DESC})
 def mb(f): return f'{os.path.getsize(os.path.join(DIST, "downloads", f))/1e6:.0f}'
 def page(k):
@@ -143,6 +147,9 @@ def page(k):
     b2E = ('/downloads/How-the-Temples-Were-Built.pdf', '/downloads/cover2-en.webp', 'How the Temples Were Built', t['tagE'], t['desc2E'], mb('How-the-Temples-Were-Built.pdf'), 'en')
     b2I = ('/downloads/Bagaimana-Candi-Dibangun.pdf', '/downloads/cover2-id.webp', 'Bagaimana Candi Dibangun', t['tagI'], t['desc2I'], mb('Bagaimana-Candi-Dibangun.pdf'), 'id')
     books2 = [b2E, b2I] if k == 'en' else [b2I, b2E]
+    b3E = ('/downloads/Kancil-Digs-Up-the-Past.pdf', '/downloads/cover3-en.webp', 'Kancil Digs Up the Past', t['tagE'], t['desc3E'], mb('Kancil-Digs-Up-the-Past.pdf'), 'en')
+    b3I = ('/downloads/Kancil-Menggali-Masa-Lalu.pdf', '/downloads/cover3-id.webp', 'Kancil Menggali Masa Lalu', t['tagI'], t['desc3I'], mb('Kancil-Menggali-Masa-Lalu.pdf'), 'id')
+    books3 = [b3E, b3I] if k == 'en' else [b3I, b3E]
     cE = ('/downloads/Colour-the-Temples-of-Indonesia.pdf', '/downloads/colouring-cover-en.webp', 'Colour the Temples of Indonesia', t['tagCE'], t['descCE'], mb('Colour-the-Temples-of-Indonesia.pdf'), 'en')
     cI = ('/downloads/Mewarnai-Candi-Candi-Indonesia.pdf', '/downloads/colouring-cover-id.webp', 'Mewarnai Candi-Candi Indonesia', t['tagCI'], t['descCI'], mb('Mewarnai-Candi-Candi-Indonesia.pdf'), 'id')
     cbooks = [cE, cI] if k == 'en' else [cI, cE]
@@ -181,6 +188,7 @@ def page(k):
         f'<a class="dl" href="{pdf}" download>{DLICON}{t["dl"]}</a></div></article>'
         for pdf, cv, ttl, tg, ds, m, bl in books)
     cards2 = mk(books2, t['meta2'])
+    cards3 = mk(books3, t['meta3'])
     en_cur = 'aria-current="true"' if k == 'en' else ''
     id_cur = 'aria-current="true"' if k == 'id' else ''
     en_href = t['here'] if k == 'en' else t['other']
@@ -214,6 +222,7 @@ def page(k):
   <h2>{t['h2']}</h2>
   <div class="books">{cards}</div>
   <div class="books" style="margin-top:22px">{cards2}</div>
+  <div class="books" style="margin-top:22px">{cards3}</div>
   <h2 class="h2c">{t['h2c']}</h2>
   <div class="books">{ccards}</div>
   <h2 class="h2c">{t['h2k']}</h2>
