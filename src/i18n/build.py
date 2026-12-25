@@ -54,7 +54,8 @@ def seo(lang):
         "spatialCoverage": {"@type": "Place", "name": "Indonesia"},
         "temporalCoverage": "0400/1527",
         "creator": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"},
-        "isAccessibleForFree": True, "dateModified": datetime.date.today().isoformat()
+        "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by-nc/4.0/", "creditText": "The Candi Atlas (thecandiatlas.org)",
+        "copyrightHolder": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"}, "dateModified": datetime.date.today().isoformat()
     }]
     return (f'<title>{title}</title>\n'
             f'<meta name="description" content="{desc}">\n'

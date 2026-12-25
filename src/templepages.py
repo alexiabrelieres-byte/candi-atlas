@@ -23,12 +23,12 @@ L = {'en': dict(home='/', back='← Back to the atlas', crumb='Temples', map='Se
                share='Share this temple', copied='Link copied', copy='Copy this link:', visit='Visiting', read='Read more',
                more='More temples in this region', all='All temples', kingdom='Kingdom', ititle='All temples in the atlas',
                ilede='Every temple and ancient site in The Candi Atlas, by region. Each one has its own page with its history, a drawing and how to visit it.',
-               ihead='Temples', n='{n} sites', desc_tail=' · The Candi Atlas'),
+               ihead='Temples', n='{n} sites', lic='Reuse with credit, not for sale:', desc_tail=' · The Candi Atlas'),
      'id': dict(home='/id/', back='← Kembali ke atlas', crumb='Candi', map='Lihat di peta atlas', gmap='Buka di Google Maps',
                share='Bagikan candi ini', copied='Tautan disalin', copy='Salin tautan ini:', visit='Berkunjung', read='Bacaan lanjut',
                more='Candi lain di wilayah ini', all='Semua candi', kingdom='Kerajaan', ititle='Semua candi di atlas',
                ilede='Semua candi dan situs kuno di The Candi Atlas, menurut wilayah. Setiap candi punya halamannya sendiri, lengkap dengan sejarah, gambar, dan cara berkunjung.',
-               ihead='Candi', n='{n} situs', desc_tail=' · The Candi Atlas')}
+               ihead='Candi', n='{n} situs', lic='Boleh dipakai ulang dengan mencantumkan sumber, tidak untuk dijual:', desc_tail=' · The Candi Atlas')}
 
 GRAB = r"""() => {
   const $ = i => document.getElementById(i), out = [], regs = {};
@@ -133,7 +133,7 @@ def shell(k, title, desc, here, other_en, other_id, og, body, extra_head=''):
 <main class="wrap" style="padding-top:clamp(18px,3vw,30px)">
 {body}
 </main>
-<footer class="wrap">The Candi Atlas · <a href="{t['home']}">thecandiatlas.org</a></footer>
+<footer class="wrap">The Candi Atlas · <a href="{t['home']}">thecandiatlas.org</a> · {t['lic']} <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a></footer>
 {SHARE_JS}
 </body>
 </html>
@@ -152,7 +152,7 @@ def temple_page(k, x, same):
     more = ''.join(f'<li><a href="{pre}/temples/{o["slug"]}/">{html.escape(o["name"])}<small>{html.escape(o["d"])}</small></a></li>' for o in same if o['slug'] != x['slug'])
     ld = [{"@context": "https://schema.org", "@type": "TouristAttraction", "name": x['name'], "description": desc, "url": BASE + here,
            "image": f'{BASE}/temples/og/{x["slug"]}.jpg', "geo": {"@type": "GeoCoordinates", "latitude": x['lat'], "longitude": x['lon']},
-           "address": {"@type": "PostalAddress", "addressLocality": x['p'], "addressCountry": "ID"}, "inLanguage": k,
+           "address": {"@type": "PostalAddress", "addressLocality": x['p'], "addressCountry": "ID"}, "inLanguage": k, "license": "https://creativecommons.org/licenses/by-nc/4.0/",
            "isPartOf": {"@type": "WebSite", "name": "The Candi Atlas", "url": BASE + home}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "The Candi Atlas", "item": BASE + home},

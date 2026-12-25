@@ -1,4 +1,5 @@
 HTML_PAIRS = [
+    ('<p class="flic">You may reuse and share the content of this atlas if you credit <b>The Candi Atlas</b> and link to thecandiatlas.org, but you may not sell it. <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a></p>', '<p class="flic">Isi atlas ini boleh dipakai ulang dan dibagikan dengan mencantumkan <b>The Candi Atlas</b> dan tautan ke thecandiatlas.org, tetapi tidak boleh dijual. <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a></p>'),
     ('<span>Share this temple</span>', '<span>Bagikan candi ini</span>'),
     ('Open this temple’s page →', 'Buka halaman candi ini →'),
     ('<a class="kbub" href="/downloads/">Check out the free e‑books at the Downloadables page!</a>', '<a class="kbub" href="/id/downloads/">Lihat e‑book gratis di halaman Unduhan!</a>'),
