@@ -131,6 +131,9 @@ T = {
    foot='The Candi Atlas · dibuat oleh Alexia Brelière-Sulistyono · <a href="/id/">thecandiatlas.org</a>',
    desc='E-book, buku mewarnai, kartu kata, model kertas, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
+# Indonesian editions are described in Indonesian on both pages
+ID_DESC = ('descI', 'desc2I', 'descCI', 'descSI', 'descKI', 'descPI', 'descMI', 'descTI')
+T['en'].update({d: T['id'][d] for d in ID_DESC})
 def mb(f): return f'{os.path.getsize(os.path.join(DIST, "downloads", f))/1e6:.0f}'
 def page(k):
     t = T[k]
@@ -145,7 +148,7 @@ def page(k):
     cbooks = [cE, cI] if k == 'en' else [cI, cE]
     mk = lambda bs, meta: ''.join(
         f'<article class="book"><img src="{cv}" alt="" width="596" height="843" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
-        f'<span class="tag">{tg}</span><p>{ds}</p><p class="meta">{meta.format(mb=m)}</p>'
+        f'<span class="tag">{tg}</span><p{" lang=id" if bl == "id" else ""}>{ds}</p><p class="meta">{meta.format(mb=m)}</p>'
         f'<a class="dl" href="{pdf}" download>{DLICON}{t["dl"]}</a></div></article>'
         for pdf, cv, ttl, tg, ds, m, bl in bs)
     sE = ('/downloads/Stories-in-Stone-Colouring-Book.pdf', '/downloads/stones-cover-en.webp', 'Stories in Stone', t['tagCE'], t['descSE'], mb('Stories-in-Stone-Colouring-Book.pdf'), 'en')
@@ -155,7 +158,7 @@ def page(k):
     kI = ('/downloads/Kartu-Kata-Candi.pdf', '/downloads/cards-thumb-id.webp', 'Kartu Kata Candi', t['tagKI'], t['descKI'], mb('Kartu-Kata-Candi.pdf'), 'id')
     kcards = ''.join(
         f'<article class="book map"><img src="{cv}" alt="" width="900" height="636" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
-        f'<span class="tag">{tg}</span><p>{ds}</p><p class="meta">{t["metaK"].format(mb=m)}</p>'
+        f'<span class="tag">{tg}</span><p{" lang=id" if bl == "id" else ""}>{ds}</p><p class="meta">{t["metaK"].format(mb=m)}</p>'
         f'<a class="dl" href="{pdf}" download>{DLICON}{t["dl"]}</a></div></article>'
         for pdf, cv, ttl, tg, ds, m, bl in ([kE, kI] if k == 'en' else [kI, kE]))
     pE = ('/downloads/Build-a-Candi-Paper-Models.pdf', '/downloads/models-cover-en.webp', 'Build a Candi! Paper Models', t['tagPE'], t['descPE'], mb('Build-a-Candi-Paper-Models.pdf'), 'en')
@@ -168,13 +171,13 @@ def page(k):
     maps = [mE, mI, tE, tI] if k == 'en' else [mI, mE, tI, tE]
     mcards = ''.join(
         f'<article class="book map"><img src="{cv}" alt="" width="900" height="637" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
-        f'<span class="tag">{tg}</span><p>{ds}</p><p class="meta">{t["metaM"]}</p><div class="dls">'
+        f'<span class="tag">{tg}</span><p{" lang=id" if bl == "id" else ""}>{ds}</p><p class="meta">{t["metaM"]}</p><div class="dls">'
         + ''.join(f'<a class="dl" href="/downloads/{base}-{sz}.pdf" download>{DLICON}{t["dl"]} · {t[sz.lower()]} ({mb(base + "-" + sz + ".pdf")} MB)</a>' for sz in ('A3', 'A4'))
         + '</div></div></article>'
         for base, cv, ttl, tg, ds, bl in maps)
     cards = ''.join(
         f'<article class="book"><img src="{cv}" alt="" width="596" height="843" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
-        f'<span class="tag">{tg}</span><p>{ds}</p><p class="meta">{t["meta"].format(mb=m)}</p>'
+        f'<span class="tag">{tg}</span><p{" lang=id" if bl == "id" else ""}>{ds}</p><p class="meta">{t["meta"].format(mb=m)}</p>'
         f'<a class="dl" href="{pdf}" download>{DLICON}{t["dl"]}</a></div></article>'
         for pdf, cv, ttl, tg, ds, m, bl in books)
     cards2 = mk(books2, t['meta2'])
