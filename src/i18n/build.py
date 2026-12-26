@@ -143,6 +143,7 @@ shutil.copytree(os.path.join(HERE, '..', 'sinauaksara'), os.path.join(DIST, 'sin
 exec(open(os.path.join(HERE, '..', 'downloads.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'downloads.py')})
 
 exec(open(os.path.join(HERE, '..', 'about.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'about.py')})
+exec(open(os.path.join(HERE, '..', 'blog.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'blog.py')})
 exec(open(os.path.join(HERE, '..', 'trippage.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'trippage.py')})
 exec(open(os.path.join(HERE, '..', 'prerender.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'prerender.py')})
 exec(open(os.path.join(HERE, '..', 'templepages.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'templepages.py')})

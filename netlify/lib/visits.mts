@@ -33,6 +33,15 @@ async function hmac(msg: string) {
 }
 
 export const adminToken = (id: string) => hmac("admin:" + id);
+export const signedToken = (msg: string) => hmac(msg);
+export async function checkSigned(msg: string, t: string | null) {
+  if (!t) return false;
+  const good = await hmac(msg);
+  if (good.length !== t.length) return false;
+  let d = 0;
+  for (let i = 0; i < good.length; i++) d |= good.charCodeAt(i) ^ t.charCodeAt(i);
+  return d === 0;
+}
 
 export async function checkToken(id: string, t: string | null) {
   if (!t) return false;

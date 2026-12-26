@@ -30,6 +30,11 @@ def add(path, lang):
 
 PAGES = [('downloads/index.html', 'en'), ('id/downloads/index.html', 'id'), ('about/index.html', 'en'), ('id/about/index.html', 'id')]
 for pre, k in (('', 'en'), ('id/', 'id')):
+    d = os.path.join(DIST, pre + 'blog')
+    if os.path.isdir(d):
+        PAGES.append((pre + 'blog/index.html', k))
+        PAGES += [(f'{pre}blog/{n}/index.html', k) for n in sorted(os.listdir(d)) if os.path.exists(os.path.join(d, n, 'index.html'))]
+for pre, k in (('', 'en'), ('id/', 'id')):
     d = os.path.join(DIST, pre + 'temples')
     if os.path.isdir(d):
         PAGES.append((pre + 'temples/index.html', k))
