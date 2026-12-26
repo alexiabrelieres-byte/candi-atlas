@@ -18,6 +18,7 @@ HTML_PAIRS = [
     ('<span class="mgh">Explore</span>', '<span class="mgh">Jelajahi</span>'), ('<span class="mgh">Read and learn</span>', '<span class="mgh">Baca dan belajar</span>'), ('<span class="mgh">More</span>', '<span class="mgh">Lainnya</span>'),
     ('<a class="ebk eblog" href="/blog/"><span class="ebnew">New</span><span>Read the blog</span>', '<a class="ebk eblog" href="/id/blog/"><span class="ebnew">Baru</span><span>Baca blognya</span>'),
     ('<a href="/blog/" class="fnblog">', '<a href="/id/blog/" class="fnblog">'),
+    ('<a href="/reliefs/ramayana-prambanan/" class="fnrel">', '<a href="/id/relief/ramayana-prambanan/" class="fnrel">'), ('<span>Ramayana reliefs</span>', '<span>Relief Ramayana</span>'),
     ('<p class="fcreator"><a href="/blog/">Read the blog →</a></p>', '<p class="fcreator"><a href="/id/blog/">Baca blognya →</a></p>'),
     ('<span>Free ebooks</span>', '<span>E-book gratis</span>'),
     ('<a class="mtrip" href="/trip/" id="tripnav">', '<a class="mtrip" href="/id/trip/" id="tripnav">'),
