@@ -7,13 +7,15 @@ exec(_bsrc, G)
 head, CSS0, U, esc, BASE, DIST = G['head'], G['CSS'], G['U'], G['esc'], G['BASE'], G['DIST']
 sys.path.insert(0, HERE)
 import importlib, reliefs_data; importlib.reload(reliefs_data)
-S, CR = reliefs_data.STORY, reliefs_data.CREDIT
+STORIES, CR, COMMON = reliefs_data.STORIES, reliefs_data.CREDIT, reliefs_data.COMMON
+for _S in STORIES:
+    for _k in ('en', 'id'): _S[_k] = {**COMMON[_k], **_S[_k]}
 from PIL import Image
 
-PATH = {'en': f"/reliefs/{S['slug']}/", 'id': f"/id/relief/{S['idslug']}/"}
+HOME = {'en': '/reliefs/', 'id': '/id/relief/'}
+path = lambda S, k: HOME[k] + (S['slug'] if k == 'en' else S['idslug']) + '/'
 TAG = {'en': 'Stories in stone', 'id': 'Kisah di batu'}
-TEMPLE = {'en': '/temples/prambanan/', 'id': '/id/temples/prambanan/'}
-RORO = {'en': '/blog/roro-jonggrang-prambanan/', 'id': '/id/blog/legenda-roro-jonggrang-prambanan/'}
+tpath = lambda S, k: ('' if k == 'en' else '/id') + f"/temples/{S['temple']}/"
 
 CSS = CSS0.replace('.art{max-width:760px;margin:0 auto}', '.art{max-width:760px;margin:0 auto}.rel{max-width:1040px;margin:0 auto}') + r'''
 .rel .box p{font-size:17px;line-height:1.6;margin:0 0 12px}.rel .box p:last-child{margin-bottom:0}
@@ -31,6 +33,8 @@ CSS = CSS0.replace('.art{max-width:760px;margin:0 auto}', '.art{max-width:760px;
 @keyframes ping{0%{opacity:.9;transform:scale(.8)}70%,100%{opacity:0;transform:scale(1.5)}}
 @media (prefers-reduced-motion:reduce){.hs::after{animation:none}}
 @media (max-width:620px){.dots{order:-1;width:100%;justify-content:center}.stepper .btn{flex:1;font-size:15px;padding:8px 10px}.hs{width:30px;height:30px;font-size:14px}.scene{padding:16px 14px}}
+.swipe{display:none;font-size:13px;font-weight:700;margin:6px 0 0;opacity:.75}
+@media (max-width:620px){.pw.wide{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px}.pw.wide .pic{min-width:660px}.swipe{display:block}}
 .credit{font-size:12px;margin:8px 0 0;color:#4a4552}.credit a{color:inherit}
 .tip{margin:14px 0 0;padding:14px 16px;border:2px dashed #2b2833;border-radius:12px;background:#fbfbf5;min-height:58px;font-size:16px;line-height:1.5}
 .tip b{display:block}.tip .hint{opacity:.75}
@@ -44,7 +48,7 @@ CSS = CSS0.replace('.art{max-width:760px;margin:0 auto}', '.art{max-width:760px;
 
 G['CSS'] = CSS  # head() reads CSS from the blog's namespace
 
-def images():
+def images(S):
     src = os.path.join(HERE, 'relief_img'); outd = os.path.join(DIST, 'reliefs', 'img'); os.makedirs(outd, exist_ok=True)
     for p in S['panels']:
         f = os.path.join(src, p['file'] + '.jpg'); img = Image.open(f).convert('RGB'); p['size'] = img.size
@@ -52,25 +56,25 @@ def images():
             o = os.path.join(outd, f"{p['file']}-{w}.webp")
             if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(f):
                 img.resize((w, round(img.height * w / img.width)), Image.LANCZOS).save(o, 'WEBP', quality=78, method=6)
-    f = os.path.join(src, S['panels'][2]['file'] + '.jpg'); o = os.path.join(outd, S['slug'] + '-share.jpg')
+    f = os.path.join(src, S['panels'][S.get('share', 0)]['file'] + '.jpg'); o = os.path.join(outd, S['slug'] + '-share.jpg')
     if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(f):
         img = Image.open(f).convert('RGB'); W, H = img.size; ch = round(W * 630 / 1200)
         img.crop((0, max(0, (H - ch) // 2), W, max(0, (H - ch) // 2) + ch)).resize((1200, 630), Image.LANCZOS).save(o, 'JPEG', quality=86, optimize=True, progressive=True)
 
-def page(k):
-    t = S[k]; ok = 'id' if k == 'en' else 'en'; here = PATH[k]; url = BASE + here; n = len(S['panels'])
-    cred = f'{t["photos"]}: <a href="{CR["url"]}" rel="noopener" target="_blank">{CR["name"]}, {CR["site"]}</a> · <a href="{CR["licurl"]}" rel="license noopener" target="_blank">{CR["lic"]}</a>'
+def page(S, k):
+    t = S[k]; ok = 'id' if k == 'en' else 'en'; here = path(S, k); url = BASE + here; n = len(S['panels'])
+    cred = f'{t["photos"]}: <a href="{S.get("credit_url", CR["url"])}" rel="noopener" target="_blank">{CR["name"]}, {CR["site"]}</a> · <a href="{CR["licurl"]}" rel="license noopener" target="_blank">{CR["lic"]}</a>'
     scenes = ''
     for i, p in enumerate(S['panels'], 1):
         a = p[k]; w, h = p['size']; h1 = round(h * 1600 / w)
         btns = ''.join(f'<button type="button" class="hs" style="left:{s["x"]}%;top:{s["y"]}%" aria-pressed="false" data-j="{j}" aria-label="{j}. {esc(s[k][0])}">{j}</button>'
                        for j, s in enumerate(p['spots'], 1))
         notes = ''.join(f'<li id="n{i}-{j}"><b>{esc(s[k][0])}.</b> {esc(s[k][1])}</li>' for j, s in enumerate(p['spots'], 1))
-        alt = f'{a["t"]}: ' + ('Ramayana relief, Shiva temple, Prambanan' if k == 'en' else 'relief Ramayana, Candi Siwa, Prambanan')
+        alt = f'{a["t"]}: ' + (f'relief, {S["tname"]}' if k == 'en' else f'relief {S["tname"]}')
         scenes += f'''<section class="scene{' cur' if i == 1 else ''}" id="scene-{i}" data-i="{i}" aria-labelledby="h{i}">
   <h2 id="h{i}"><span class="num">{t['scene']} {i} {t['of']} {n}</span>{esc(a['t'])}</h2>
   <p class="story">{esc(a['s'])}</p>
-  <figure class="pic"><img src="/reliefs/img/{p['file']}-1600.webp" srcset="/reliefs/img/{p['file']}-800.webp 800w, /reliefs/img/{p['file']}-1600.webp 1600w" sizes="(max-width:1080px) 100vw, 1000px" width="1600" height="{h1}" alt="{esc(alt)}" {'fetchpriority="high"' if i == 1 else 'loading="lazy"'} decoding="async">{btns}</figure>
+  <div class="pw{' wide' if w / h > 2.2 else ''}"><figure class="pic"><img src="/reliefs/img/{p['file']}-1600.webp" srcset="/reliefs/img/{p['file']}-800.webp 800w, /reliefs/img/{p['file']}-1600.webp 1600w" sizes="(max-width:1080px) 100vw, 1000px" width="1600" height="{h1}" alt="{esc(alt)}" {'fetchpriority="high"' if i == 1 else 'loading="lazy"'} decoding="async">{btns}</figure></div>{f'<p class="swipe">{t["swipe"]}</p>' if w / h > 2.2 else ''}
   <p class="credit">{cred}</p>
   <div class="tip" aria-live="polite"><span class="hint">{t['how']} (1–{len(p['spots'])}).</span></div>
   <details class="notes"><summary>{t['all']}</summary><ol>{notes}</ol></details>
@@ -83,18 +87,18 @@ def page(k):
           "mainEntityOfPage": url, "datePublished": "2026-12-26", "license": "https://creativecommons.org/licenses/by-nc/4.0/",
           "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono", "url": BASE + ('/about/' if k == 'en' else '/id/about/')},
           "publisher": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
-          "about": [{"@type": "LandmarksOrHistoricalBuildings", "name": "Prambanan", "url": BASE + TEMPLE[k]}, {"@type": "CreativeWork", "name": "Ramayana"}],
+          "about": [{"@type": "LandmarksOrHistoricalBuildings", "name": S['tname'], "url": BASE + tpath(S, k)}],
           "image": [{"@type": "ImageObject", "contentUrl": f"{BASE}/reliefs/img/{p['file']}-1600.webp", "name": p[k]['t'], "creator": {"@type": "Person", "name": CR['name']},
                      "creditText": f"{CR['name']}, {CR['site']}", "license": CR['licurl'], "acquireLicensePage": CR['url']} for p in S['panels']]}
     crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "The Candi Atlas", "item": BASE + U[k]['home']},
-        {"@type": "ListItem", "position": 2, "name": "Prambanan", "item": BASE + TEMPLE[k]},
+        {"@type": "ListItem", "position": 2, "name": TAG[k], "item": BASE + HOME[k]},
         {"@type": "ListItem", "position": 3, "name": t['title'], "item": url}]}
     T = json.dumps({'prev': t['prev'], 'next': t['next']}, ensure_ascii=False)
-    return head(k, t['seo'], t['dek'], here, PATH[ok], og, f'<script type="application/ld+json">{json.dumps(crumb, ensure_ascii=False)}</script>\n', ogt=t['title']).replace('<body>', '<body><script>document.documentElement.classList.add("js")</script>', 1) + f'''
+    return head(k, t['seo'], t['dek'], here, path(S, ok), og, f'<script type="application/ld+json">{json.dumps(crumb, ensure_ascii=False)}</script>\n', ogt=t['title']).replace('<body>', '<body><script>document.documentElement.classList.add("js")</script>', 1) + f'''
 <header class="hero"><div class="wrap hrow">
-  <div class="hcard"><p class="crumb"><a href="{U[k]['home']}">The Candi Atlas</a> › <a href="{TEMPLE[k]}">Prambanan</a></p>
-  <span class="tpill" style="background:#C9B6D9">{TAG[k]}</span>
+  <div class="hcard"><p class="crumb"><a href="{U[k]['home']}">The Candi Atlas</a> › <a href="{HOME[k]}">{TAG[k]}</a> › <a href="{tpath(S, k)}">{esc(S['tname'])}</a></p>
+  <span class="tpill" style="background:{S.get('tag', '#C9B6D9')}">{TAG[k]}</span>
   <h1 style="margin-top:12px">{esc(t['title'])}</h1><p class="dek">{esc(t['dek'])}</p></div>
   <div class="kan"><img src="/kancil/{S['kancil']}.webp" alt="Si Kancil" width="600" height="825"></div>
 </div></header>
@@ -102,7 +106,7 @@ def page(k):
   <section class="box">{t['intro']}</section>
   <div class="stepper nojs-hide"><button type="button" class="btn" id="prev">{t['prev']}</button><div class="dots">{dots}</div><button type="button" class="btn" id="next">{t['next']}</button></div>
   {scenes}
-  <section class="box"><h2>{t['end_h']}</h2>{t['end']}<div class="links"><a href="{TEMPLE[k]}">{t['visit']}</a><a href="{RORO[k]}">{t['roro']}</a></div></section>
+  <section class="box"><h2>{t['end_h']}</h2>{t['end']}<div class="links">{''.join(f'<a href="{u}">{esc(l)}</a>' for l, u in t['links'])}</div></section>
   <section class="box src"><h2>{t['sources']}</h2><ol>{srcs}</ol><p class="credit">{t['lic_note']}</p></section>
 </div></main>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
@@ -120,15 +124,57 @@ sc.forEach(s=>{const tip=s.querySelector(".tip"),bs=[...s.querySelectorAll(".hs"
 bs.forEach(b=>b.onclick=()=>{const j=+b.dataset.j,l=li[j-1];bs.forEach(x=>x.setAttribute("aria-pressed",x===b));li.forEach(x=>x.classList.toggle("on",x===l));
 tip.replaceChildren();const n=l.querySelector("b").cloneNode(true),t=document.createElement("span");n.textContent=n.textContent.replace(/\.$/,"");t.textContent=l.textContent.slice(l.querySelector("b").textContent.length).trim();tip.append(n,t)})});
 document.addEventListener("keydown",e=>{if(e.target.closest("input,textarea,select,summary"))return;if(e.key==="ArrowRight")show(cur+1,0);if(e.key==="ArrowLeft")show(cur-1,0)});
-const m=location.hash.match(/^#scene-(\d+)$/);show(m?+m[1]:1,0)})()'''
+const fromHash=()=>{const m=location.hash.match(/^#scene-(\d+)$/);return m?+m[1]:0};addEventListener("hashchange",()=>{const i=fromHash();if(i&&i!==cur)show(i,1)});show(fromHash()||1,0)})()'''
 
-images()
+IX = {'en': dict(seo='Stories in Stone: Interactive Temple Reliefs of Indonesia', title='Stories in stone',
+              dek='Tap the reliefs of Indonesia’s ancient temples and follow the stories carved on their walls, scene by scene.',
+              intro='<p>The walls of many candi are covered in stories: epics, fables and tales of sailors and kings. Pick one below, tap the numbers on each photo to meet the characters, and follow the story from scene to scene.</p>',
+              scenes='scenes', read='Start the story →'),
+      'id': dict(seo='Kisah di Batu: Relief Candi Indonesia yang Interaktif', title='Kisah di batu',
+              dek='Sentuh relief candi-candi kuno Indonesia dan ikuti cerita yang terpahat di dindingnya, adegan demi adegan.',
+              intro='<p>Dinding banyak candi dipenuhi cerita: wiracarita, fabel, dan kisah para pelaut serta raja. Pilih salah satu di bawah ini, sentuh angka pada setiap foto untuk mengenal tokoh-tokohnya, lalu ikuti ceritanya dari adegan ke adegan.</p>',
+              scenes='adegan', read='Mulai ceritanya →')}
+IXCSS = r'''
+.stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px;margin:0 0 30px}
+.sc{background:var(--card);border:2px solid #2b2833;border-radius:14px;box-shadow:4px 4px 0 #2b2833;overflow:hidden;display:flex;flex-direction:column}
+.sc img{display:block;width:100%;height:190px;object-fit:cover;border-bottom:2px solid #2b2833}
+.sc .b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}.sc h2{margin:0;font-size:21px;line-height:1.2}.sc h2 a{color:inherit;text-decoration:none}
+.sc p{margin:0;font-size:15px;line-height:1.5}.sc .m{font-size:13px;font-weight:700;opacity:.7}.sc .go{margin-top:auto;font-weight:800;color:#2b2833}
+'''
+
+def index(k):
+    t = IX[k]; ok = 'id' if k == 'en' else 'en'; here = HOME[k]
+    cards = ''.join(f'''<article class="sc"><img src="/reliefs/img/{S['panels'][S.get('share', 0)]['file']}-800.webp" alt="" width="800" height="450" loading="lazy">
+<div class="b"><span class="m">{esc(S['tname'])} · {len(S['panels'])} {t['scenes']}</span><h2><a href="{path(S, k)}">{esc(S[k]['title'])}</a></h2><p>{esc(S[k]['dek'])}</p><a class="go" href="{path(S, k)}">{t['read']}</a></div></article>''' for S in STORIES)
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": t['title'], "description": t['dek'], "inLanguage": k, "url": BASE + here,
+          "hasPart": [{"@type": "Article", "headline": S[k]['title'], "url": BASE + path(S, k)} for S in STORIES]}
+    G['CSS'] = CSS + IXCSS
+    out = head(k, t['seo'], t['dek'], here, HOME[ok], f'/reliefs/img/{STORIES[0]["slug"]}-share.jpg') + f'''
+<header class="hero"><div class="wrap hrow">
+  <div class="hcard"><p class="crumb"><a href="{U[k]['home']}">The Candi Atlas</a></p>
+  <h1 style="margin-top:12px">{t['title']}</h1><p class="dek">{esc(t['dek'])}</p></div>
+  <div class="kan"><img src="/kancil/point.webp" alt="Si Kancil" width="600" height="825"></div>
+</div></header>
+<main class="wrap"><div class="rel"><section class="box">{t['intro']}</section><div class="stories">{cards}</div></div></main>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<footer class="wrap">{U[k]['foot']}</footer>
+</body>
+</html>
+'''
+    G['CSS'] = CSS
+    return out
+
+for S in STORIES:
+    images(S)
+    for k in ('en', 'id'):
+        d = os.path.join(DIST, path(S, k).strip('/')); os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(page(S, k))
 for k in ('en', 'id'):
-    d = os.path.join(DIST, PATH[k].strip('/')); os.makedirs(d, exist_ok=True)
-    open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(page(k))
+    d = os.path.join(DIST, HOME[k].strip('/')); os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(index(k))
 sm = os.path.join(DIST, 'sitemap.xml')
 if os.path.exists(sm):
     s = open(sm, encoding='utf-8').read(); s = re.sub(r'<url><loc>[^<]*/reliefs?/[^<]*</loc>.*?</url>\n', '', s)
-    add = ''.join(f'<url><loc>{BASE}{PATH[k]}</loc><lastmod>2026-12-26</lastmod></url>\n' for k in ('en', 'id'))
+    add = ''.join(f'<url><loc>{BASE}{u}</loc><lastmod>2026-12-26</lastmod></url>\n' for k in ('en', 'id') for u in [HOME[k]] + [path(S, k) for S in STORIES])
     open(sm, 'w', encoding='utf-8').write(s.replace('</urlset>', add + '</urlset>'))
-print('reliefs: 1 story x 2 languages written')
+print(f'reliefs: {len(STORIES)} stories x 2 languages written, plus the index')

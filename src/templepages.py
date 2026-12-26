@@ -257,7 +257,13 @@ def run():
 
 STORYBOX = {'prambanan': {
   'en': '<h2>Stories in stone</h2><p>Tap the Ramayana reliefs of the Shiva temple and follow the story scene by scene: <a href="/reliefs/ramayana-prambanan/" style="font-weight:800;color:inherit">The Ramayana in stone →</a></p>',
-  'id': '<h2>Kisah di batu</h2><p>Sentuh relief Ramayana di Candi Siwa dan ikuti ceritanya adegan demi adegan: <a href="/id/relief/ramayana-prambanan/" style="font-weight:800;color:inherit">Ramayana di dinding batu →</a></p>'}}
+  'id': '<h2>Kisah di batu</h2><p>Sentuh relief Ramayana di Candi Siwa dan ikuti ceritanya adegan demi adegan: <a href="/id/relief/ramayana-prambanan/" style="font-weight:800;color:inherit">Ramayana di dinding batu →</a></p>'},
+ 'candi-mendut': {
+  'en': '<h2>Stories in stone</h2><p>Tap Mendut’s animal fables, from the flying tortoise to the brave little crab: <a href="/reliefs/mendut-animal-fables/" style="font-weight:800;color:inherit">Talking animals of Candi Mendut →</a></p>',
+  'id': '<h2>Kisah di batu</h2><p>Sentuh fabel binatang di Mendut, dari kura-kura terbang sampai kepiting kecil yang pemberani: <a href="/id/relief/fabel-binatang-candi-mendut/" style="font-weight:800;color:inherit">Binatang yang bisa bicara di Candi Mendut →</a></p>'},
+ 'borobudur': {
+  'en': '<h2>Stories in stone</h2><p>Tap the famous ship reliefs and learn how an 8th-century Javanese ship was built: <a href="/reliefs/borobudur-ships/" style="font-weight:800;color:inherit">Ships of Borobudur →</a></p>',
+  'id': '<h2>Kisah di batu</h2><p>Sentuh relief kapal yang terkenal dan pelajari bagaimana kapal Jawa abad ke-8 dibuat: <a href="/id/relief/kapal-borobudur/" style="font-weight:800;color:inherit">Kapal-kapal Borobudur →</a></p>'}}
 
 def sitemap(urls):
     f = os.path.join(DIST, 'sitemap.xml'); s = open(f, encoding='utf-8').read()

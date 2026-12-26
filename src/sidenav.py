@@ -28,7 +28,7 @@ def add(path, lang):
     assert s.count('</body>') == 1, f
     open(f, 'w', encoding='utf-8').write(s.replace('</body>', block(lang) + '</body>'))
 
-PAGES = [('reliefs/ramayana-prambanan/index.html', 'en'), ('id/relief/ramayana-prambanan/index.html', 'id'), ('downloads/index.html', 'en'), ('id/downloads/index.html', 'id'), ('about/index.html', 'en'), ('id/about/index.html', 'id')]
+PAGES = [('downloads/index.html', 'en'), ('id/downloads/index.html', 'id'), ('about/index.html', 'en'), ('id/about/index.html', 'id')]
 for pre, k in (('', 'en'), ('id/', 'id')):
     d = os.path.join(DIST, pre + 'blog')
     if os.path.isdir(d):
@@ -39,6 +39,11 @@ for pre, k in (('', 'en'), ('id/', 'id')):
     if os.path.isdir(d):
         PAGES.append((pre + 'temples/index.html', k))
         PAGES += [(f'{pre}temples/{n}/index.html', k) for n in sorted(os.listdir(d)) if os.path.exists(os.path.join(d, n, 'index.html'))]
+for pre, k in (('', 'en'), ('id/', 'id')):
+    d = os.path.join(DIST, pre + ('reliefs' if k == 'en' else 'relief'))
+    if os.path.isdir(d):
+        PAGES.append((d[len(DIST) + 1:] + '/index.html', k))
+        PAGES += [(f"{d[len(DIST) + 1:]}/{n}/index.html", k) for n in sorted(os.listdir(d)) if os.path.exists(os.path.join(d, n, 'index.html'))]
 for p, k in PAGES:
     add(p, k)
 print(f'side menu added to {len(PAGES)} pages')
