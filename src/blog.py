@@ -191,6 +191,9 @@ def head(k, title, desc, here, other, og, extra='', ogt=''):
   <div class="lang" role="group" aria-label="Language / Bahasa"><a href="{en_href}" hreflang="en" lang="en" {'aria-current="true"' if k == 'en' else ''}>{FLAG_EN}<span>EN</span><span class="sr">English</span></a><a href="{id_href}" hreflang="id" lang="id" {'aria-current="true"' if k == 'id' else ''}>{FLAG_ID}<span>ID</span><span class="sr">Bahasa Indonesia</span></a></div></div>
 </div>'''
 
+SEE = {'roro-jonggrang-prambanan': {
+  'en': '<section class="box"><h2>See the real stones</h2><p>The Ramayana is carved all around the Shiva temple at Prambanan. Tap the reliefs and follow the story: <a href="/reliefs/ramayana-prambanan/" style="font-weight:800;color:inherit">The Ramayana in stone →</a></p></section>',
+  'id': '<section class="box"><h2>Lihat batunya langsung</h2><p>Kisah Ramayana terpahat mengelilingi Candi Siwa di Prambanan. Sentuh reliefnya dan ikuti ceritanya: <a href="/id/relief/ramayana-prambanan/" style="font-weight:800;color:inherit">Ramayana di dinding batu →</a></p></section>'}}
 ILBL = {'en': 'Illustration · The Candi Atlas', 'id': 'Ilustrasi · The Candi Atlas'}
 def make_images():
     """Web copies of the article pictures: <name>-1536.webp, -768.webp and a 1200x630 share picture."""
@@ -312,7 +315,7 @@ def article(p, k):
 </div></header>
 <main class="wrap"><div class="art">
   {figure(im['hero'], k, True) if im else ''}<article class="abody">{place_inside(linkify(a['body'].strip(), k), p['slug'], k)}</article>
-  <section class="box src"><h2>{t['sources']}</h2><ol>{srcs}</ol></section>
+  {SEE.get(p['slug'], {}).get(k, '')}<section class="box src"><h2>{t['sources']}</h2><ol>{srcs}</ol></section>
   <section class="box" aria-labelledby="shh"><h2 id="shh">{t['share']}</h2><div class="sh">{share}</div><p class="shmsg" role="status"></p></section>
   <section class="box" id="comments" aria-labelledby="cmh"><h2 id="cmh">{t['comments']}<span class="count" id="ccount"></span></h2>
     <ul class="cl" id="clist"><li class="cnote">{t['loading']}</li></ul>

@@ -167,7 +167,7 @@ def temple_page(k, x, same):
     <p class="note">{fix(x['note'], home)}</p>
     <span class="flag{' ok' if x['flagok'] else ''}">{html.escape(x['flag'])}</span><br>{src}
     <h2>{t['visit']}</h2>{fix(x['vis'], home)}
-    <h2>{t['read']}</h2>{fix(x['read'], home)}
+    <h2>{t['read']}</h2>{fix(x['read'], home)}{STORYBOX.get(x['slug'], {}).get('id' if pre else 'en', '')}
   </div>
   <div>
     <div class="mini">{x['mini']}</div>
@@ -254,6 +254,10 @@ def run():
     finally:
         srv.shutdown()
     return urls
+
+STORYBOX = {'prambanan': {
+  'en': '<h2>Stories in stone</h2><p>Tap the Ramayana reliefs of the Shiva temple and follow the story scene by scene: <a href="/reliefs/ramayana-prambanan/" style="font-weight:800;color:inherit">The Ramayana in stone →</a></p>',
+  'id': '<h2>Kisah di batu</h2><p>Sentuh relief Ramayana di Candi Siwa dan ikuti ceritanya adegan demi adegan: <a href="/id/relief/ramayana-prambanan/" style="font-weight:800;color:inherit">Ramayana di dinding batu →</a></p>'}}
 
 def sitemap(urls):
     f = os.path.join(DIST, 'sitemap.xml'); s = open(f, encoding='utf-8').read()

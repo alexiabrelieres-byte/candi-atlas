@@ -28,7 +28,7 @@ def add(path, lang):
     assert s.count('</body>') == 1, f
     open(f, 'w', encoding='utf-8').write(s.replace('</body>', block(lang) + '</body>'))
 
-PAGES = [('downloads/index.html', 'en'), ('id/downloads/index.html', 'id'), ('about/index.html', 'en'), ('id/about/index.html', 'id')]
+PAGES = [('reliefs/ramayana-prambanan/index.html', 'en'), ('id/relief/ramayana-prambanan/index.html', 'id'), ('downloads/index.html', 'en'), ('id/downloads/index.html', 'id'), ('about/index.html', 'en'), ('id/about/index.html', 'id')]
 for pre, k in (('', 'en'), ('id/', 'id')):
     d = os.path.join(DIST, pre + 'blog')
     if os.path.isdir(d):
