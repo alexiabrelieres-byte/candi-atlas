@@ -612,3 +612,39 @@ id=dict(
           ('Lesser Mousedeer (National Parks Board, Singapura)', 'https://biodiversitysg.nparks.gov.sg/our-biodiversity/mammals/ungulates-hoofed-animals/lesser-mousedeer/'),
           ('Chevrotain (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Chevrotain')])),
 ]
+
+# ---------- pictures (originals in src/blog_img/, web copies written to site/blog/img/) ----------
+# 'hero' shows under the title and is the share picture; each 'inside' picture goes just before the h2 numbered 'before' (0 = first).
+IMAGES = {
+ 'roro-jonggrang-prambanan': {
+  'hero': dict(file='roro-jonggrang-1',
+    en='Illustration of the Roro Jonggrang legend: on a moonlit night, Bandung Bondowoso commands glowing spirits who carry stone blocks to build the temples of Prambanan, while village women pound rice and a rooster crows at a false dawn.',
+    id='Ilustrasi legenda Roro Jonggrang: di malam terang bulan, Bandung Bondowoso memerintah makhluk halus bercahaya yang mengangkut batu untuk membangun candi-candi Prambanan, sementara para perempuan desa menumbuk padi dan ayam jago berkokok menyambut fajar palsu.'),
+  'inside': [dict(file='roro-jonggrang-2', before=2,
+    en='Illustration of the statue of Durga Mahisasuramardini, eight-armed and standing on a buffalo, in the north room of the Shiva temple at Prambanan.',
+    id='Ilustrasi arca Durga Mahisasuramardini bertangan delapan yang berdiri di atas kerbau, di bilik utara Candi Siwa, Prambanan.',
+    cen='The “stone princess”: Durga, in the north room of the Shiva temple at Prambanan.',
+    cid='Sang “putri batu”: Durga di bilik utara Candi Siwa, Prambanan.')]},
+ 'ken-arok-cursed-kris': {
+  'hero': dict(file='ken-arok-1',
+    en='Illustration of the master smith Mpu Gandring hammering a glowing wavy kris blade on an anvil in his forge, while the young Ken Arok waits impatiently with his arms crossed.',
+    id='Ilustrasi Mpu Gandring sang empu menempa bilah keris berluk yang membara di atas paron, sementara Ken Arok muda menunggu tak sabar sambil bersedekap.'),
+  'inside': [dict(file='ken-arok-2', before=2,
+    en='Illustration of a wavy Javanese kris glowing faintly red, lying on purple cloth beside its carved wooden hilt and sheath.',
+    id='Ilustrasi keris Jawa berluk yang berpendar merah samar, tergeletak di atas kain ungu di samping warangka dan hulu kayu berukir.',
+    cen='The kris of Mpu Gandring, as the Pararaton tells it: unfinished and cursed.',
+    cid='Keris Mpu Gandring menurut Pararaton: belum selesai dan membawa kutukan.')]},
+ 'ancient-javanese-food': {
+  'hero': dict(file='javanese-food-1',
+    en='Illustration of a 10th-century Javanese feast on banana leaves: rice in a clay pot, grilled and dried meat, a whole fried fish, shrimp, boiled eggs, vegetables and drinks in bamboo tubes, shared by people in old Javanese dress.',
+    id='Ilustrasi pesta Jawa abad ke-10 di atas daun pisang: nasi dalam periuk tanah liat, daging bakar dan dendeng, ikan goreng utuh, udang, telur rebus, sayuran, dan minuman dalam tabung bambu, dinikmati bersama orang-orang berbusana Jawa kuno.'),
+  'inside': [dict(file='javanese-food-2', before=1,
+    en='Illustration of three engraved copper plates of an ancient Javanese land grant lying on a wooden table beside a clay jar and a palm-leaf manuscript.',
+    id='Ilustrasi tiga lempeng tembaga bertulisan dari sebuah prasasti sima Jawa kuno di atas meja kayu, di samping tempayan tanah liat dan naskah lontar.',
+    cen='Land grants were often engraved on copper plates, and some list what was served at the feast.',
+    cid='Prasasti sima sering dipahat di lempeng tembaga, dan ada yang mencatat hidangan pestanya.')]},
+ 'sanskrit-words-in-indonesian': {
+  'hero': dict(file='sanskrit-words-1',
+    en='Illustration of a girl gazing at an old palm-leaf manuscript from which glowing everyday things float up: a heart, a house, a crown, a pair of scales, a globe and a glass of water.',
+    id='Ilustrasi seorang gadis yang terpukau menatap naskah lontar tua, dari dalamnya melayang benda-benda sehari-hari yang bercahaya: hati, rumah, mahkota, timbangan, bola dunia, dan segelas air.')},
+}

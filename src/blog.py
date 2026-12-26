@@ -9,6 +9,7 @@ BASE = os.environ.get('BASE', 'https://thecandiatlas.org').rstrip('/')
 sys.path.insert(0, HERE)
 import importlib, blog_posts; importlib.reload(blog_posts)
 TOPICS, POSTS = blog_posts.TOPICS, blog_posts.POSTS
+IMAGES = getattr(blog_posts, 'IMAGES', {})
 TOP = {t[0]: t for t in TOPICS}
 
 _src = open(os.path.join(HERE, 'downloads.py'), encoding='utf-8').read().split('\nDLICON')[0]
@@ -85,6 +86,9 @@ def linkify(body, k):
     return ''.join(parts)
 
 CSS = BASE_CSS + r'''
+.afig{margin:0 0 28px}.abody .afig{margin:30px 0}
+.afig img{display:block;width:100%;height:auto;border:2px solid #2b2833;border-radius:14px;box-shadow:3px 3px 0 #2b2833;background:#efe9d8}
+.afig figcaption{font-size:14px;line-height:1.45;margin-top:10px;color:#4a4552}.afig figcaption small{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.8;margin-top:2px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
 .chip{font:inherit;font-weight:800;font-size:15px;min-height:44px;padding:8px 16px;border:2px solid #2b2833;border-radius:999px;background:var(--card);color:inherit;cursor:pointer;box-shadow:2px 2px 0 #2b2833;display:inline-flex;align-items:center;gap:8px}
 .chip .dot{width:12px;height:12px;border-radius:50%;border:1.5px solid #2b2833;flex:none}
@@ -187,6 +191,42 @@ def head(k, title, desc, here, other, og, extra='', ogt=''):
   <div class="lang" role="group" aria-label="Language / Bahasa"><a href="{en_href}" hreflang="en" lang="en" {'aria-current="true"' if k == 'en' else ''}>{FLAG_EN}<span>EN</span><span class="sr">English</span></a><a href="{id_href}" hreflang="id" lang="id" {'aria-current="true"' if k == 'id' else ''}>{FLAG_ID}<span>ID</span><span class="sr">Bahasa Indonesia</span></a></div></div>
 </div>'''
 
+ILBL = {'en': 'Illustration · The Candi Atlas', 'id': 'Ilustrasi · The Candi Atlas'}
+def make_images():
+    """Web copies of the article pictures: <name>-1536.webp, -768.webp and a 1200x630 share picture."""
+    from PIL import Image
+    src = os.path.join(HERE, 'blog_img'); outd = os.path.join(DIST, 'blog', 'img'); os.makedirs(outd, exist_ok=True)
+    for slug, im in IMAGES.items():
+        for d in [im['hero']] + im.get('inside', []):
+            f = os.path.join(src, d['file'] + '.png'); img = Image.open(f).convert('RGB'); d['size'] = img.size
+            for w in (1536, 768):
+                o = os.path.join(outd, f"{d['file']}-{w}.webp")
+                if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(f):
+                    r = img if img.width <= w else img.resize((w, round(img.height * w / img.width)), Image.LANCZOS)
+                    r.save(o, 'WEBP', quality=80, method=6)
+        f = os.path.join(src, im['hero']['file'] + '.png'); o = os.path.join(outd, im['hero']['file'] + '-share.jpg')
+        if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(f):
+            img = Image.open(f).convert('RGB'); W, H = img.size; ch = round(W * 630 / 1200)
+            if ch > H: cw = round(H * 1200 / 630); img = img.crop(((W - cw) // 2, 0, (W - cw) // 2 + cw, H))
+            else: img = img.crop((0, (H - ch) // 2, W, (H - ch) // 2 + ch))
+            img.resize((1200, 630), Image.LANCZOS).save(o, 'JPEG', quality=86, optimize=True, progressive=True)
+
+def figure(d, k, hero=False):
+    w, h = d['size']; w1 = min(w, 1536); h1 = round(h * w1 / w)
+    srcset = f"/blog/img/{d['file']}-768.webp 768w, /blog/img/{d['file']}-1536.webp {w1}w"
+    load = 'fetchpriority="high"' if hero else 'loading="lazy"'
+    cap = d.get('c' + k, '')
+    return (f'<figure class="afig"><img src="/blog/img/{d["file"]}-1536.webp" srcset="{srcset}" sizes="(max-width:800px) 100vw, 760px" '
+            f'width="{w1}" height="{h1}" alt="{esc(d[k])}" {load} decoding="async">'
+            f'<figcaption>{esc(cap)}<small>{ILBL[k]}</small></figcaption></figure>')
+
+def place_inside(body, slug, k):
+    for d in sorted(IMAGES.get(slug, {}).get('inside', []), key=lambda d: -d['before']):
+        pos = [m.start() for m in re.finditer(r'<h2[ >]', body)]
+        at = pos[d['before']] if d['before'] < len(pos) else len(body)
+        body = body[:at] + figure(d, k) + '\n' + body[at:]
+    return body
+
 def card(p, k):
     a = p[k]; col = TOP[p['topic']][3]
     return (f'<article class="pc"><div class="ph" style="background:{col}"><span class="tpill" style="background:#fbfbf5">{esc(tname(p["topic"], k))}</span>'
@@ -232,7 +272,8 @@ def article(p, k):
     here, other = purl(p, k), purl(p, ok)
     col = TOP[p['topic']][3]
     url = BASE + here
-    og = f'/blog/og/{p["slug"]}-{k}.png'
+    im = IMAGES.get(p['slug'])
+    og = f'/blog/img/{im["hero"]["file"]}-share.jpg' if im else f'/blog/og/{p["slug"]}-{k}.png'
     q = lambda s: html.escape(__import__('urllib.parse').parse.quote(s, safe=''))
     srcs = ''.join(f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(n)}</a></li>' for n, u in a['sources'])
     share = (f'<a href="https://www.facebook.com/sharer/sharer.php?u={q(url)}" target="_blank" rel="noopener">{ICON["fb"]}Facebook</a>'
@@ -247,7 +288,7 @@ def article(p, k):
     others = sorted(others, key=lambda x: (x['topic'] != p['topic'], x['date']))[:3]
     reasons = ''.join(f'<option value="{v}">{esc(l)}</option>' for v, l in t['reasons'])
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": a['title'], "description": a['dek'], "inLanguage": k,
-          "datePublished": p['date'], "dateModified": p.get('updated', p['date']), "image": BASE + og, "url": url, "mainEntityOfPage": url,
+          "datePublished": p['date'], "dateModified": p.get('updated', p['date']), "image": ([BASE + f'/blog/img/{im["hero"]["file"]}-1536.webp', BASE + og] if im else BASE + og), "url": url, "mainEntityOfPage": url,
           "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono", "url": BASE + ('/about/' if k == 'en' else '/id/about/')},
           "publisher": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
           "license": "https://creativecommons.org/licenses/by-nc/4.0/", "articleSection": tname(p['topic'], k)}
@@ -270,7 +311,7 @@ def article(p, k):
   <div class="kan"><img src="/kancil/{p['kancil']}.webp" alt="Si Kancil" width="600" height="825"></div>
 </div></header>
 <main class="wrap"><div class="art">
-  <article class="abody">{linkify(a['body'].strip(), k)}</article>
+  {figure(im['hero'], k, True) if im else ''}<article class="abody">{place_inside(linkify(a['body'].strip(), k), p['slug'], k)}</article>
   <section class="box src"><h2>{t['sources']}</h2><ol>{srcs}</ol></section>
   <section class="box" aria-labelledby="shh"><h2 id="shh">{t['share']}</h2><div class="sh">{share}</div><p class="shmsg" role="status"></p></section>
   <section class="box" id="comments" aria-labelledby="cmh"><h2 id="cmh">{t['comments']}<span class="count" id="ccount"></span></h2>
@@ -370,6 +411,7 @@ def feed(k):
     return (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>The Candi Atlas blog</title><link>{BASE}{t["blog"]}</link>'
             f'<description>{esc(t["desc"])}</description><language>{k}</language>{items}</channel></rss>\n')
 
+make_images()
 for k, pre in (('en', ''), ('id', 'id/')):
     d = os.path.join(DIST, pre + 'blog'); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(index(k))
