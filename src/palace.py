@@ -16,12 +16,16 @@ COMMON = {
   nogl='Your browser can’t show the 3D model. You can still read about every part below.', note_h='How much of this is real?',
   parts='All the parts', sources='Sources and further reading', more='See the real places', tag='3D reconstruction',
   lic='Model, text and design: The Candi Atlas, CC BY-NC 4.0.',
+  scan_h='The real buildings, scanned in 3D', scan_p='These are 3D scans of buildings that still stand, made from photos by other people and shown in Sketchfab’s viewer. Each one loads only when you tap it, because the files are big.',
+  scan_b='Show the 3D scan', scan_by='Scan by', scan_on='on Sketchfab',
   life='<p>The people, animals, plants and carved ornaments are there to show the size of things and a little of daily life. Their exact look is our guess, based on temple reliefs and statues of the time.</p>'),
  'id': dict(how='Geser untuk memutar · cubit atau gulir untuk memperbesar · sentuh angka', roof='Lepas atapnya', wall='Sembunyikan tembok', reset='Kembali ke awal',
   prev='← Sebelumnya', next='Berikutnya →', start='Sentuh angka pada model, atau tekan Berikutnya.', evid='Dari mana kita tahu',
   nogl='Peramban kamu tidak bisa menampilkan model 3D. Kamu tetap bisa membaca keterangan setiap bagiannya di bawah ini.', note_h='Seberapa banyak yang benar-benar diketahui?',
   parts='Semua bagiannya', sources='Sumber dan bacaan lanjutan', more='Lihat tempat aslinya', tag='Rekonstruksi 3D',
   lic='Model, teks, dan desain: The Candi Atlas, CC BY-NC 4.0.',
+  scan_h='Bangunan aslinya, dipindai dalam 3D', scan_p='Ini pindaian 3D dari bangunan yang masih berdiri, dibuat dari foto oleh orang lain dan ditampilkan dengan penampil Sketchfab. Setiap pindaian baru dimuat kalau kamu menyentuhnya, karena ukuran filenya besar.',
+  scan_b='Tampilkan pindaian 3D', scan_by='Pindaian oleh', scan_on='di Sketchfab',
   life='<p>Orang, hewan, tanaman, dan ukiran hiasan sengaja ditambahkan supaya kamu bisa membayangkan ukurannya dan sedikit suasana sehari-hari. Rupa persisnya adalah perkiraan kami, berdasarkan relief candi dan arca dari masa itu.</p>')}
 MODELS = [
  dict(key='majapahit-palace', path={'en': '/palaces/majapahit/', 'id': '/id/istana/majapahit/'}, scene='scene_majapahit_palace.js', spots=PAL_SPOTS, txt=PAL_TXT, src=PAL_SOURCES,
@@ -59,6 +63,33 @@ CSS = CSS0 + r'''
 '''
 G['CSS'] = CSS
 
+SCANS = {
+ 'bajang': dict(sid='4052c4b9dd3146cea98c5ecb693d4bd4', by='Geomatica3D', u='https://sketchfab.com/3d-models/candi-bajangratu-4052c4b9dd3146cea98c5ecb693d4bd4',
+   en='Bajang Ratu: a roofed gate (paduraksa), the shape used for the palace’s north gate', id='Bajang Ratu: gapura beratap (paduraksa), bentuk yang dipakai untuk gerbang utara istana'),
+ 'wringin': dict(sid='c677b2cecb4a4411a01513d48cef5078', by='Geomatica3D', u='https://sketchfab.com/3d-models/gapura-wringin-lawang-c677b2cecb4a4411a01513d48cef5078',
+   en='Wringin Lawang: a split gate (candi bentar), like the gates between the courtyards', id='Wringin Lawang: gapura terbelah (candi bentar), seperti gerbang di antara halaman-halaman istana'),
+ 'brahu': dict(sid='fe4c6954634642caaa365ceddba2dae9', by='Geomatica3D', u='https://sketchfab.com/3d-models/candi-brahu-fe4c6954634642caaa365ceddba2dae9',
+   en='Candi Brahu: a tall brick temple in Trowulan that still stands today', id='Candi Brahu: candi bata yang tinggi di Trowulan, masih berdiri sampai sekarang'),
+ 'tikus': dict(sid='98beaa2f618945cea6e470e89c214dbd', by='Om Husnul', u='https://sketchfab.com/3d-models/candi-tikus-low-resolution-98beaa2f618945cea6e470e89c214dbd',
+   en='Candi Tikus: a sunken bathing place in Trowulan, fed by brick water channels', id='Candi Tikus: petirtaan di Trowulan yang letaknya lebih rendah dari tanah sekitarnya, dialiri saluran air dari bata'),
+ 'kedaton': dict(sid='6e91df639a684766a9bb8c1efefc419e', by='Geomatica3D', u='https://sketchfab.com/3d-models/candi-kedaton-muaro-jambi-6e91df639a684766a9bb8c1efefc419e',
+   en='Candi Kedaton: the restored temple at the heart of the widest compound in this model', id='Candi Kedaton: candi yang sudah dipugar di tengah kompleks terluas dalam model ini'),
+}
+SCANSET = {'majapahit-palace': ['bajang', 'wringin'], 'muaro-jambi': ['kedaton'], 'majapahit-neighbourhood': ['tikus', 'brahu']}
+SCANCSS = r'''
+.scans{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:12px}
+.scan{border:2px solid #2b2833;border-radius:12px;overflow:hidden;background:#fbfbf5;box-shadow:3px 3px 0 #2b2833}
+.scan .sv{aspect-ratio:4/3;background:#e9e3d2;display:flex;align-items:center;justify-content:center}
+.scan .sv iframe{width:100%;height:100%;border:0;display:block}
+.box .scan p{margin:10px 14px 4px;font-weight:700;line-height:1.4}.box .scan small{display:block;margin:0 14px 12px;color:#5b5766}
+'''
+SCANJS = "<script>document.querySelectorAll('.scan button').forEach(b=>b.onclick=()=>{const f=document.createElement('iframe');f.title=b.dataset.t;f.allow='autoplay; fullscreen; xr-spatial-tracking';f.setAttribute('allowfullscreen','');f.src='https://sketchfab.com/models/'+b.dataset.id+'/embed?autostart=1&ui_theme=dark&dnt=1';b.parentNode.replaceChildren(f);});</script>"
+def scans(M, t, k):
+    ids = SCANSET.get(M['key'], [])
+    if not ids: return ''
+    cards = ''.join(f'''<div class="scan"><div class="sv"><button type="button" class="btn" data-id="{SCANS[i]['sid']}" data-t="{esc(SCANS[i][k])}">{t['scan_b']}</button></div><p>{esc(SCANS[i][k])}</p><small>{t['scan_by']} <a href="{SCANS[i]['u']}" rel="noopener" target="_blank">{esc(SCANS[i]['by'])}</a> {t['scan_on']}</small></div>''' for i in ids)
+    return f'<section class="box"><h2>{t["scan_h"]}</h2><p>{t["scan_p"]}</p><div class="scans">{cards}</div></section>' + SCANJS
+
 def page(M, k):
     t = {**COMMON[k], **M['txt'][k]}; ok = 'id' if k == 'en' else 'en'; PATH = M['path']; here = PATH[k]; url = BASE + here
     spots = [dict(k=s['k'], t=s[k][0], x=s[k][1], e=s[k][2]) for s in M['spots']]
@@ -82,6 +113,7 @@ def page(M, k):
   <section class="info" id="info" aria-live="polite"><div class="top"><h3>{t['start']}</h3><div class="nav"><button type="button" class="btn" id="prv">{t['prev']}</button><span id="cnt"></span><button type="button" class="btn" id="nxt">{t['next']}</button></div></div>
     <p class="tx"></p><p class="ev" data-l="{t['evid']}" hidden></p></section>
   <section class="box"><h2>{t['note_h']}</h2>{t['note']}{t['life']}</section>
+  {scans(M, t, k)}
   <section class="box"><h2>{t['parts']}</h2><ol class="plist">{parts}</ol></section>
   <section class="box"><h2>{t['more']}</h2><div class="links">{''.join(f'<a href="{u}">{esc(l)}</a>' for l, u in t['links'])}</div></section>
   <section class="box src"><h2>{t['sources']}</h2><ol>{srcs}</ol><p class="credit">{t['lic']}</p></section>
@@ -120,6 +152,7 @@ def hub(k):
 
 os.makedirs(os.path.join(DIST, '3d', 'img'), exist_ok=True)
 shutil.copy(os.path.join(HERE, 'scene_kit.js'), os.path.join(DIST, '3d', 'kit.js'))
+G['CSS'] = CSS + SCANCSS
 for M in MODELS:
     shutil.copy(os.path.join(HERE, M['scene']), os.path.join(DIST, '3d', M['scene'].replace('scene_', '')))
     sh = os.path.join(HERE, '3d_img', M['key'] + '-share.jpg')
@@ -127,6 +160,7 @@ for M in MODELS:
     for k in ('en', 'id'):
         d = os.path.join(DIST, M['path'][k].strip('/')); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(page(M, k))
+G['CSS'] = CSS
 for k in ('en', 'id'):
     d = os.path.join(DIST, HUB[k].strip('/')); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(hub(k))

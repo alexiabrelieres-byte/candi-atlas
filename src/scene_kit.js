@@ -132,7 +132,7 @@ function eaveGeo(w, d, out, drop) {
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
   g.computeVertexNormals(); return g;
 }
-function curl(x, y, z, s, ry, m = mat.ridge, parent = roofDetail) {   // an upturned curl (ukel)
+export function curl(x, y, z, s, ry, m = mat.ridge, parent = roofDetail) {   // an upturned curl (ukel)
   const u = mesh(new THREE.TorusGeometry(.5 * s, .16 * s, 6, 12, Math.PI * 1.4), m, x, y, z, parent); u.rotation.set(0, ry, Math.PI * .3); return u; }
 export function roof(x, y, z, w, d, h, tiers = 1, o = {}) {
   const m = (o.roof || style.roof) === 'thatch' ? mat.thatch : mat.roof, ukel = o.ukel ?? style.ukel;
