@@ -75,7 +75,7 @@ DLICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-widt
 
 T = {
  'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Back to the atlas',
-   lead='Free ebooks, colouring books, word cards, paper crafts and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
+   lead='Free ebooks, an activity book, colouring books, word cards, paper crafts and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
    free='Free for everyone', bubble='Knowledge should be free for all!',
    h2='Ebooks', tagE='English edition', tagI='Indonesian edition',
    descE='An illustrated guide to the temples of Majapahit, with Si Kancil: kings and queens, the brick city of Trowulan, stories on the walls, mountain shrines, a timeline and eight detective tasks.',
@@ -85,6 +85,9 @@ T = {
    desc2I='The same book in Bahasa Indonesia.', meta2='52 pages · PDF · {mb} MB',
    desc3E='Become a time detective with Si Kancil: how archaeologists find, dig, study, rebuild and protect Indonesia’s lost places, with real discoveries from Liyangan, Candi Kedulan, Leang Karampuang and Wonoboyo, and activity pages to try at home.',
    desc3I='The same book in Bahasa Indonesia.', meta3='35 pages · PDF · {mb} MB',
+   h2a='Activity book', tagAE='English edition', tagAI='Indonesian edition',
+   descAE='An exercise for your imagination, for children aged 8 to 12. Invent your own kingdom, draw it, write its legends and join four pages into one big map. True stories from Indonesia’s past, from Kutai to Majapahit, help the ideas along.',
+   metaA='24 pages · A4 PDF to print · {mb} MB',
    h2c='Colouring books', tagCE='English edition', tagCI='Indonesian edition',
    descCE='20 pictures to colour, from Borobudur and Prambanan to Sriwijaya and the brick city of Majapahit, with a short story in the corner of every page. Print it on A4.',
    descCI='The same colouring book in Bahasa Indonesia.', metaC='22 pages · A4 PDF to print · {mb} MB',
@@ -104,9 +107,9 @@ T = {
    descTI='The same map of Trowulan in Bahasa Indonesia.', metaM='1 page · PDF to print · A3 or A4 (A3 is easier to read)', a3='A3', a4='A4',
    noteH='Free, and free to share', note='You may copy, print and share everything on this page, with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC 4.0. Please do not sell them, in print or as files. Picture credits are inside each file.',
    foot='The Candi Atlas · made by Alexia Brelière-Sulistyono · <a href="/">thecandiatlas.org</a>',
-   desc='Free ebooks, colouring books, word cards, paper crafts and maps from The Candi Atlas to download, in English and Indonesian.'),
+   desc='Free ebooks, an activity book, colouring books, word cards, paper crafts and maps from The Candi Atlas to download, in English and Indonesian.'),
  'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Kembali ke atlas',
-   lead='E-book, buku mewarnai, kartu kata, prakarya kertas, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
+   lead='E-book, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
    free='Gratis untuk semua', bubble='Pengetahuan harus gratis untuk semua!',
    h2='E-book', tagE='Edisi bahasa Inggris', tagI='Edisi bahasa Indonesia',
    descE='Panduan bergambar candi-candi Majapahit bersama Si Kancil, dalam bahasa Inggris.',
@@ -116,6 +119,10 @@ T = {
    desc3E='Buku yang sama dalam bahasa Inggris.',
    desc3I='Jadilah detektif waktu bersama Si Kancil: bagaimana caranya arkeolog menemukan, menggali, meneliti, membangun kembali, dan menjaga tempat-tempat yang hilang di Indonesia, dengan penemuan nyata dari Liyangan, Candi Kedulan, Leang Karampuang, dan Wonoboyo, serta halaman kegiatan untuk dicoba di rumah.', meta3='35 halaman · PDF · {mb} MB',
    desc2I='Bagaimana candi dibangun? Batu gunung berapi, bata merah, sambungan batu tanpa perekat, dan orang-orang di baliknya, bersama Si Kancil, lengkap dengan mitos atau fakta dan tiga belas kegiatan seru.', meta2='52 halaman · PDF · {mb} MB',
+   h2a='Buku aktivitas', tagAE='Edisi bahasa Inggris', tagAI='Edisi bahasa Indonesia',
+   descAE='Buku aktivitas yang sama dalam bahasa Inggris.',
+   descAI='Sebuah aktivitas pengasah imajinasi untuk anak usia 8–12 tahun. Ciptakan kerajaanmu sendiri, gambar wilayahnya, tulis legendanya, lalu sambung empat halaman menjadi satu peta besar. Kisah nyata dari sejarah Indonesia, dari Kutai sampai Majapahit, siap memancing ide.',
+   metaA='24 halaman · PDF A4 untuk dicetak · {mb} MB',
    h2c='Buku mewarnai', tagCE='Edisi bahasa Inggris', tagCI='Edisi bahasa Indonesia',
    descCE='Buku mewarnai yang sama dalam bahasa Inggris.',
    descSE='Buku mewarnai untuk dewasa yang sama dalam bahasa Inggris.',
@@ -135,10 +142,10 @@ T = {
    descTI='Ibu kota Majapahit di masa kejayaannya, sekitar 1350–1389: kanal, kolam, perkiraan kawasan istana, dan 13 situs yang bisa dikunjungi sekarang, lengkap dengan garis waktu. Letak situs hanya perkiraan.', metaM='1 halaman · PDF untuk dicetak · A3 atau A4 (A3 lebih mudah dibaca)', a3='A3', a4='A4',
    noteH='Gratis, dan boleh dibagikan', note='Kamu boleh menyalin, mencetak, dan membagikan semua yang ada di halaman ini dengan menyebut The Candi Atlas, di bawah lisensi Creative Commons CC BY-NC 4.0. Mohon jangan dijual, baik cetak maupun berkas. Kredit gambar ada di dalam setiap berkas.',
    foot='The Candi Atlas · dibuat oleh Alexia Brelière-Sulistyono · <a href="/id/">thecandiatlas.org</a>',
-   desc='E-book, buku mewarnai, kartu kata, prakarya kertas, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
+   desc='E-book, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
 # Indonesian editions are described in Indonesian on both pages
-ID_DESC = ('descI', 'desc2I', 'desc3I', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI')
+ID_DESC = ('descI', 'desc2I', 'desc3I', 'descAI', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI')
 T['en'].update({d: T['id'][d] for d in ID_DESC})
 def mb(f): return f'{os.path.getsize(os.path.join(DIST, "downloads", f))/1e6:.0f}'
 def page(k):
@@ -162,6 +169,9 @@ def page(k):
         for pdf, cv, ttl, tg, ds, m, bl in bs)
     sE = ('/downloads/Stories-in-Stone-Colouring-Book.pdf', '/downloads/stones-cover-en.webp', 'Stories in Stone', t['tagCE'], t['descSE'], mb('Stories-in-Stone-Colouring-Book.pdf'), 'en')
     sI = ('/downloads/Kisah-di-Atas-Batu-Buku-Mewarnai.pdf', '/downloads/stones-cover-id.webp', 'Kisah di Atas Batu', t['tagCI'], t['descSI'], mb('Kisah-di-Atas-Batu-Buku-Mewarnai.pdf'), 'id')
+    aE = ('/downloads/Build-Your-Own-Kingdom.pdf', '/downloads/kingdom-cover-en.webp', 'Build Your Own Kingdom', t['tagAE'], t['descAE'], mb('Build-Your-Own-Kingdom.pdf'), 'en')
+    aI = ('/downloads/Ayo-Bangun-Kerajaanmu.pdf', '/downloads/kingdom-cover-id.webp', 'Ayo Bangun Kerajaanmu!', t['tagAI'], t['descAI'], mb('Ayo-Bangun-Kerajaanmu.pdf'), 'id')
+    acards = mk([aE, aI] if k == 'en' else [aI, aE], t['metaA'])
     ccards = mk(cbooks, t['metaC']) + mk([sE, sI] if k == 'en' else [sI, sE], t['metaS'])
     kE = ('/downloads/Candi-Word-Cards.pdf', '/downloads/cards-thumb-en.webp', 'Candi Word Cards', t['tagKE'], t['descKE'], mb('Candi-Word-Cards.pdf'), 'en')
     kI = ('/downloads/Kartu-Kata-Candi.pdf', '/downloads/cards-thumb-id.webp', 'Kartu Kata Candi', t['tagKI'], t['descKI'], mb('Kartu-Kata-Candi.pdf'), 'id')
@@ -228,6 +238,8 @@ def page(k):
   <div class="books">{cards}</div>
   <div class="books" style="margin-top:22px">{cards2}</div>
   <div class="books" style="margin-top:22px">{cards3}</div>
+  <h2 class="h2c">{t['h2a']}</h2>
+  <div class="books">{acards}</div>
   <h2 class="h2c">{t['h2c']}</h2>
   <div class="books">{ccards}</div>
   <h2 class="h2c">{t['h2k']}</h2>
