@@ -86,6 +86,7 @@ def linkify(body, k):
     return ''.join(parts)
 
 CSS = BASE_CSS + r'''
+.pc .ph.phw{position:relative;height:180px;padding:12px 14px;align-items:flex-start}.pc .ph.phw img.phi{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none;object-fit:cover;margin:0;filter:none}.pc .ph.phw .tpill{position:relative;z-index:1}
 .afig{margin:0 0 28px}.abody .afig{margin:30px 0}
 .afig img{display:block;width:100%;height:auto;border:2px solid #2b2833;border-radius:14px;box-shadow:3px 3px 0 #2b2833;background:#efe9d8}
 .afig figcaption{font-size:14px;line-height:1.45;margin-top:10px;color:#4a4552}.afig figcaption small{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.8;margin-top:2px}
@@ -195,6 +196,7 @@ SEE = {'roro-jonggrang-prambanan': {
   'en': '<section class="box"><h2>See the real stones</h2><p>The Ramayana is carved all around the Shiva temple at Prambanan. Tap the reliefs and follow the story: <a href="/reliefs/ramayana-prambanan/" style="font-weight:800;color:inherit">The Ramayana in stone →</a></p></section>',
   'id': '<section class="box"><h2>Lihat batunya langsung</h2><p>Kisah Ramayana terpahat mengelilingi Candi Siwa di Prambanan. Sentuh reliefnya dan ikuti ceritanya: <a href="/id/relief/ramayana-prambanan/" style="font-weight:800;color:inherit">Ramayana di dinding batu →</a></p></section>'}}
 ILBL = {'en': 'Illustration · The Candi Atlas', 'id': 'Ilustrasi · The Candi Atlas'}
+PLBL = {'en': 'Photo', 'id': 'Foto'}
 def make_images():
     """Web copies of the article pictures: <name>-1536.webp, -768.webp and a 1200x630 share picture."""
     from PIL import Image
@@ -219,9 +221,10 @@ def figure(d, k, hero=False):
     srcset = f"/blog/img/{d['file']}-768.webp 768w, /blog/img/{d['file']}-1536.webp {w1}w"
     load = 'fetchpriority="high"' if hero else 'loading="lazy"'
     cap = d.get('c' + k, '')
-    return (f'<figure class="afig"><img src="/blog/img/{d["file"]}-1536.webp" srcset="{srcset}" sizes="(max-width:800px) 100vw, 760px" '
+    small = f' style="max-width:{w1}px;margin:0 auto"' if w1 < 700 else ''
+    return (f'<figure class="afig"{small}><img src="/blog/img/{d["file"]}-1536.webp" srcset="{srcset}" sizes="(max-width:800px) 100vw, 760px" '
             f'width="{w1}" height="{h1}" alt="{esc(d[k])}" {load} decoding="async">'
-            f'<figcaption>{esc(cap)}<small>{ILBL[k]}</small></figcaption></figure>')
+            f'<figcaption>{esc(cap)}<small>{PLBL[k] if d.get("label") == "photo" else ILBL[k]}</small></figcaption></figure>')
 
 def place_inside(body, slug, k):
     for d in sorted(IMAGES.get(slug, {}).get('inside', []), key=lambda d: -d['before']):
@@ -232,8 +235,8 @@ def place_inside(body, slug, k):
 
 def card(p, k):
     a = p[k]; col = TOP[p['topic']][3]
-    return (f'<article class="pc"><div class="ph" style="background:{col}"><span class="tpill" style="background:#fbfbf5">{esc(tname(p["topic"], k))}</span>'
-            f'<img src="/kancil/{p["kancil"]}.webp" alt="" width="120" height="120" loading="lazy"></div>'
+    return (f'<article class="pc"><div class="ph{" phw" if p["slug"] in IMAGES else ""}" style="background:{col}"><span class="tpill" style="background:#fbfbf5">{esc(tname(p["topic"], k))}</span>'
+            + (f'<img class="phi" src="/blog/img/{IMAGES[p["slug"]]["hero"]["file"]}-768.webp" alt="" width="768" height="512" loading="lazy">' if p['slug'] in IMAGES else f'<img src="/kancil/{p["kancil"]}.webp" alt="" width="120" height="120" loading="lazy">') + '</div>'
             f'<div class="pb"><h3><a href="{purl(p, k)}">{esc(a["title"])}</a></h3><p>{esc(a["dek"])}</p>'
             f'<span class="meta">{fdate(p["date"], k)} · {mins(a["body"])} {U[k]["read"]}</span></div></article>')
 
