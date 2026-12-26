@@ -1,14 +1,13 @@
 // Muaro Jambi: a few temple compounds by the Batanghari, moved closer together. North is -Z.
-import { THREE, scene, mat, roofs, walls, mesh, cuboid, bricks, roof, pavilion, tree, water, run } from '/3d/kit.js';
+import { THREE, scene, mat, roofs, walls, mesh, cuboid, bricks, roof, pavilion, tree, water, run, style,
+  stair, makara, person, walker, buffalo, palm, banana, bush, lotus, scatter, boat } from '/3d/kit.js';
+style.ukel = false; style.roof = 'thatch';   // the halls are a guess: plain palm-fibre roofs, without Majapahit-style curls
 
 mesh(new THREE.BoxGeometry(800, 1, 800), mat.grass, 0, -.5, 0).castShadow = false;
 // the Batanghari river along the north, and canals running south from it
 const riv = mesh(new THREE.BoxGeometry(800, .4, 46), mat.water, 0, .05, -118); riv.castShadow = false;
 water(-92, -40, 8, 110); water(0, -12, 200, 8); water(92, -40, 8, 110);
 // boats on the canals
-function boat(x, z, r = 0) { const g = new THREE.Group(); scene.add(g); g.position.set(x, .3, z); g.rotation.y = r;
-  const hull = new THREE.Mesh(new THREE.CylinderGeometry(1.1, .6, 9, 10, 1, false, 0, Math.PI), mat.wood); hull.rotation.z = Math.PI / 2; hull.rotation.x = Math.PI / 2; hull.position.y = .9; g.add(hull);
-  const hut = new THREE.Mesh(new THREE.BoxGeometry(2.2, 1.2, 1.6), mat.bamboo); hut.position.set(0, 1.4, 0); g.add(hut); return g; }
 boat(-92, -70); boat(-30, -12, Math.PI / 2); boat(40, -118, Math.PI / 2); boat(-140, -112, Math.PI / 2);
 
 // a walled compound on raised ground, with a moat all round
@@ -26,8 +25,8 @@ function compound(cx, cz, w, d) {
 function temple(x, z, s, h, stupas = 1, y0 = .9) {
   let y = y0; const tiers = [[1, .34], [.78, .26], [.58, .2]];
   for (const [k, f] of tiers) { bricks(s * k, h * f, s * k, x, y, z); y += h * f; }
-  bricks(3, h * .55, s * .3, x, y0, z - s / 2 - s * .12);            // stair
-  for (const sx of [-1.8, 1.8]) mesh(new THREE.SphereGeometry(.7, 8, 6), mat.white, x + sx, y0 + 1.2, z - s / 2 - s * .25); // makara spouts, simplified
+  stair(x, z - s / 2, Math.max(2, s * .2), h * .34, -1, y0);       // stair up to the first terrace
+  if (s >= 10) { const zs = z - s / 2 - h * .34 / .28 * .32 - .6; for (const sx of [-1, 1]) makara(x + sx * (s * .1 + .9), y0, zs, 0, 1.1); }  // makara guarding the stair
   const top = s * .58;
   const st = (px, pz, r) => { mesh(new THREE.CylinderGeometry(r, r * 1.1, r * .6, 14), mat.white, px, y + r * .3, pz);
     mesh(new THREE.SphereGeometry(r, 14, 10, 0, Math.PI * 2, 0, Math.PI / 2), mat.white, px, y + r * .6, pz);
@@ -60,6 +59,20 @@ for (const [x, z, r] of [[110, 40, 7], [118, 80, 6], [-120, 120, 8], [80, 150, 6
 // forest round the site
 for (let i = 0; i < 40; i++) { const a = i * 2.399, r = 175 + (i % 5) * 9; tree(Math.cos(a) * r, Math.sin(a) * r * .9 + 40, .9 + (i % 3) * .15); }
 for (let i = 0; i < 12; i++) tree(-170 + i * 30, -92, .9);
+
+// ---------- people, animals and plants ----------
+walker([[-40, -6], [42, -6]], { robe: true }); walker([[-40, 4], [-40, 22]], { robe: true }); walker([[42, 4], [42, 20]], { robe: true, speed: .8 });
+walker([[0, 80], [0, 100]], { robe: true }); walker([[-30, 112], [20, 112]], { robe: true }); walker([[-60, 60], [-96, 60]], { carry: true });
+for (const [x, z] of [[-33, 123], [-30, 125.5], [-27, 123], [25, 124], [28, 126], [31, 123]]) person(x, z, { robe: true, sit: true, y: 1.6 });
+for (const [x, z] of [[-34, 40], [-46, 38], [36, 40]]) person(x, z, { robe: true });
+lotus(-110, 60, 34, 22, 18);
+buffalo(100, 56, 2); buffalo(126, 96, .5); buffalo(-132, 104, -1);
+for (const [x, z] of [[-68, 4], [-12, 4], [14, 4], [70, 4], [-48, 74], [48, 74]]) palm(x, z, .9);
+for (const [x, z] of [[-62, 58], [-18, 58], [20, 58], [64, 58], [-40, 140], [40, 140]]) banana(x, z, .9);
+for (let i = 0; i < 8; i++) { bush(-64 + i * 7, 56, .7); bush(18 + i * 7, 56, .7); }
+const busy = (x, z) => (Math.abs(x + 40) < 40 && Math.abs(z - 30) < 40) || (Math.abs(x - 42) < 40 && Math.abs(z - 30) < 40) || (Math.abs(x) < 56 && Math.abs(z - 110) < 44)
+  || z < -86 || (Math.abs(z + 12) < 9) || (Math.abs(Math.abs(x) - 92) < 9 && z < 16) || (Math.abs(x + 110) < 22 && Math.abs(z - 60) < 16);
+scatter(-170, 170, -86, 175, 70, busy);
 
 run({ river: [40, 3, -118], canal: [-92, 3, -50], moat: [-40, 3, -2], wall: [-68, 5, 40], tinggi: [-40, 12, 34], gumpung: [42, 13, 34],
       kedaton: [0, 12, 112], halls: [-30, 10, 124], pond: [-110, 3, 60], menapo: [110, 6, 40], raised: [-40, 2.5, 52], bricks: [18, 3, 126] },

@@ -1,4 +1,5 @@
-import { THREE, scene, P, mat, roofs, walls, mesh, cuboid, bricks, roof, pavilion, house, shrine, bentar, tree, water, run } from '/3d/kit.js';
+import { THREE, scene, P, mat, roofs, walls, mesh, cuboid, bricks, roof, pavilion, house, shrine, bentar, tree, water, run,
+  kala, person, walker, chicken, buffalo, palm, banana, bush, frangipani, lotus, scatter } from '/3d/kit.js';
 // ---------- ground ----------
 mesh(new THREE.BoxGeometry(700, 1, 700), mat.grass, 0, -.5, 0).castShadow = false;
 const W = 110, D = 120, TH = 2, WH = 5.5; // compound: x -55..55, z -60..60
@@ -24,6 +25,7 @@ bricks(TH, WH, D, -W / 2, 0, 0, walls); bricks(TH, WH, D, W / 2, 0, 0, walls);
   bricks(4, 10, 6, -(gateW / 2 + 2), 0, z, g); bricks(4, 10, 6, gateW / 2 + 2, 0, z, g); bricks(gateW, 3, 6, 0, 7, z, g);
   let y = 10; for (const k of [1, .84, .7, .56, .42, .3, .18]) { bricks((gateW + 8) * k, 1.6, 6 * Math.max(k, .5), 0, y, z, g); y += 1.6; }
   for (const s of [-1, 1]) { const dr = mesh(new THREE.BoxGeometry(gateW / 2 - .1, 6.8, .3), mat.iron, s * gateW / 4, 3.4, z - 2.6); dr.rotation.y = s * .35; }
+  kala(0, 8.4, z - 3.02, Math.PI, 3.6); kala(0, 8.4, z + 3.02, 0, 3.6);   // kala faces over the doorway, as on Bajang Ratu
 })();
 // inner wall between the first courtyard and the rest, with a split gate
 const zi = -22;
@@ -52,6 +54,23 @@ for (let r = 0; r < 3; r++) { bricks(40, 0.9 * (r + 1), 5.5, -26, 0, 54 - r * 6)
 // brick drain along the east wall
 cuboid(1.4, .25, 80, new THREE.MeshStandardMaterial({ color: 0x8f4a36 }), W / 2 - 3, 0, 10);
 
+// ---------- people, animals and plants ----------
+person(-4.6, -64.5, { spear: true, ry: Math.PI }); person(4.6, -64.5, { spear: true, ry: Math.PI });
+walker([[0, -108], [0, -66], [0, -50], [0, -26]]); walker([[-34, -92], [30, -98]]); walker([[22, -88], [-20, -72]], { carry: true });
+walker([[-44, -30], [-12, -16]]); walker([[6, -30], [12, -48]], { top: true }); walker([[8, 8], [30, 32]]); walker([[-20, 30], [-10, 26]], { carry: true });
+for (const [x, z] of [[-31, 0], [-27, 4], [-22, -1], [-18, 4], [-26, -3]]) person(x, z, { sit: true, y: 1.4 });
+for (const [x, z] of [[22, 18], [19, 21], [25, 21]]) person(x, z, { sit: true, y: 1.8, ry: Math.PI });
+for (const [x, z] of [[-34, -48.5], [-29, -48]]) person(x, z, { cloth: mat.white });
+person(22, -41.5); person(39, -30.5, { carry: true });
+for (let r = 0; r < 3; r++) walker([[-44, 54 - r * 6 - 2.4], [-8, 54 - r * 6 - 2.4]], { carry: r !== 1, y: .9 * (r + 1), speed: .8 });
+for (const [x, z] of [[-45, -8], [-44, -7], [-43, -9], [-37, 21], [-36, 22], [-2, 20]]) chicken(x, z);
+buffalo(34, -100, 1); buffalo(-36, -96, -2);
+for (const [x, z] of [[-41, -36], [-27, -37], [-52, -38]]) frangipani(x, z, .9);
+lotus(30, -41, 34, 3, 9); lotus(30, -29, 34, 3, 9); lotus(30, -35, 10, 4, 4);
+for (const [x, z] of [[-50, 30], [-10, 32], [-50, 4], [-2, 2]]) palm(x, z, .8);
+for (const [x, z] of [[-50, 50], [-2, 50], [-52, 22], [-9, 22]]) banana(x, z, .9);
+for (let i = 0; i < 10; i++) bush(-50 + i * 4.6 + (i > 4 ? 10 : 0), -20.5, .7);
+scatter(-140, 140, -150, 140, 46, (x, z) => (Math.abs(x) < 64 && Math.abs(z) < 68) || (Math.abs(x) < 48 && z < -60 && z > -120));
 
 run({ wall: [-55, 6, 20], gate: [0, 19, -60], field: [0, 4, -94], guard: [-28, 9, -80], shrines: [-34, 12, -42], bath: [30, 7, -35],
   bentar: [0, 9, -22], hall: [-24, 14, 2], king: [kx, 14, kz - 8], terraces: [-26, 8, 48], well: [14, 3, -66], drain: [W / 2 - 3, 2, 30] }, new THREE.Vector3(120, 120, 150), new THREE.Vector3(0, 0, 8));

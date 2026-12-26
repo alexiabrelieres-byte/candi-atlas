@@ -1,5 +1,6 @@
 // A Majapahit neighbourhood at Trowulan: a walled house yard and its neighbours. North is -Z.
-import { THREE, scene, mat, roofs, walls, mesh, cuboid, bricks, roof, house, tree, water, run } from '/3d/kit.js';
+import { THREE, scene, mat, roofs, walls, mesh, cuboid, bricks, roof, house, tree, water, run,
+  stair, person, walker, chicken, buffalo, palm, banana, bush, lotus, scatter, boat, onFrame } from '/3d/kit.js';
 
 mesh(new THREE.BoxGeometry(500, 1, 500), mat.grass, 0, -.5, 0).castShadow = false;
 // a street with a brick channel beside it, and a canal beyond
@@ -31,10 +32,7 @@ function bigHouse(x, z) {
   }
   // a wooden back wall and one closed room
   cuboid(w - 2, 3.2, .3, mat.wood, x, base + .45, z + d / 2 - 1.2); cuboid(sp, 3.2, sp, mat.bamboo, x + sp, base + .45, z + .8);
-  const ry = base + .45 + 3.2; roof(x, ry, z, w, d, 4.6);
-  for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) {   // ukel: curled ornaments on the roof corners
-    const u = mesh(new THREE.TorusGeometry(.6, .22, 6, 12, Math.PI * 1.4), mat.roof, x + a * w * .59, ry + .4, z + b * d * .59, roofs); u.rotation.y = Math.atan2(a, b);
-  }
+  const ry = base + .45 + 3.2; roof(x, ry, z, w, d, 4.6);   // the roof adds the ukel curls on its corners
 }
 bigHouse(yx - 6, yz + 6);
 // a small brick pool with a well in the middle
@@ -58,6 +56,21 @@ tree(yx - 22, yz + 22, 1); tree(yx + 24, yz - 22, .8);
 // neighbours: smaller houses with woven bamboo walls
 for (const [x, z] of [[-60, -10], [-60, 18], [-52, 40], [62, -8], [60, 22], [52, 44], [-20, 60], [16, 62]]) { house(x, z, 7, 5); tree(x + 7, z + 6, .7); }
 for (let i = 0; i < 26; i++) { const a = i * 2.399, r = 110 + (i % 4) * 10; tree(Math.cos(a) * r, Math.sin(a) * r + 10, .9); }
+
+// ---------- people, animals and plants ----------
+walker([[18, -8], [4, 2]], { carry: true }); person(21.5, 13); person(-17, -10, { ry: 1.2 });
+walker([[-14, -2], [10, -16]], { s: .65 }); walker([[6, 26], [-10, 26]], { s: .6, speed: 1.4 });
+for (const [x, z] of [[-9, 14], [-5, 12.5]]) person(x, z, { sit: true, y: 1.1 });
+walker([[-90, -35], [90, -35]]); walker([[70, -33], [-60, -33]], { carry: true }); walker([[-30, -36], [40, -36]], { speed: .8 });
+for (const [x, z] of [[-6, -4], [-4, -6], [-8, -7], [2, -2], [10, 0], [-24, 2]]) chicken(x, z);
+buffalo(-44, -20, .8);
+const b = boat(-100, -62, Math.PI / 2); onFrame(t => { b.position.x = (t * 1.6) % 220 - 110; });
+lotus(yx + 18, yz - 12, 3, 3, 3, .55);
+for (const [x, z] of [[-24, 24], [26, 6], [8, 31], [-26, 8]]) banana(x, z, .85);
+for (const [x, z] of [[-26, -18], [26, 32]]) palm(x, z, .85);
+for (let i = 0; i < 6; i++) bush(-24 + i * 9.5, 33, .6);
+const near = [[-60, -10], [-60, 18], [-52, 40], [62, -8], [60, 22], [52, 44], [-20, 60], [16, 62]];
+scatter(-110, 110, -24, 112, 46, (x, z) => (Math.abs(x) < 34 && z > -26 && z < 40) || near.some(([a, c]) => Math.hypot(x - a, z - c) < 9));
 
 run({ wall: [-30, 4, 24], house: [-6, 12, 16], umpak: [-12.2, 2.2, 9.9], roof: [3, 9.5, 8.5], pool: [18, 3, -4], well: [20, 3, 24], jars: [14, 3, 28],
       channel: [26, 2, -2], street: [-40, 2, -32], canal: [30, 2, -62], barn: [-20, 8, -6], neighbours: [-60, 6, 18] },

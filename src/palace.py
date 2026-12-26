@@ -15,12 +15,14 @@ COMMON = {
   prev='← Previous', next='Next →', start='Tap a number on the model, or press Next.', evid='How we know',
   nogl='Your browser can’t show the 3D model. You can still read about every part below.', note_h='How much of this is real?',
   parts='All the parts', sources='Sources and further reading', more='See the real places', tag='3D reconstruction',
-  lic='Model, text and design: The Candi Atlas, CC BY-NC 4.0.'),
+  lic='Model, text and design: The Candi Atlas, CC BY-NC 4.0.',
+  life='<p>The people, animals, plants and carved ornaments are there to show the size of things and a little of daily life. Their exact look is our guess, based on temple reliefs and statues of the time.</p>'),
  'id': dict(how='Geser untuk memutar · cubit atau gulir untuk memperbesar · sentuh angka', roof='Lepas atapnya', wall='Sembunyikan tembok', reset='Kembali ke awal',
   prev='← Sebelumnya', next='Berikutnya →', start='Sentuh angka pada model, atau tekan Berikutnya.', evid='Dari mana kita tahu',
   nogl='Peramban kamu tidak bisa menampilkan model 3D. Kamu tetap bisa membaca keterangan setiap bagiannya di bawah ini.', note_h='Seberapa banyak yang benar-benar diketahui?',
   parts='Semua bagiannya', sources='Sumber dan bacaan lanjutan', more='Lihat tempat aslinya', tag='Rekonstruksi 3D',
-  lic='Model, teks, dan desain: The Candi Atlas, CC BY-NC 4.0.')}
+  lic='Model, teks, dan desain: The Candi Atlas, CC BY-NC 4.0.',
+  life='<p>Orang, hewan, tanaman, dan ukiran hiasan sengaja ditambahkan supaya kamu bisa membayangkan ukurannya dan sedikit suasana sehari-hari. Rupa persisnya adalah perkiraan kami, berdasarkan relief candi dan arca dari masa itu.</p>')}
 MODELS = [
  dict(key='majapahit-palace', path={'en': '/palaces/majapahit/', 'id': '/id/istana/majapahit/'}, scene='scene_majapahit_palace.js', spots=PAL_SPOTS, txt=PAL_TXT, src=PAL_SOURCES,
       kingdom='Majapahit', era={'en': '14th century · East Java', 'id': 'Abad ke-14 · Jawa Timur'}, kancil='curious'),
@@ -79,7 +81,7 @@ def page(M, k):
   <div class="tools"><label><input type="checkbox" id="tRoof">{t['roof']}</label><label><input type="checkbox" id="tWall">{t['wall']}</label><button type="button" class="btn" id="reset">{t['reset']}</button></div>
   <section class="info" id="info" aria-live="polite"><div class="top"><h3>{t['start']}</h3><div class="nav"><button type="button" class="btn" id="prv">{t['prev']}</button><span id="cnt"></span><button type="button" class="btn" id="nxt">{t['next']}</button></div></div>
     <p class="tx"></p><p class="ev" data-l="{t['evid']}" hidden></p></section>
-  <section class="box"><h2>{t['note_h']}</h2>{t['note']}</section>
+  <section class="box"><h2>{t['note_h']}</h2>{t['note']}{t['life']}</section>
   <section class="box"><h2>{t['parts']}</h2><ol class="plist">{parts}</ol></section>
   <section class="box"><h2>{t['more']}</h2><div class="links">{''.join(f'<a href="{u}">{esc(l)}</a>' for l, u in t['links'])}</div></section>
   <section class="box src"><h2>{t['sources']}</h2><ol>{srcs}</ol><p class="credit">{t['lic']}</p></section>
