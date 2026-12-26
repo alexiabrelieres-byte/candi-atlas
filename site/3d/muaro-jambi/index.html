@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muaro Jambi in 3D: Interactive Reconstruction of the Buddhist Temple City</title>
+<meta name="description" content="Brick temples, moats and canals by the Batanghari, where monks from across Asia came to study. Spin the model and tap the numbers.">
+<link rel="canonical" href="https://thecandiatlas.org/3d/muaro-jambi/">
+<link rel="alternate" hreflang="en" href="https://thecandiatlas.org/3d/muaro-jambi/"><link rel="alternate" hreflang="id" href="https://thecandiatlas.org/id/3d/muaro-jambi/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="The Candi Atlas">
+<meta property="og:title" content="Muaro Jambi in 3D: a temple city on the river"><meta property="og:description" content="Brick temples, moats and canals by the Batanghari, where monks from across Asia came to study. Spin the model and tap the numbers.">
+<meta property="og:image" content="https://thecandiatlas.org/3d/img/muaro-jambi-share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://thecandiatlas.org/3d/muaro-jambi/"><meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Candi Atlas blog" href="https://thecandiatlas.org/blog/feed.xml">
+<style>:root{color-scheme:light dark;--bg:light-dark(#E6EBE0,#24212b);--card:light-dark(#fbfbf5,#302c39);--ink:light-dark(#2b2833,#E6EBE0);--soft:light-dark(#5D576B,#c9c4d4);--line:light-dark(#d3d9cc,#45404f);--coral:#ED6A5A;--cream:#F4F1BB;--sage:#9BC1BC;--dusk:#5D576B;
+--kawung:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Crect width='40' height='40' fill='%23F4F1BB'/%3E%3Cg fill='%23ED6A5A'%3E%3Cellipse cx='11' cy='11' rx='4.5' ry='9' transform='rotate(-45 11 11)'/%3E%3Cellipse cx='29' cy='11' rx='4.5' ry='9' transform='rotate(45 29 11)'/%3E%3Cellipse cx='11' cy='29' rx='4.5' ry='9' transform='rotate(45 11 29)'/%3E%3Cellipse cx='29' cy='29' rx='4.5' ry='9' transform='rotate(-45 29 29)'/%3E%3C/g%3E%3Cg fill='%235D576B'%3E%3Ccircle cx='20' cy='20' r='2'/%3E%3Ccircle cx='0' cy='0' r='2.5'/%3E%3Ccircle cx='40' cy='0' r='2.5'/%3E%3Ccircle cx='0' cy='40' r='2.5'/%3E%3Ccircle cx='40' cy='40' r='2.5'/%3E%3C/g%3E%3C/svg%3E");
+--kawung2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Crect width='40' height='40' fill='%235D576B'/%3E%3Cg fill='%239BC1BC'%3E%3Cellipse cx='11' cy='11' rx='4.5' ry='9' transform='rotate(-45 11 11)'/%3E%3Cellipse cx='29' cy='11' rx='4.5' ry='9' transform='rotate(45 29 11)'/%3E%3Cellipse cx='11' cy='29' rx='4.5' ry='9' transform='rotate(45 11 29)'/%3E%3Cellipse cx='29' cy='29' rx='4.5' ry='9' transform='rotate(-45 29 29)'/%3E%3C/g%3E%3Cg fill='%23F4F1BB'%3E%3Ccircle cx='20' cy='20' r='2'/%3E%3Ccircle cx='0' cy='0' r='2.5'/%3E%3Ccircle cx='40' cy='0' r='2.5'/%3E%3Ccircle cx='0' cy='40' r='2.5'/%3E%3Ccircle cx='40' cy='40' r='2.5'/%3E%3C/g%3E%3C/svg%3E")}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:700}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.band{height:18px;background:var(--kawung) 0 0/36px 36px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding-block:16px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+.brand .mark{width:40px;height:40px;color:var(--dusk)}
+:root[data-theme=dark] .brand .mark{color:#E6EBE0}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .brand .mark{color:#E6EBE0}}
+.brand b{font-size:22px;letter-spacing:-.01em}
+.tright{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:2px solid var(--ink);border-radius:10px;background:var(--card);box-shadow:3px 3px 0 var(--ink);font-weight:700;text-decoration:none}
+.lang{display:flex;gap:6px}
+.lang a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 10px;border:2px solid var(--ink);border-radius:10px;color:inherit;text-decoration:none;font-weight:700;font-size:13px}
+.lang a[aria-current=true]{background:var(--cream);color:#2b2833;box-shadow:3px 3px 0 var(--ink)}
+.lang svg{width:28px;height:14px;border:1px solid #2b2833;border-radius:2px;display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:520px){.lang a span:not(.sr){display:none}.lang a{padding:6px 8px}}
+.hero{background:var(--kawung2) 0 0/40px 40px;border-block:2px solid #2b2833}
+.hrow{display:flex;gap:28px;align-items:flex-end;padding-block:clamp(36px,6vw,72px) 0}
+.hcard{flex:1 1 auto;align-self:center;background:#f8f5dc;color:#2b2833;border:2px solid #2b2833;border-radius:14px;box-shadow:6px 6px 0 #2b2833;padding:clamp(22px,4vw,36px);max-width:640px;margin-bottom:clamp(36px,6vw,72px)}
+.hcard h1{font-size:clamp(34px,6vw,54px);letter-spacing:-.015em}
+.hcard p{font-size:17px;margin:14px 0 0;max-width:52ch}
+.free{display:inline-block;margin-top:16px;background:#ED6A5A;color:#2b2833;border:2px solid #2b2833;border-radius:999px;padding:6px 14px;font-weight:800;letter-spacing:.06em;font-size:13px;text-transform:uppercase}
+.kan{flex:none;width:clamp(170px,24vw,260px);display:flex;flex-direction:column;align-items:center;gap:10px}
+.bubble{background:#fff;color:#2b2833;border:2px solid #2b2833;border-radius:16px;padding:12px 16px;font-weight:800;font-size:17px;line-height:1.3;text-align:center;box-shadow:3px 3px 0 #2b2833;position:relative}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-11px;width:18px;height:18px;background:#fff;border-right:2px solid #2b2833;border-bottom:2px solid #2b2833;transform:translateX(-50%) rotate(45deg)}
+.kan img{width:100%;height:auto;display:block}
+@media(max-width:640px){.hrow{flex-direction:column;align-items:stretch}.kan{align-self:flex-end;width:170px}.hcard{margin-bottom:0}}
+main.wrap{padding-block:44px 60px}
+main h2.h2c{margin-top:44px}
+.books.maps{grid-template-columns:1fr}
+.book.map{grid-template-columns:minmax(240px,380px) 1fr}
+@media(max-width:620px){.book.map{grid-template-columns:1fr}.book.map img{max-width:100%}}
+.dls{display:flex;flex-wrap:wrap;gap:10px}
+main h2{font-size:clamp(26px,4vw,34px);margin-bottom:20px}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:24px}
+.book{background:var(--card);border:2px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);padding:20px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:start}
+.book:not(.map)>div{align-self:stretch;display:flex;flex-direction:column;align-items:flex-start}
+.book:not(.map) .meta{margin-bottom:14px}
+.book:not(.map) .dl{margin-top:auto}
+@media(max-width:420px){.book{grid-template-columns:minmax(0,1fr)}.book img{max-width:200px}}
+.book img{width:100%;height:auto;border:2px solid #2b2833;border-radius:6px;display:block;background:#fff}
+.book h3{font-size:22px}
+.tag{display:inline-block;margin:8px 0 6px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.book p{margin:6px 0 0;font-size:15px}
+.meta{font-size:14px;color:var(--soft)}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:14px;min-height:48px;padding:10px 18px;border:2px solid #2b2833;border-radius:12px;background:#ED6A5A;color:#2b2833;font-weight:800;font-size:16px;text-decoration:none;box-shadow:3px 3px 0 #2b2833}
+.dl:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #2b2833}
+.dl svg{width:20px;height:20px;flex:none}
+.note{margin-top:32px;background:var(--card);border:2px dashed var(--ink);border-radius:14px;padding:18px 20px;font-size:15px}
+.note b{display:block;margin-bottom:4px}
+footer.wrap{border-top:2px solid var(--line);padding-block:22px 40px;font-size:14px;color:var(--soft)}
+
+.pc .ph.phw{position:relative;height:180px;padding:12px 14px;align-items:flex-start}.pc .ph.phw img.phi{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none;object-fit:cover;margin:0;filter:none}.pc .ph.phw .tpill{position:relative;z-index:1}
+.afig{margin:0 0 28px}.abody .afig{margin:30px 0}
+.afig img{display:block;width:100%;height:auto;border:2px solid #2b2833;border-radius:14px;box-shadow:3px 3px 0 #2b2833;background:#efe9d8}
+.afig figcaption{font-size:14px;line-height:1.45;margin-top:10px;color:#4a4552}.afig figcaption small{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.8;margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.chip{font:inherit;font-weight:800;font-size:15px;min-height:44px;padding:8px 16px;border:2px solid #2b2833;border-radius:999px;background:var(--card);color:inherit;cursor:pointer;box-shadow:2px 2px 0 #2b2833;display:inline-flex;align-items:center;gap:8px}
+.chip .dot{width:12px;height:12px;border-radius:50%;border:1.5px solid #2b2833;flex:none}
+.chip small{font-weight:700;opacity:.7}
+.chip[aria-pressed=true]{background:#2b2833;color:#fbfbf5}
+.tsec{margin:0 0 40px}.tsec[hidden]{display:none}
+.tsec>h2{display:flex;align-items:center;gap:12px;font-size:clamp(24px,3.4vw,32px);margin:0 0 16px}
+.tsec>h2 .dot{width:18px;height:18px;border-radius:50%;border:2px solid #2b2833}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.pc{position:relative;display:flex;flex-direction:column;background:var(--card);border:2px solid #2b2833;border-radius:14px;box-shadow:5px 5px 0 #2b2833;overflow:hidden}
+.pc .ph{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;height:120px;padding:12px 14px;border-bottom:2px solid #2b2833}
+.pc .ph img{height:108px;width:auto;margin-bottom:-12px;filter:drop-shadow(2px 2px 0 rgba(43,40,51,.25))}
+.tpill{display:inline-block;padding:4px 12px;border:2px solid #2b2833;border-radius:999px;font-weight:800;font-size:13px;color:#2b2833;letter-spacing:.02em}
+.pc .pb{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pc h3{font-size:21px;line-height:1.18}
+.pc h3 a{text-decoration:none}.pc h3 a::after{content:"";position:absolute;inset:0}
+.pc p{margin:0;color:var(--soft);font-size:15px;line-height:1.5}
+.pc .meta{margin-top:auto;font-size:13px;font-weight:700;color:var(--soft)}
+.pc:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 #2b2833}
+.pc:focus-within{outline:3px solid var(--coral);outline-offset:3px}
+.crumb{font-size:14px;font-weight:700;margin:0 0 10px}.crumb a{color:inherit}
+.art{max-width:760px;margin:0 auto}
+.abody{background:var(--card);border:2px solid #2b2833;border-radius:14px;box-shadow:5px 5px 0 #2b2833;padding:clamp(20px,4.5vw,44px);margin-bottom:28px}
+.abody p,.abody li{font-size:18px;line-height:1.7}
+.abody p{margin:0 0 18px}
+.abody h2{font-size:clamp(23px,3.2vw,28px);margin:34px 0 12px;line-height:1.2}
+.abody ul{padding-left:22px;margin:0 0 18px}.abody li{margin-bottom:8px}
+.abody .ks{display:block;margin:26px 0;padding:16px 18px 16px 76px;background:#F4F1BB;color:#2b2833;border:2px solid #2b2833;border-radius:14px;box-shadow:3px 3px 0 #2b2833;font-size:17px;line-height:1.55;position:relative;min-height:84px}
+.abody .ks::before{content:"";position:absolute;left:10px;top:12px;width:58px;height:58px;background:url(/kancil/wow.webp) center/contain no-repeat}
+.abody .ks b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.ameta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;font-weight:700;color:#5D576B;margin-top:14px}
+.dek{font-size:clamp(17px,2.2vw,20px);line-height:1.5;margin:12px 0 0}
+.box{background:var(--card);border:2px solid #2b2833;border-radius:14px;box-shadow:4px 4px 0 #2b2833;padding:20px 22px;margin-bottom:24px}
+.box h2{font-size:22px;margin:0 0 12px}
+.src ol{margin:0;padding-left:20px}.src li{margin:0 0 6px;font-size:15px}.src a{word-break:break-word}
+.sh{display:flex;flex-wrap:wrap;gap:10px}
+.sh a,.sh button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:2px solid #2b2833;border-radius:999px;background:var(--card);color:inherit;font:inherit;font-weight:800;font-size:14px;text-decoration:none;cursor:pointer;box-shadow:2px 2px 0 #2b2833}
+.sh a:hover,.sh button:hover{background:#F4F1BB;color:#2b2833}
+.sh svg{width:18px;height:18px;flex:none}
+.sh .nat[hidden]{display:none}
+.shmsg{min-height:1.4em;margin:10px 0 0;font-weight:700;font-size:14px}
+.cl{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:12px}
+.cl li{border:2px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg)}
+.cl .who{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:4px}
+.cl .who b{font-size:16px}.cl .who time{font-size:13px;color:var(--soft)}
+.cl .tx{white-space:pre-line;overflow-wrap:anywhere;font-size:16px;line-height:1.55}
+.cl .rp{margin-left:auto;font:inherit;font-size:13px;font-weight:700;background:none;border:0;color:var(--soft);text-decoration:underline;cursor:pointer;min-height:32px}
+.rf{margin-top:10px;display:grid;gap:8px}.rf select{font:inherit;min-height:40px;border:2px solid #2b2833;border-radius:8px;padding:4px 8px;background:var(--card);color:inherit}
+.cform{display:grid;gap:12px}
+.cform label{font-weight:700;font-size:15px;display:grid;gap:6px}
+.cform input[type=text],.cform textarea{font:inherit;font-size:16px;border:2px solid #2b2833;border-radius:10px;padding:10px 12px;background:var(--card);color:inherit;width:100%}
+.cform textarea{min-height:120px;resize:vertical}
+.cform .ck{display:flex;gap:10px;align-items:flex-start;font-weight:600}.cform .ck input{width:22px;height:22px;margin-top:2px;flex:none}
+.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.btn{justify-self:start;font:inherit;font-weight:800;min-height:48px;padding:10px 20px;border:2px solid #2b2833;border-radius:999px;background:#ED6A5A;color:#2b2833;box-shadow:3px 3px 0 #2b2833;cursor:pointer}
+.btn:disabled{opacity:.6;cursor:wait}
+.cnote{font-size:14px;color:var(--soft);margin:0;border:0;padding:0;background:none}
+.cmsg{font-weight:700;min-height:1.4em;margin:0}
+.count{font-size:15px;color:var(--soft);font-weight:700;margin-left:6px}
+@media(max-width:560px){.abody p,.abody li{font-size:17px}}
+
+.pal{max-width:1080px;margin:0 auto}.pal .box p{font-size:17px;line-height:1.6;margin:0 0 12px}.pal .box p:last-child{margin:0}
+.stage{position:relative;height:min(72vh,640px);min-height:420px;border:2px solid #2b2833;border-radius:14px;box-shadow:4px 4px 0 #2b2833;overflow:hidden;background:#cfe3e2;margin:0 0 14px;touch-action:none}
+.stage canvas{display:block;width:100%;height:100%}
+.stage .msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;padding:20px;text-align:center}
+.stage.ready .msg{display:none}.stage.nogl .msg{display:flex}
+#hs{position:absolute;inset:0;pointer-events:none}
+.hs{position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;border:2px solid #2b2833;background:#ED6A5A;color:#2b2833;font:inherit;font-weight:800;font-size:16px;box-shadow:2px 2px 0 #2b2833;cursor:pointer;padding:0;pointer-events:auto}
+.hs[aria-pressed="true"]{background:#F4F1BB;transform-origin:center;outline:3px solid #fbfbf5}
+.how{position:absolute;left:12px;top:12px;background:rgba(251,251,245,.92);border:2px solid #2b2833;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 14px}
+.tools label{display:flex;gap:8px;align-items:center;font-weight:700;cursor:pointer;min-height:44px}.tools input{width:22px;height:22px;accent-color:#ED6A5A}
+.tools .btn{background:#9BC1BC;min-height:44px;padding:8px 16px}
+.info{background:var(--card);border:2px solid #2b2833;border-radius:14px;box-shadow:4px 4px 0 #2b2833;padding:18px 20px;margin:0 0 24px}
+.info .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.info h3{margin:0;font-size:22px}
+.info .nav{display:flex;gap:8px;align-items:center}.info .nav .btn{background:#F4F1BB;min-height:42px;padding:6px 14px}#cnt{font-weight:800;font-size:14px;opacity:.7}
+.info .tx{font-size:17px;line-height:1.55;margin:10px 0 0}.info .ev{margin:12px 0 0;padding:10px 14px;border:2px dashed #2b2833;border-radius:10px;background:#fbfbf5;font-size:15px;line-height:1.5}
+.info .ev::before{content:attr(data-l);display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;opacity:.7}
+.plist{margin:0;padding-left:22px}.plist li{margin:0 0 12px;line-height:1.5}.plist small{display:block;opacity:.8}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}.links a{font-weight:800;color:#2b2833;border:2px solid #2b2833;border-radius:999px;padding:8px 16px;background:#9BC1BC;text-decoration:none;box-shadow:2px 2px 0 #2b2833}
+.credit{font-size:12px;margin:10px 0 0;color:#4a4552}
+@media (max-width:620px){.tools{gap:4px 16px}.tools label{min-height:40px}.info .nav .btn{font-size:14px;padding:6px 10px;white-space:nowrap}.info .nav{width:100%;justify-content:space-between}.hs{width:30px;height:30px;font-size:14px}.how{font-size:12px;right:12px;text-align:center}.stage{height:62vh}}
+</style>
+<!-- gc --><script data-goatcounter="https://thecandiatlas.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><!-- /gc --></head>
+<body>
+<div class="band" aria-hidden="true"></div>
+<div class="top wrap">
+  <a class="brand" href="/" aria-label="The Candi Atlas, home"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="6" width="88" height="88" fill="none" stroke="currentColor" stroke-width="5"/><rect x="20" y="20" width="60" height="60" fill="none" stroke="currentColor" stroke-width="5"/><rect x="34" y="34" width="32" height="32" fill="#ED6A5A"/><rect x="42" y="80" width="16" height="18" fill="#9BC1BC"/><rect x="42" y="2" width="16" height="18" fill="#9BC1BC"/><rect x="2" y="42" width="18" height="16" fill="#9BC1BC"/><rect x="80" y="42" width="18" height="16" fill="#9BC1BC"/></svg><b>The Candi Atlas</b></a>
+  <div class="tright"><a class="back" href="/">← Back to the atlas</a>
+  <div class="lang" role="group" aria-label="Language / Bahasa"><a href="/3d/muaro-jambi/" hreflang="en" lang="en" aria-current="true"><svg viewBox="0 0 60 30" aria-hidden="true"><path d="M0 0h60v30H0z" fill="#012169"/><path d="M0 0l60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30M60 0L0 30" stroke="#C8102E" stroke-width="2.4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span><span class="sr">English</span></a><a href="/id/3d/muaro-jambi/" hreflang="id" lang="id" ><svg viewBox="0 0 60 30" aria-hidden="true"><path d="M0 0h60v15H0z" fill="#CE1126"/><path d="M0 15h60v15H0z" fill="#fff"/></svg><span>ID</span><span class="sr">Bahasa Indonesia</span></a></div></div>
+</div>
+<header class="hero"><div class="wrap hrow">
+  <div class="hcard"><p class="crumb"><a href="/">The Candi Atlas</a> › <a href="/3d/">Ancient Indonesia in 3D</a> › Melayu · Sriwijaya</p>
+  <span class="tpill" style="background:#F2C6A0">3D reconstruction</span>
+  <h1 style="margin-top:12px">Muaro Jambi in 3D: a temple city on the river</h1><p class="dek">Brick temples, moats and canals by the Batanghari, where monks from across Asia came to study. Spin the model and tap the numbers.</p></div>
+  <div class="kan"><img src="/kancil/visit.webp" alt="Si Kancil" width="600" height="825"></div>
+</div></header>
+<main class="wrap"><div class="pal">
+  <div class="stage" id="stage"><canvas id="cv" aria-label="Muaro Jambi in 3D: a temple city on the river"></canvas><div id="hs"></div><span class="how">Drag to turn · pinch or scroll to zoom · tap a number</span><p class="msg">Your browser can’t show the 3D model. You can still read about every part below.</p></div>
+  <div class="tools"><label><input type="checkbox" id="tRoof">Take off the roofs</label><label><input type="checkbox" id="tWall">Hide the walls</label><button type="button" class="btn" id="reset">Reset view</button></div>
+  <section class="info" id="info" aria-live="polite"><div class="top"><h3>Tap a number on the model, or press Next.</h3><div class="nav"><button type="button" class="btn" id="prv">← Previous</button><span id="cnt"></span><button type="button" class="btn" id="nxt">Next →</button></div></div>
+    <p class="tx"></p><p class="ev" data-l="How we know" hidden></p></section>
+  <section class="box"><h2>How much of this is real?</h2><p>Muaro Jambi was a great Buddhist centre of the Melayu and Sriwijaya world, used between about the 7th and 12th centuries. Many of its brick temples have been excavated and restored, so this model follows real ground plans more closely than most reconstructions.</p><p>To fit on one screen, three compounds (Candi Tinggi, Candi Gumpung and Candi Kedaton) have been moved much closer together than they really are, and drawn smaller. The temple tops, the wooden halls and the boats are educated guesses.</p></section>
+  <section class="box"><h2>All the parts</h2><ol class="plist"><li><b>The Batanghari river.</b> Sumatra’s longest river was the highway of the region. Muaro Jambi’s temples are spread along about 7.5 km of its banks.<small>How we know: The temples still stand by the river today. The whole site covers 3,981 hectares, one of the largest ancient temple sites in Southeast Asia.</small></li><li><b>Ancient canals.</b> Canals ran from the river to the temple compounds, so monks, pilgrims and goods could arrive by boat.<small>How we know: The canals are real and some have been cleared again. The boats are drawn from imagination.</small></li><li><b>A moat all round.</b> Each compound was ringed by a moat, about 3 m wide at Candi Tinggi.<small>How we know: Excavations found the moats around the compounds.</small></li><li><b>The enclosure wall.</b> A brick wall surrounded each temple yard. At Candi Gumpung it measures about 150 by 155 m.<small>How we know: The walls survive as low brick foundations. Their full height is a guess.</small></li><li><b>Candi Tinggi.</b> The main temple is 16 by 16 m and 7.6 m high, with six smaller temples around it.<small>How we know: Measured from the restored temple. Here the yard is drawn smaller to fit the model.</small></li><li><b>Candi Gumpung.</b> A statue of Prajnaparamita, the Buddhist goddess of wisdom, was found here. Gold plates inscribed with mantras were buried in its base.<small>How we know: Both finds are real. The white stupas on top are drawn from other Buddhist temples, since the tops have not survived.</small></li><li><b>Candi Kedaton.</b> The widest compound at Muaro Jambi, about 4.6 hectares, with a main temple, a smaller temple, brick structures, walls and a moat.<small>How we know: Described from the excavated and restored site.</small></li><li><b>Halls for monks.</b> Muaro Jambi was a famous place of Buddhist learning. Monks from abroad came to study Sanskrit here before travelling on to Nalanda in India. They needed somewhere to live and study.<small>How we know: The halls are a guess: wood does not survive, so only brick floors are left. Chinese monk Yijing, who studied Sanskrit in Sumatra in the 670s, described thousands of monks in the region.</small></li><li><b>Telago Rajo pond.</b> A large ancient pond, probably a water store for the temples and the people who lived around them.<small>How we know: The pond is real and has been cleared of plants. What it was used for is still discussed.</small></li><li><b>Menapo: buried ruins.</b> Local people call the mounds menapo. Each one hides the bricks of a fallen building.<small>How we know: Counts vary from about 80 to over 100 menapo still waiting to be excavated.</small></li><li><b>Raised ground.</b> The temple yards were built higher than the land around them, to keep them dry when the river flooded.<small>How we know: Seen in the excavations. The Batanghari still floods the area today.</small></li><li><b>Local bricks.</b> Everything at Muaro Jambi is built of brick, not volcanic stone like the temples of Java.<small>How we know: Lab tests show the bricks were made from local clay.</small></li></ol></section>
+  <section class="box"><h2>See the real places</h2><div class="links"><a href="/temples/candi-tinggi-muaro-jambi/">Candi Tinggi</a><a href="/temples/candi-gumpung-muaro-jambi/">Candi Gumpung</a><a href="/temples/candi-kedaton-muaro-jambi/">Candi Kedaton</a></div></section>
+  <section class="box src"><h2>Sources and further reading</h2><ol><li><a href="https://whc.unesco.org/en/tentativelists/6827/" rel="noopener" target="_blank">Muarajambi Temple Compound (UNESCO tentative list)</a></li><li><a href="https://en.wikipedia.org/wiki/Muaro_Jambi_Temple_Compounds" rel="noopener" target="_blank">Muaro Jambi Temple Compounds (Wikipedia)</a></li><li><a href="https://kebudayaan.kemdikbud.go.id/wp-content/uploads/2024/02/Sipres-Revitalisasi-KCBN-Muarajambi-1.pdf" rel="noopener" target="_blank">Revitalisasi KCBN Muarajambi (Kemendikbudristek, 2024)</a></li><li><a href="https://www.nationalgeographic.com/travel/article/paid-content-demystifying-muarajambi" rel="noopener" target="_blank">Demystifying Muarajambi (National Geographic)</a></li><li><a href="https://www.thejakartapost.com/news/2014/11/25/muarajambi-temple-jambi-s-monumental-mystery.html" rel="noopener" target="_blank">Muarajambi Temple: Jambi’s monumental mystery (The Jakarta Post)</a></li><li><a href="https://karya.brin.go.id/43922/1/Artikel_Aryanto_Balar%20Sumut_2020.pdf" rel="noopener" target="_blank">Aryanto, Candi Kedaton (BRIN)</a></li></ol><p class="credit">Model, text and design: The Candi Atlas, CC BY-NC 4.0.</p></section>
+</div></main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Muaro Jambi in 3D: a temple city on the river", "headline": "Muaro Jambi in 3D: a temple city on the river", "description": "Brick temples, moats and canals by the Batanghari, where monks from across Asia came to study. Spin the model and tap the numbers.", "inLanguage": "en", "url": "https://thecandiatlas.org/3d/muaro-jambi/", "learningResourceType": "interactive 3D model", "datePublished": "2026-12-26", "license": "https://creativecommons.org/licenses/by-nc/4.0/", "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"}, "publisher": {"@type": "Organization", "name": "The Candi Atlas", "url": "https://thecandiatlas.org/"}, "about": [{"@type": "Organization", "name": "Melayu · Sriwijaya"}]}</script>
+<script>window.PAL={"t": {}, "spots": [{"k": "river", "t": "The Batanghari river", "x": "Sumatra’s longest river was the highway of the region. Muaro Jambi’s temples are spread along about 7.5 km of its banks.", "e": "The temples still stand by the river today. The whole site covers 3,981 hectares, one of the largest ancient temple sites in Southeast Asia."}, {"k": "canal", "t": "Ancient canals", "x": "Canals ran from the river to the temple compounds, so monks, pilgrims and goods could arrive by boat.", "e": "The canals are real and some have been cleared again. The boats are drawn from imagination."}, {"k": "moat", "t": "A moat all round", "x": "Each compound was ringed by a moat, about 3 m wide at Candi Tinggi.", "e": "Excavations found the moats around the compounds."}, {"k": "wall", "t": "The enclosure wall", "x": "A brick wall surrounded each temple yard. At Candi Gumpung it measures about 150 by 155 m.", "e": "The walls survive as low brick foundations. Their full height is a guess."}, {"k": "tinggi", "t": "Candi Tinggi", "x": "The main temple is 16 by 16 m and 7.6 m high, with six smaller temples around it.", "e": "Measured from the restored temple. Here the yard is drawn smaller to fit the model."}, {"k": "gumpung", "t": "Candi Gumpung", "x": "A statue of Prajnaparamita, the Buddhist goddess of wisdom, was found here. Gold plates inscribed with mantras were buried in its base.", "e": "Both finds are real. The white stupas on top are drawn from other Buddhist temples, since the tops have not survived."}, {"k": "kedaton", "t": "Candi Kedaton", "x": "The widest compound at Muaro Jambi, about 4.6 hectares, with a main temple, a smaller temple, brick structures, walls and a moat.", "e": "Described from the excavated and restored site."}, {"k": "halls", "t": "Halls for monks", "x": "Muaro Jambi was a famous place of Buddhist learning. Monks from abroad came to study Sanskrit here before travelling on to Nalanda in India. They needed somewhere to live and study.", "e": "The halls are a guess: wood does not survive, so only brick floors are left. Chinese monk Yijing, who studied Sanskrit in Sumatra in the 670s, described thousands of monks in the region."}, {"k": "pond", "t": "Telago Rajo pond", "x": "A large ancient pond, probably a water store for the temples and the people who lived around them.", "e": "The pond is real and has been cleared of plants. What it was used for is still discussed."}, {"k": "menapo", "t": "Menapo: buried ruins", "x": "Local people call the mounds menapo. Each one hides the bricks of a fallen building.", "e": "Counts vary from about 80 to over 100 menapo still waiting to be excavated."}, {"k": "raised", "t": "Raised ground", "x": "The temple yards were built higher than the land around them, to keep them dry when the river flooded.", "e": "Seen in the excavations. The Batanghari still floods the area today."}, {"k": "bricks", "t": "Local bricks", "x": "Everything at Muaro Jambi is built of brick, not volcanic stone like the temples of Java.", "e": "Lab tests show the bricks were made from local clay."}]};</script>
+<script type="module" src="/3d/muarojambi.js"></script>
+<footer class="wrap">The Candi Atlas · made by Alexia Brelière-Sulistyono · <a href="/">thecandiatlas.org</a></footer>
+<!-- sidenav --><nav class="fnav" id="fnav" aria-label="Jump to section"><button type="button" class="fnbtn" id="fnbtn" aria-expanded="false" aria-controls="fnlist" aria-label="Open the section menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="fnlist" id="fnlist"><a href="/#explore"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z M9 4v14 M15 6v14"/></svg><span>Map</span></a><a href="/#list"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16 M6 20v-8h12v8 M8 12V8h8v4 M10 8V5h4v3 M12 5V3"/></svg><span>Temples</span></a><a href="/trip/" class="fntrip"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Trip</span></a><a href="/#latest"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Photos</span></a><a href="/kingdoms/" class="fnking"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h16 M5 18l-1-10 5 4 3-6 3 6 5-4-1 10"/></svg><span>Kingdoms</span></a><a href="/styles/" class="fnsty"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10l4-4 4 4v10 M12 20V8l4-4 4 4v12 M4 20h16"/></svg><span>Styles</span></a><a href="/#beyond"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span>Further east</span></a><a href="/sinauaksara/" class="fnsa"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z M14 7l3 3 M4 20h16"/></svg><span>Learn Javanese script</span></a><a href="/downloads/" class="fndl"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11 M7 10l5 5 5-5 M5 20h14"/></svg><span>Free ebooks</span></a><a href="/3d/" class="fnpal"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M12 12l8-4.5 M12 12v9 M12 12L4 7.5"/></svg><span>Ancient Indonesia in 3D</span></a><a href="/reliefs/" class="fnrel"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M7 15l3-4 2 2 3-4 3 6 M7 9h.01"/></svg><span>Reading temple reliefs</span></a><a href="/blog/" class="fnblog"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12l4 4v12H4z M8 10h8 M8 14h8 M8 18h5"/></svg><span>Blog</span></a><a href="/about/" class="fnabout"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>About the creator</span></a><a href="/glossary/" class="fngl"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z M5 17a3 3 0 013-3h11"/></svg><span>Glossary</span></a><a href="#" data-fn="top" class=fntop><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5 M6 11l6-6 6 6"/></svg><span>Back to top</span></a></div></nav>
+<style>
+.fnav{position:fixed;z-index:8;left:16px;top:50%;transform:translate(0,-50%);transition:opacity .25s,transform .25s}
+.fnav.hide{opacity:0;pointer-events:none;transform:translate(-12px,-50%)}
+.fnbtn{display:none}
+.fnlist{display:flex;flex-direction:column;gap:4px;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:6px;box-shadow:3px 3px 0 var(--ink)}
+.fnlist a{position:relative;display:grid;place-items:center;width:42px;height:42px;border-radius:10px;color:var(--ink);text-decoration:none}
+.fnlist a:hover,.fnlist a:focus-visible{background:var(--cream);color:#2b2833;outline:none}
+.fnlist a.on{background:var(--coral);color:#2b2833}
+.fnlist a span{position:absolute;left:52px;top:50%;transform:translateY(-50%);white-space:nowrap;background:var(--ink);color:var(--card);font-size:13px;font-weight:700;padding:5px 10px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .15s}
+.fnlist a:hover span,.fnlist a:focus-visible span{opacity:1}
+.fnlist .fntop{border-top:1.5px solid var(--line);border-radius:0 0 10px 10px;margin-top:2px}
+@media(max-width:1399px){
+ .fnav{top:auto;bottom:16px;transform:none}
+ .fnav.hide{transform:translateY(12px)}
+ .fnbtn{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:2px solid var(--ink);background:var(--coral);color:#2b2833;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+ .fnlist{position:absolute;left:0;bottom:66px;min-width:190px;display:none}
+ .fnav.open .fnlist{display:flex}
+ .fnlist a{width:auto;height:46px;display:flex;justify-content:flex-start;gap:12px;padding:0 12px}
+ .fnlist a span{position:static;transform:none;opacity:1;background:none;color:inherit;padding:0;font-size:15px}
+}
+@media print{.fnav{display:none}}
+</style><script>{const fn=document.getElementById("fnav"),bt=document.getElementById("fnbtn"),
+set=o=>{fn.classList.toggle("open",o);bt.setAttribute("aria-expanded",o)};bt.onclick=()=>set(!fn.classList.contains("open"));
+fn.addEventListener("click",e=>{const a=e.target.closest("[data-fn=top]");if(a){e.preventDefault();set(false);scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}});
+document.addEventListener("click",e=>{if(!e.target.closest("#fnav"))set(false)});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&fn.classList.contains("open")){set(false);bt.focus()}});
+fn.querySelectorAll("a[href]").forEach(a=>{if(a.getAttribute("href")===location.pathname){a.classList.add("on");a.setAttribute("aria-current","page")}})}</script><!-- /sidenav --></body>
+</html>

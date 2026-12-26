@@ -255,7 +255,26 @@ def run():
         srv.shutdown()
     return urls
 
-STORYBOX = {'prambanan': {
+STORYBOX = {
+ 'candi-tinggi-muaro-jambi': {
+  'en': '<h2>Explore it in 3D</h2><p>See this temple with its walls, moat and canals in our interactive reconstruction: <a href="/3d/muaro-jambi/" style="font-weight:800;color:inherit">Muaro Jambi in 3D →</a></p>',
+  'id': '<h2>Jelajahi dalam 3D</h2><p>Lihat candi ini beserta pagar, parit, dan kanalnya dalam rekonstruksi interaktif kami: <a href="/id/3d/muaro-jambi/" style="font-weight:800;color:inherit">Muaro Jambi 3D →</a></p>'},
+ 'candi-gumpung-muaro-jambi': {
+  'en': '<h2>Explore it in 3D</h2><p>See this temple with its walls, moat and canals in our interactive reconstruction: <a href="/3d/muaro-jambi/" style="font-weight:800;color:inherit">Muaro Jambi in 3D →</a></p>',
+  'id': '<h2>Jelajahi dalam 3D</h2><p>Lihat candi ini beserta pagar, parit, dan kanalnya dalam rekonstruksi interaktif kami: <a href="/id/3d/muaro-jambi/" style="font-weight:800;color:inherit">Muaro Jambi 3D →</a></p>'},
+ 'candi-kedaton-muaro-jambi': {
+  'en': '<h2>Explore it in 3D</h2><p>See this temple with its walls, moat and canals in our interactive reconstruction: <a href="/3d/muaro-jambi/" style="font-weight:800;color:inherit">Muaro Jambi in 3D →</a></p>',
+  'id': '<h2>Jelajahi dalam 3D</h2><p>Lihat candi ini beserta pagar, parit, dan kanalnya dalam rekonstruksi interaktif kami: <a href="/id/3d/muaro-jambi/" style="font-weight:800;color:inherit">Muaro Jambi 3D →</a></p>'},
+ 'candi-bajang-ratu': {
+  'en': '<h2>Explore Majapahit in 3D</h2><p>See how this place fits into the Majapahit capital: <a href="/palaces/majapahit/" style="font-weight:800;color:inherit">the palace</a> and <a href="/3d/majapahit-neighbourhood/" style="font-weight:800;color:inherit">a neighbourhood</a> in 3D.</p>',
+  'id': '<h2>Jelajahi Majapahit dalam 3D</h2><p>Lihat bagaimana tempat ini menjadi bagian dari ibu kota Majapahit: <a href="/id/istana/majapahit/" style="font-weight:800;color:inherit">istananya</a> dan <a href="/id/3d/permukiman-majapahit/" style="font-weight:800;color:inherit">sebuah permukiman</a> dalam 3D.</p>'},
+ 'gapura-wringin-lawang': {
+  'en': '<h2>Explore Majapahit in 3D</h2><p>See how this place fits into the Majapahit capital: <a href="/palaces/majapahit/" style="font-weight:800;color:inherit">the palace</a> and <a href="/3d/majapahit-neighbourhood/" style="font-weight:800;color:inherit">a neighbourhood</a> in 3D.</p>',
+  'id': '<h2>Jelajahi Majapahit dalam 3D</h2><p>Lihat bagaimana tempat ini menjadi bagian dari ibu kota Majapahit: <a href="/id/istana/majapahit/" style="font-weight:800;color:inherit">istananya</a> dan <a href="/id/3d/permukiman-majapahit/" style="font-weight:800;color:inherit">sebuah permukiman</a> dalam 3D.</p>'},
+ 'candi-tikus': {
+  'en': '<h2>Explore Majapahit in 3D</h2><p>See how this place fits into the Majapahit capital: <a href="/palaces/majapahit/" style="font-weight:800;color:inherit">the palace</a> and <a href="/3d/majapahit-neighbourhood/" style="font-weight:800;color:inherit">a neighbourhood</a> in 3D.</p>',
+  'id': '<h2>Jelajahi Majapahit dalam 3D</h2><p>Lihat bagaimana tempat ini menjadi bagian dari ibu kota Majapahit: <a href="/id/istana/majapahit/" style="font-weight:800;color:inherit">istananya</a> dan <a href="/id/3d/permukiman-majapahit/" style="font-weight:800;color:inherit">sebuah permukiman</a> dalam 3D.</p>'},
+'prambanan': {
   'en': '<h2>Stories in stone</h2><p>Tap the Ramayana reliefs of the Shiva temple and follow the story scene by scene: <a href="/reliefs/ramayana-prambanan/" style="font-weight:800;color:inherit">The Ramayana in stone →</a></p>',
   'id': '<h2>Kisah di batu</h2><p>Sentuh relief Ramayana di Candi Siwa dan ikuti ceritanya adegan demi adegan: <a href="/id/relief/ramayana-prambanan/" style="font-weight:800;color:inherit">Ramayana di dinding batu →</a></p>'},
  'candi-mendut': {
