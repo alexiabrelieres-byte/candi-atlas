@@ -175,7 +175,7 @@ def index(k):
         for key, en, idn, col in TOPICS if counts[key])
     secs = ''
     for key, en, idn, col in TOPICS:
-        ps = sorted([p for p in POSTS if p['topic'] == key], key=lambda p: p['date'], reverse=True)
+        ps = sorted([p for p in POSTS if p['topic'] == key], key=lambda p: (p['date'], POSTS.index(p)), reverse=True)
         if not ps: continue
         secs += f'<section class="tsec" id="{key}" data-t="{key}"><h2><span class="dot" style="background:{col}"></span>{esc(en if k == "en" else idn)}</h2><div class="posts">{"".join(card(p, k) for p in ps)}</div></section>'
     ld = {"@context": "https://schema.org", "@type": "Blog", "name": "The Candi Atlas blog", "url": BASE + t['blog'], "inLanguage": k,

@@ -308,4 +308,282 @@ id=dict(
  sources=[('UNESCO World Heritage Centre', 'https://whc.unesco.org/'),
           ('Jurnal arkeologi BRIN', 'https://ejournal.brin.go.id/'),
           ('Katalog candi Perpustakaan Nasional RI', 'https://candi.perpusnas.go.id/')])),
+
+# ================================================================ second batch
+# ---------------------------------------------------------------- 6. Myths
+dict(slug='ken-arok-cursed-kris', topic='myths', date='2026-12-26', kancil='wow',
+en=dict(
+ title='Ken Arok and the cursed kris: ancient Java’s greatest soap opera',
+ dek='A thief who became a king, a stolen queen and a blade that killed seven. How much of the story is true?',
+ body="""
+<p>If Netflix ever wants a Javanese drama with murder, magic and a royal family that can’t stop stabbing each other, the script already exists. It’s called the <em>Pararaton</em>, the “Book of Kings”, and its star is Ken Arok.</p>
+<h2>Episode 1: the bad boy</h2>
+<p>According to the <em>Pararaton</em>, Ken Arok starts life as a thief and a gambler. A Brahmin sees something special in him and gets him a job with <strong>Tunggul Ametung</strong>, the ruler of Tumapel in East Java. Then Ken Arok catches sight of Tunggul Ametung’s wife, <strong>Ken Dedes</strong>. As she steps down from a carriage, the wind lifts her cloth, and he sees a light glowing from her body. The Brahmin explains: a woman who glows like that will be the mother of kings. Whoever marries her will rule.</p>
+<p>You can guess what Ken Arok decides to do.</p>
+<h2>Episode 2: the unfinished kris</h2>
+<p>He orders a kris from the famous smith <strong>Mpu Gandring</strong> and tells him it must be ready in five months. When Ken Arok comes back, the blade isn’t finished. Furious, he grabs it and stabs the smith with his own kris. As he dies, Mpu Gandring curses the blade: it will kill Ken Arok and seven of his descendants.</p>
+<p>Ken Arok, clearly not a man who worries about curses, carries on with the plan. He lends the kris to his friend Kebo Ijo, who shows it off all over town. Then Ken Arok steals it back, kills Tunggul Ametung in the night, and lets everyone blame Kebo Ijo. He marries Ken Dedes, who is already pregnant with Tunggul Ametung’s son, and in <strong>1222</strong> he defeats the king of Kediri and founds the kingdom of <strong>Singhasari</strong>.</p>
+<aside class="ks"><b>Kancil says</b> Lesson one: always pay your blacksmith. Lesson two: never lend your murder weapon to a show-off.</aside>
+<h2>Episode 3: the curse comes home</h2>
+<p>Years later, Ken Dedes’s son <strong>Anusapati</strong> learns who really killed his father. He gets hold of the kris and has Ken Arok killed with it. Then Ken Arok’s son by another wife, <strong>Tohjaya</strong>, stabs Anusapati with the same kris during a cockfight. Tohjaya doesn’t last long either. One cursed blade, a whole family tree trimmed.</p>
+<h2>So is any of it true?</h2>
+<p>Here’s the twist: there’s another version. The court poem <em>Nagarakretagama</em>, written in 1365 for King Hayam Wuruk of Majapahit (who descended from this very family), tells the story of the same king, called <strong>Rajasa</strong>. In it he is born of the god Shiva himself. There’s no thief, no stolen wife, no cursed kris, and no Tunggul Ametung at all. Anusapati is simply his son. The two books don’t even agree on the dates: the poem says Rajasa died in 1227, while the <em>Pararaton</em> places his death about twenty years later.</p>
+<p>Historians treat the <em>Pararaton</em> carefully because it was written long after the events and mixes history with legend. The <em>Nagarakretagama</em> is older, but it was written to flatter the royal family, so of course it leaves out the murders. The truth is probably somewhere in between.</p>
+<h2>Where to meet the cast today</h2>
+<p>Some of the characters left real traces. <strong>Candi Kidal</strong> near Malang was built as a memorial for Anusapati, and its beautiful Garuda reliefs are worth the trip. And many people link the serene <strong>Prajnaparamita</strong> statue, now in the National Museum in Jakarta, with Ken Dedes herself. Not bad for a woman whose story began with a gust of wind.</p>
+""",
+ sources=[('Ken Arok (Wikipedia)', 'https://en.wikipedia.org/wiki/Ken_Arok'),
+          ('Mpu Gandring (Wikipedia)', 'https://en.wikipedia.org/wiki/Mpu_Gandring'),
+          ('Anusapati (Wikipedia)', 'https://en.wikipedia.org/wiki/Anusapati'),
+          ('Pararaton (Wikipedia)', 'https://en.wikipedia.org/wiki/Pararaton'),
+          ('Ken Dedes (Wikipedia)', 'https://en.wikipedia.org/wiki/Ken_Dedes')]),
+id=dict(
+ title='Ken Arok dan keris terkutuk: sinetron terseru dari Jawa Kuno',
+ dek='Begal yang menjadi raja, permaisuri yang direbut, dan keris yang menelan tujuh nyawa. Seberapa banyak yang benar-benar terjadi?',
+ body="""
+<p>Kalau suatu hari ada yang ingin membuat sinetron kolosal penuh pembunuhan, kesaktian, dan keluarga kerajaan yang saling tikam, naskahnya sebenarnya sudah ada. Namanya <em>Pararaton</em>, “Kitab Para Raja”, dan pemeran utamanya adalah Ken Arok.</p>
+<h2>Episode 1: si anak nakal</h2>
+<p>Menurut <em>Pararaton</em>, Ken Arok awalnya seorang perampok dan penjudi. Seorang brahmana melihat sesuatu yang istimewa dalam dirinya dan membantunya mengabdi kepada <strong>Tunggul Ametung</strong>, akuwu Tumapel di Jawa Timur. Lalu Ken Arok melihat istri Tunggul Ametung, <strong>Ken Dedes</strong>. Saat Ken Dedes turun dari kereta, angin menyingkap kainnya, dan Ken Arok melihat cahaya memancar dari tubuhnya. Kata sang brahmana, perempuan yang bercahaya seperti itu kelak menurunkan raja-raja. Siapa pun yang menikahinya akan berkuasa.</p>
+<p>Kamu pasti sudah bisa menebak apa yang direncanakan Ken Arok.</p>
+<h2>Episode 2: keris yang belum selesai</h2>
+<p>Ia memesan keris kepada empu ternama, <strong>Mpu Gandring</strong>, dan meminta keris itu selesai dalam lima bulan. Ketika Ken Arok datang mengambilnya, kerisnya belum rampung. Ken Arok marah, merebut keris itu, dan menikam sang empu dengan keris buatannya sendiri. Menjelang ajal, Mpu Gandring mengutuk: keris itu akan membunuh Ken Arok dan tujuh keturunannya.</p>
+<p>Ken Arok rupanya tidak ambil pusing soal kutukan. Ia meminjamkan keris itu kepada temannya, Kebo Ijo, yang memamerkannya ke mana-mana. Lalu Ken Arok mengambilnya kembali diam-diam, membunuh Tunggul Ametung pada malam hari, dan membiarkan semua orang menuduh Kebo Ijo. Ia menikahi Ken Dedes, yang saat itu sudah mengandung anak Tunggul Ametung, dan pada <strong>1222</strong> ia mengalahkan raja Kediri lalu mendirikan Kerajaan <strong>Singhasari</strong>.</p>
+<aside class="ks"><b>Kata Kancil</b> Pelajaran pertama: selalu bayar empu kerismu. Pelajaran kedua: jangan pinjamkan senjata rahasiamu kepada teman yang suka pamer.</aside>
+<h2>Episode 3: kutukan pulang ke rumah</h2>
+<p>Bertahun-tahun kemudian, putra Ken Dedes, <strong>Anusapati</strong>, mengetahui siapa yang sebenarnya membunuh ayahnya. Ia mendapatkan keris itu dan menyuruh orang membunuh Ken Arok dengannya. Lalu putra Ken Arok dari istri lain, <strong>Tohjaya</strong>, menikam Anusapati dengan keris yang sama saat sabung ayam. Tohjaya pun tidak lama berkuasa. Satu keris terkutuk, satu silsilah keluarga yang terpangkas habis.</p>
+<h2>Jadi, apakah ini kisah nyata?</h2>
+<p>Nah, di sinilah kejutannya: ada versi lain. Kakawin <em>Nagarakretagama</em>, yang ditulis pada 1365 untuk Hayam Wuruk dari Majapahit (keturunan keluarga ini juga), menceritakan raja yang sama dengan nama <strong>Rajasa</strong>. Di situ ia disebut putra Dewa Siwa sendiri. Tidak ada perampok, tidak ada istri yang direbut, tidak ada keris terkutuk, bahkan Tunggul Ametung pun tidak disebut sama sekali. Anusapati disebut sebagai putranya. Tahunnya pun berbeda: menurut kakawin itu Rajasa wafat pada 1227, sedangkan <em>Pararaton</em> menempatkan kematiannya sekitar dua puluh tahun kemudian.</p>
+<p>Para sejarawan membaca <em>Pararaton</em> dengan hati-hati, karena kitab ini ditulis jauh setelah peristiwanya dan mencampurkan sejarah dengan legenda. <em>Nagarakretagama</em> memang lebih tua, tapi ditulis untuk memuliakan keluarga raja, jadi wajar kalau kisah pembunuhannya tidak dimuat. Kebenarannya mungkin ada di antara keduanya.</p>
+<h2>Di mana bisa “bertemu” para tokohnya sekarang?</h2>
+<p>Beberapa tokohnya meninggalkan jejak nyata. <strong>Candi Kidal</strong> di dekat Malang dibangun untuk memuliakan Anusapati, dan relief Garudanya yang indah layak dikunjungi. Banyak orang juga menghubungkan arca <strong>Prajnaparamita</strong> yang anggun, kini di Museum Nasional Jakarta, dengan Ken Dedes sendiri. Lumayan juga untuk kisah yang berawal dari embusan angin.</p>
+""",
+ sources=[('Ken Arok (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Ken_Arok'),
+          ('Mpu Gandring (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Mpu_Gandring'),
+          ('Anusapati: cerita sejarah dan silsilah (Quipper)', 'https://www.quipper.com/id/blog/mapel/sejarah/anusapati/'),
+          ('Pararaton (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Pararaton'),
+          ('Ken Dedes (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Ken_Dedes')])),
+
+# ---------------------------------------------------------------- 7. Daily life
+dict(slug='sanskrit-words-in-indonesian', topic='life', date='2026-12-26', kancil='point',
+en=dict(
+ title='You speak a little Sanskrit every day (and don’t even know it)',
+ dek='Why “love” once meant “worry”, a “head” was a skull and a “country” was a city. The temple-age words hiding in Indonesian.',
+ body="""
+<p>The people who built the candi left us stone, bronze and gold. They also left us something you carry around all day without noticing: words.</p>
+<p>When Hindu and Buddhist ideas arrived in the islands, they came with <strong>Sanskrit</strong>, the language of sacred texts and royal inscriptions. Over the centuries, hundreds of Sanskrit words settled into Old Javanese (Kawi) and Old Malay, and from there into modern Indonesian. Many of them changed their meaning along the way, sometimes in delightful ways.</p>
+<h2>Words that changed their minds</h2>
+<ul>
+<li><strong>Cinta</strong> (love) comes from Sanskrit <em>cintā</em>, which meant “thought”, even “anxious thought”. So the next time love keeps you up at night, blame the original meaning.</li>
+<li><strong>Kepala</strong> (head) comes from <em>kapāla</em>, “skull”. A little more anatomical than romantic.</li>
+<li><strong>Negara</strong> (country) comes from <em>nagara</em>, which simply meant “city”. Your country used to be a town.</li>
+<li><strong>Kota</strong> (city) comes from <em>koṭa</em>, “stronghold” or fort.</li>
+<li><strong>Pahala</strong> (reward for good deeds) comes from <em>phala</em>, “fruit” or “result”. Good deeds bear fruit, literally.</li>
+<li><strong>Merdeka</strong> (free, independent) comes from a Sanskrit expression for “great prosperity”. Freedom as wealth: not a bad idea.</li>
+<li><strong>Harga</strong> (price) comes from <em>argha</em>, which already meant price. Some things never change, especially at the market.</li>
+</ul>
+<aside class="ks"><b>Kancil says</b> So “aku cinta kamu” is really “I think about you a lot”. Honestly, that’s more accurate.</aside>
+<h2>Family words</h2>
+<p>Some of the most personal words in Indonesian are Sanskrit too. <strong>Suami</strong> (husband) comes from <em>svāmī</em>, “master” or “lord”. (Feel free to remind your husband that the meaning has softened.) <strong>Istri</strong> (wife) comes from <em>strī</em>, and <strong>wanita</strong> (woman) from <em>vanitā</em>. <strong>Manusia</strong> (human being) is Sanskrit <em>mānuṣya</em>.</p>
+<h2>Everyday words</h2>
+<p>Work (<strong>kerja</strong>, from <em>kārya</em>), language (<strong>bahasa</strong>, from <em>bhāṣā</em>), colour (<strong>warna</strong>), earth (<strong>bumi</strong>), village (<strong>desa</strong>, from <em>deśa</em>, “place”), glass (<strong>kaca</strong>), taste and feeling (<strong>rasa</strong>), usual (<strong>biasa</strong>, from <em>abhyāsa</em>, “habit”)… and fasting, <strong>puasa</strong>, from <em>upavāsa</em>. Even <strong>dirgahayu</strong>, the “long live!” on every Independence Day banner, is Sanskrit for “long age”.</p>
+<h2>And the big one</h2>
+<p>Indonesia’s national motto, <strong>Bhinneka Tunggal Ika</strong> (“unity in diversity”), isn’t Sanskrit at all. It’s Old Javanese, a line from the <em>Kakawin Sutasoma</em>, a poem written by Mpu Tantular in the Majapahit period. So every time you look at the Garuda emblem, you’re reading a 14th-century poem.</p>
+<p>Next time someone says Indonesian is a young language, you can tell them: some of its words are older than Borobudur.</p>
+""",
+ sources=[('List of Indic loanwords in Indonesian (Wikipedia)', 'https://en.wikipedia.org/wiki/List_of_Indic_loanwords_in_Indonesian'),
+          ('Kata Serapan Bahasa Sanskerta dalam Bahasa Indonesia (Arif Budi Wurianto, Universitas Muhammadiyah Malang)', 'https://ejournal.umm.ac.id/index.php/kembara/article/download/2610/3262/7320'),
+          ('Bhinneka Tunggal Ika (Wikipedia)', 'https://en.wikipedia.org/wiki/Bhinneka_Tunggal_Ika')]),
+id=dict(
+ title='Tanpa sadar, kamu berbahasa Sanskerta setiap hari',
+ dek='Kenapa “cinta” dulu berarti “pikiran”, “kepala” berarti tengkorak, dan “negara” berarti kota. Kata-kata zaman candi yang bersembunyi dalam bahasa Indonesia.',
+ body="""
+<p>Para pembangun candi mewariskan batu, perunggu, dan emas. Mereka juga mewariskan sesuatu yang kita bawa ke mana-mana setiap hari tanpa sadar: kata-kata.</p>
+<p>Ketika ajaran Hindu dan Buddha datang ke Nusantara, ikut pula <strong>bahasa Sanskerta</strong>, bahasa kitab suci dan prasasti raja-raja. Selama berabad-abad, ratusan kata Sanskerta menetap dalam bahasa Jawa Kuno (Kawi) dan Melayu Kuno, lalu sampai ke bahasa Indonesia sekarang. Banyak di antaranya berubah makna di tengah jalan, kadang dengan cara yang lucu.</p>
+<h2>Kata-kata yang berubah pikiran</h2>
+<ul>
+<li><strong>Cinta</strong> berasal dari <em>cintā</em>, yang artinya “pikiran”, bahkan “pikiran yang gelisah”. Jadi kalau kamu susah tidur karena jatuh cinta, salahkan saja arti aslinya.</li>
+<li><strong>Kepala</strong> berasal dari <em>kapāla</em>, “tengkorak”. Lebih cocok untuk pelajaran biologi daripada puisi.</li>
+<li><strong>Negara</strong> berasal dari <em>nagara</em>, yang dulu sekadar berarti “kota”. Negaramu dulu hanyalah sebuah kota.</li>
+<li><strong>Kota</strong> berasal dari <em>koṭa</em>, “benteng”.</li>
+<li><strong>Pahala</strong> berasal dari <em>phala</em>, “buah” atau “hasil”. Perbuatan baik memang berbuah, secara harfiah.</li>
+<li><strong>Merdeka</strong> berasal dari ungkapan Sanskerta yang berarti “kemakmuran besar”. Kebebasan sebagai kekayaan: masuk akal juga.</li>
+<li><strong>Harga</strong> berasal dari <em>argha</em>, yang sejak dulu memang berarti harga. Ada hal yang tidak pernah berubah, apalagi di pasar.</li>
+</ul>
+<aside class="ks"><b>Kata Kancil</b> Jadi “aku cinta kamu” sebenarnya berarti “aku kepikiran kamu terus”. Jujur saja, itu malah lebih tepat.</aside>
+<h2>Kata-kata keluarga</h2>
+<p>Beberapa kata yang paling dekat dengan kita pun berasal dari Sanskerta. <strong>Suami</strong> dari <em>svāmī</em>, “tuan” atau “junjungan”. (Silakan ingatkan suamimu bahwa maknanya sekarang sudah jauh lebih lembut.) <strong>Istri</strong> dari <em>strī</em>, dan <strong>wanita</strong> dari <em>vanitā</em>. <strong>Manusia</strong> pun dari <em>mānuṣya</em>.</p>
+<h2>Kata sehari-hari</h2>
+<p><strong>Kerja</strong> (dari <em>kārya</em>), <strong>bahasa</strong> (dari <em>bhāṣā</em>), <strong>warna</strong>, <strong>bumi</strong>, <strong>desa</strong> (dari <em>deśa</em>, “tempat”), <strong>kaca</strong>, <strong>rasa</strong>, <strong>biasa</strong> (dari <em>abhyāsa</em>, “kebiasaan”)… juga <strong>puasa</strong>, dari <em>upavāsa</em>. Bahkan <strong>dirgahayu</strong> di spanduk tujuh belasan adalah bahasa Sanskerta untuk “umur panjang”.</p>
+<h2>Dan yang paling besar</h2>
+<p>Semboyan negara kita, <strong>Bhinneka Tunggal Ika</strong>, justru bukan bahasa Sanskerta, melainkan bahasa Jawa Kuno. Kalimat ini berasal dari <em>Kakawin Sutasoma</em> karya Mpu Tantular pada masa Majapahit. Jadi setiap kali kamu melihat lambang Garuda, kamu sedang membaca sepenggal puisi dari abad ke-14.</p>
+<p>Lain kali ada yang bilang bahasa Indonesia itu bahasa muda, jawab saja: sebagian katanya lebih tua dari Borobudur.</p>
+""",
+ sources=[('List of Indic loanwords in Indonesian (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/List_of_Indic_loanwords_in_Indonesian'),
+          ('Kata Serapan Bahasa Sanskerta dalam Bahasa Indonesia (Arif Budi Wurianto, Universitas Muhammadiyah Malang)', 'https://ejournal.umm.ac.id/index.php/kembara/article/download/2610/3262/7320'),
+          ('Bhinneka Tunggal Ika (Wikipedia)', 'https://id.wikipedia.org/wiki/Bhinneka_Tunggal_Ika')])),
+
+# ---------------------------------------------------------------- 8. Travel
+dict(slug='underrated-candi', topic='travel', date='2026-12-26', kancil='point',
+en=dict(
+ title='Five temples most visitors skip (and shouldn’t)',
+ dek='A temple dug out of five metres of volcanic ash, a pyramid on a misty mountain and the best sunset in Yogyakarta. No crowds included.',
+ body="""
+<p>Borobudur and Prambanan are famous for a reason. But some of the most memorable candi are the ones where you might be the only visitor, apart from a sleepy cat and a man selling cold tea. Here are five favourites from the atlas.</p>
+<h2>1. Candi Sambisari, Sleman: the temple in a hole</h2>
+<p>In <strong>July 1966</strong>, a farmer working his field near Yogyakarta hit a carved stone with his hoe. It turned out to be the top of a temple. <strong>Candi Sambisari</strong> had been buried about <strong>5 metres</strong> deep by volcanic deposits from Merapi, and its base now sits 6.5 metres below today’s ground. You walk down steps into a sunken courtyard, and the temple rises from the hole like a secret. It’s a powerful reminder of how many more may still be hidden under the rice fields.</p>
+<h2>2. Candi Ijo, Sleman: sunset with a view</h2>
+<p>Set high on Ijo hill, at about <strong>410 metres</strong>, Candi Ijo looks down over the whole Prambanan plain. Come in the late afternoon, find a step to sit on, and watch the sun go down behind the hills. It’s one of the most peaceful places in the whole region.</p>
+<h2>3. Candi Plaosan, Klaten: the couple’s temple</h2>
+<p>Just a short ride from Prambanan, <strong>Plaosan Lor</strong> has two almost identical main temples standing side by side. They’re linked with a famous royal couple of the 9th century: <strong>Rakai Pikatan</strong>, a Hindu king, and <strong>Pramodhawardhani</strong>, a Buddhist princess of the Sailendra family. A Hindu–Buddhist partnership in stone, with lovely carved figures, and far fewer selfie sticks than next door.</p>
+<aside class="ks"><b>Kancil says</b> Two temples, side by side, for 1,200 years. That’s what I call relationship goals.</aside>
+<h2>4. Candi Penataran, Blitar: East Java’s giant</h2>
+<p><strong>Penataran</strong> is one of the largest temple complexes in East Java, and it was in use for centuries, from <strong>1197</strong> under Kediri all the way through the Majapahit period. Its walls are covered in reliefs of the <strong>Ramayana</strong> and the story of Krishna, carved in the lively, almost cartoon-like East Javanese style. Look out for the small shrine with a date carved over its door: locals call it the <em>Candi Angka Tahun</em>, the “year temple”.</p>
+<h2>5. Candi Sukuh, Karanganyar: the mountain pyramid</h2>
+<p>On the misty slopes of <strong>Mount Lawu</strong>, Candi Sukuh looks like nothing else in Java: a <strong>truncated stepped pyramid</strong>, built around <strong>1437</strong>, late in the Majapahit period. Its carvings are wonderfully strange, including blacksmiths at work, and some are frankly about fertility, so it’s a temple for grown-up visitors with a sense of humour. Bring a jacket: it gets cold up there. And if you still have energy, Candi Cetho is a little further up the mountain.</p>
+<h2>A few tips</h2>
+<ul>
+<li>These are active heritage sites, and some are still places of prayer. Dress respectfully and don’t climb on fallen stones.</li>
+<li>Small temples have small facilities. Bring water, cash for the entrance fee and parking, and something for the rain.</li>
+<li>Find all five on the atlas map, with directions, before you go.</li>
+</ul>
+""",
+ sources=[('The Candi Atlas: temple pages for Sambisari, Ijo, Plaosan, Penataran and Sukuh', 'https://thecandiatlas.org/temples/'),
+          ('Sambisari (Wikipedia)', 'https://en.wikipedia.org/wiki/Sambisari'),
+          ('Penataran (Wikipedia)', 'https://en.wikipedia.org/wiki/Penataran'),
+          ('Sukuh (Wikipedia)', 'https://en.wikipedia.org/wiki/Sukuh')]),
+id=dict(
+ title='Lima candi yang sering dilewatkan (padahal sayang sekali)',
+ dek='Candi yang digali dari timbunan abu gunung setebal lima meter, piramida di gunung berkabut, dan matahari terbenam terbaik di Yogyakarta. Bebas antre.',
+ body="""
+<p>Borobudur dan Prambanan memang terkenal, dan wajar saja. Tapi beberapa candi yang paling berkesan justru yang sepi, sampai-sampai pengunjungnya cuma kamu, seekor kucing yang sedang tidur siang, dan bapak penjual es teh. Inilah lima candi favorit dari atlas.</p>
+<h2>1. Candi Sambisari, Sleman: candi di dalam lubang</h2>
+<p>Pada <strong>Juli 1966</strong>, seorang petani yang sedang mencangkul sawahnya di dekat Yogyakarta mengenai sebuah batu berukir. Ternyata itu puncak sebuah candi. <strong>Candi Sambisari</strong> tertimbun endapan vulkanik Merapi sedalam sekitar <strong>5 meter</strong>, dan kakinya kini berada 6,5 meter di bawah permukaan tanah. Kamu menuruni tangga ke halaman yang cekung, lalu candinya muncul seperti rahasia yang tersimpan. Tempat ini mengingatkan kita: mungkin masih banyak candi lain yang tersembunyi di bawah sawah.</p>
+<h2>2. Candi Ijo, Sleman: matahari terbenam dengan pemandangan</h2>
+<p>Candi Ijo berdiri tinggi di atas Bukit Ijo, sekitar <strong>410 meter</strong>, menghadap ke seluruh dataran Prambanan. Datanglah sore hari, cari anak tangga untuk duduk, dan nikmati matahari tenggelam di balik bukit. Salah satu tempat paling tenang di seluruh wilayah ini.</p>
+<h2>3. Candi Plaosan, Klaten: candi pasangan</h2>
+<p>Tak jauh dari Prambanan, <strong>Plaosan Lor</strong> punya dua candi utama yang hampir kembar dan berdiri berdampingan. Keduanya dikaitkan dengan pasangan kerajaan terkenal abad ke-9: <strong>Rakai Pikatan</strong>, raja beragama Hindu, dan <strong>Pramodhawardhani</strong>, putri Buddha dari wangsa Sailendra. Kerja sama Hindu dan Buddha yang diwujudkan dalam batu, dengan arca-arca yang indah dan jauh lebih sedikit tongsis daripada tetangganya.</p>
+<aside class="ks"><b>Kata Kancil</b> Dua candi berdampingan selama 1.200 tahun. Itu baru namanya pasangan idaman.</aside>
+<h2>4. Candi Penataran, Blitar: raksasa dari Jawa Timur</h2>
+<p><strong>Penataran</strong> adalah salah satu kompleks candi terbesar di Jawa Timur, dan digunakan selama berabad-abad, sejak <strong>1197</strong> pada masa Kediri hingga sepanjang masa Majapahit. Dindingnya dipenuhi relief <strong>Ramayana</strong> dan kisah Kresna, dipahat dengan gaya Jawa Timur yang hidup dan nyaris seperti gambar komik. Cari juga candi kecil yang angka tahunnya terpahat di atas pintu: warga menyebutnya <em>Candi Angka Tahun</em>.</p>
+<h2>5. Candi Sukuh, Karanganyar: piramida di gunung</h2>
+<p>Di lereng <strong>Gunung Lawu</strong> yang berkabut, Candi Sukuh tidak mirip candi lain mana pun di Jawa: bentuknya <strong>piramida bertingkat yang terpotong</strong>, dibangun sekitar <strong>1437</strong> pada akhir masa Majapahit. Reliefnya unik sekali, termasuk para pandai besi yang sedang bekerja, dan sebagian terang-terangan bertema kesuburan. Jadi ini candi untuk pengunjung dewasa yang punya selera humor. Bawa jaket, karena udaranya dingin. Kalau masih bertenaga, Candi Cetho ada sedikit lebih tinggi di gunung yang sama.</p>
+<h2>Beberapa tips</h2>
+<ul>
+<li>Ini situs cagar budaya, dan sebagian masih dipakai untuk beribadah. Berpakaianlah dengan sopan dan jangan memanjat batu-batu yang runtuh.</li>
+<li>Candi kecil biasanya fasilitasnya juga sederhana. Bawa air minum, uang tunai untuk tiket dan parkir, serta jas hujan.</li>
+<li>Temukan kelima candi ini di peta atlas, lengkap dengan petunjuk arah, sebelum berangkat.</li>
+</ul>
+""",
+ sources=[('The Candi Atlas: halaman Sambisari, Ijo, Plaosan, Penataran, dan Sukuh', 'https://thecandiatlas.org/id/temples/'),
+          ('Sambisari (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Sambisari'),
+          ('Penataran (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Penataran'),
+          ('Sukuh (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Sukuh')])),
+
+# ---------------------------------------------------------------- 9. Big questions
+dict(slug='why-java-stopped-building-temples', topic='questions', date='2026-12-26', kancil='curious',
+en=dict(
+ title='Why did Java stop building temples?',
+ dek='For 800 years, Javanese kings built candi. Then, in the 1400s, the building stopped. Or did it just change shape?',
+ body="""
+<p>The atlas covers temples from the 4th to the 15th century. Then it simply stops. The last dated temples are high on Mount Lawu: Candi Sukuh from around 1437, and Candi Cetho, with dates of 1451 and 1475. After that, no more great stone candi were built in Java. Why?</p>
+<p>The short answer is that nobody switched off the lights in one go. Several big changes happened at once, and historians still debate how much each one mattered.</p>
+<h2>1. A kingdom running out of steam</h2>
+<p>Temples were expensive. They needed land grants, taxes, stone, skilled carvers and a stable kingdom to pay for it all. In the 1400s Majapahit was in trouble: there were royal succession fights, a civil war in the early part of the century, and growing rivals along the coast. By around 1527, the old kingdom was gone. No kingdom, no big temple budget.</p>
+<h2>2. New faith, new ports</h2>
+<p>At the same time, <strong>Islam</strong> was spreading through Java, carried along the trade routes to the busy ports of the north coast. Muslims weren’t newcomers: gravestones in the Majapahit capital itself show that Muslims lived there while the kingdom was still powerful. As coastal cities like Demak grew rich and Islamic, the money and prestige that once went into candi started going into mosques.</p>
+<aside class="ks"><b>Kancil says</b> Kingdoms change, faiths change, but Javanese builders still love a good brick gate.</aside>
+<h2>3. The builders didn’t disappear</h2>
+<p>Here’s the part that surprises people. The craft didn’t vanish; it changed address. The <strong>Menara Kudus</strong> mosque, founded in <strong>1549</strong>, has a red-brick minaret that looks remarkably like an East Javanese temple, with Majapahit-style split gates around it. At <strong>Sendang Duwur</strong> in Lamongan, a 16th-century mosque and cemetery have a carved gate with great wings, often compared to the Garuda. And the tiered roofs of the oldest Javanese mosques echo the tiered roofs of earlier shrines.</p>
+<p>In other words, the same skills, shapes and decorations carried on, now serving a new faith. Many people see this as a beautiful example of Javanese culture absorbing something new without throwing away the old.</p>
+<h2>4. And in Bali, they never stopped</h2>
+<p>Across the strait, Bali kept its Hindu tradition. Balinese temples (<em>pura</em>) are built differently from the old candi, mostly open courtyards with shrines, but the split gate, the <em>candi bentar</em>, is still built today. If you want to see a Majapahit-style gate in daily use, go to Bali.</p>
+<h2>So, why did it stop?</h2>
+<p>Some historians put the most weight on politics and money, others on religious change, others on trade and the shift of power to the coast. Most agree it was a mix. And one more question is still open: earlier, in the 10th century, the centre of power had already moved from Central to East Java, and scholars argue about whether volcanic eruptions, politics or something else was the cause.</p>
+<p>What’s your theory? Tell us in the comments. And next time you pass an old mosque with a brick gate, look closely. You might be looking at the last chapter of the candi story.</p>
+""",
+ sources=[('Menara Kudus Mosque (Wikipedia)', 'https://en.wikipedia.org/wiki/Menara_Kudus_Mosque'),
+          ('Menara Kudus (Archnet)', 'https://www.archnet.org/sites/4008'),
+          ('The mosque and cemetery of Sendang Duwur (Smarthistory)', 'https://smarthistory.org/sendang-duwur'),
+          ('Majapahit (Wikipedia)', 'https://en.wikipedia.org/wiki/Majapahit'),
+          ('The Candi Atlas: Candi Sukuh and Candi Cetho', 'https://thecandiatlas.org/temples/')]),
+id=dict(
+ title='Kenapa orang Jawa berhenti membangun candi?',
+ dek='Selama 800 tahun, raja-raja Jawa membangun candi. Lalu pada abad ke-15, pembangunannya berhenti. Atau sebenarnya hanya berganti rupa?',
+ body="""
+<p>Atlas ini memuat candi dari abad ke-4 sampai abad ke-15, lalu berhenti. Candi bertarikh yang terakhir berada tinggi di Gunung Lawu: Candi Sukuh dari sekitar 1437, dan Candi Cetho dengan angka tahun 1451 dan 1475. Setelah itu, tidak ada lagi candi batu besar yang dibangun di Jawa. Kenapa?</p>
+<p>Jawaban singkatnya: tidak ada yang “mematikan lampu” dalam sekali waktu. Beberapa perubahan besar terjadi bersamaan, dan para sejarawan masih berdiskusi seberapa besar pengaruh masing-masing.</p>
+<h2>1. Kerajaan yang kehabisan tenaga</h2>
+<p>Membangun candi itu mahal. Butuh tanah perdikan, pajak, batu, pemahat yang terampil, dan kerajaan yang stabil untuk membiayainya. Pada abad ke-15, Majapahit sedang goyah: ada perebutan takhta, perang saudara di awal abad itu, dan saingan yang makin kuat di pesisir. Sekitar tahun 1527, kerajaan lama itu sudah tidak ada. Tanpa kerajaan, tidak ada anggaran besar untuk candi.</p>
+<h2>2. Keyakinan baru, pelabuhan baru</h2>
+<p>Pada saat yang sama, <strong>Islam</strong> menyebar di Jawa, terbawa jalur perdagangan ke pelabuhan-pelabuhan ramai di pantai utara. Umat Islam bukan pendatang baru: nisan-nisan di ibu kota Majapahit sendiri menunjukkan bahwa sudah ada orang Islam yang tinggal di sana ketika kerajaan masih berjaya. Ketika kota pesisir seperti Demak tumbuh makmur dan menjadi pusat Islam, dana dan gengsi yang dulu dicurahkan untuk candi mulai beralih ke masjid.</p>
+<aside class="ks"><b>Kata Kancil</b> Kerajaan berganti, keyakinan berganti, tapi tukang bangunan Jawa tetap cinta gapura bata.</aside>
+<h2>3. Para pembangunnya tidak hilang</h2>
+<p>Bagian inilah yang sering mengejutkan. Keahliannya tidak lenyap, hanya pindah alamat. <strong>Masjid Menara Kudus</strong>, yang didirikan pada <strong>1549</strong>, punya menara bata merah yang sangat mirip candi Jawa Timur, dikelilingi gapura bentar bergaya Majapahit. Di <strong>Sendang Duwur</strong>, Lamongan, kompleks masjid dan makam dari abad ke-16 punya gapura berukir dengan sayap besar yang sering dibandingkan dengan Garuda. Atap bertingkat masjid-masjid tertua di Jawa pun mengingatkan pada atap tumpang bangunan suci sebelumnya.</p>
+<p>Dengan kata lain, keterampilan, bentuk, dan hiasan yang sama terus hidup, kini untuk keyakinan yang baru. Banyak orang melihatnya sebagai contoh indah bagaimana budaya Jawa menerima hal baru tanpa membuang yang lama.</p>
+<h2>4. Dan di Bali, tradisinya tidak pernah berhenti</h2>
+<p>Di seberang selat, Bali tetap memelihara tradisi Hindunya. Pura di Bali memang berbeda dari candi kuno, sebagian besar berupa halaman terbuka dengan bangunan-bangunan pelinggih, tapi gapura terbelahnya, <em>candi bentar</em>, masih dibangun sampai sekarang. Kalau ingin melihat gapura bergaya Majapahit yang masih dipakai sehari-hari, datanglah ke Bali.</p>
+<h2>Jadi, kenapa berhenti?</h2>
+<p>Sebagian sejarawan menekankan faktor politik dan ekonomi, sebagian lagi perubahan agama, yang lain menyoroti perdagangan dan bergesernya kekuasaan ke pesisir. Kebanyakan sepakat bahwa semuanya saling berkaitan. Ada satu pertanyaan lagi yang masih terbuka: jauh sebelumnya, pada abad ke-10, pusat kekuasaan sudah berpindah dari Jawa Tengah ke Jawa Timur, dan para ahli masih berdebat apakah penyebabnya letusan gunung, politik, atau hal lain.</p>
+<p>Bagaimana teorimu? Tulis di kolom komentar, ya. Dan lain kali kamu melewati masjid tua dengan gapura bata, perhatikan baik-baik. Bisa jadi kamu sedang melihat bab terakhir kisah candi.</p>
+""",
+ sources=[('Menara Kudus Mosque (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Menara_Kudus_Mosque'),
+          ('Menara Kudus (Archnet)', 'https://www.archnet.org/sites/4008'),
+          ('The mosque and cemetery of Sendang Duwur (Smarthistory)', 'https://smarthistory.org/sendang-duwur'),
+          ('Majapahit (Wikipedia)', 'https://id.wikipedia.org/wiki/Majapahit'),
+          ('The Candi Atlas: Candi Sukuh dan Candi Cetho', 'https://thecandiatlas.org/id/temples/')])),
+
+# ---------------------------------------------------------------- 10. Behind the scenes
+dict(slug='why-si-kancil', topic='behind', date='2026-12-26', kancil='hello',
+en=dict(
+ title='Why is our guide a mouse-deer? Meet Si Kancil',
+ dek='It isn’t a mouse, it isn’t a deer, and it’s the smallest hoofed animal on Earth. Here’s why it’s the perfect guide to the temples.',
+ body="""
+<p>If you’ve spent any time on The Candi Atlas, you’ve met him: a small brown animal with big ears, a red scarf and a little satchel, pointing at maps and looking amazed at temples. That’s <strong>Si Kancil</strong>. Here’s why he got the job.</p>
+<h2>A real animal, and a very small one</h2>
+<p>The kancil is a <strong>mouse-deer</strong>, also called a chevrotain. Despite the name, it’s neither a mouse nor a deer. It belongs to a family of its own, and the lesser mouse-deer is the <strong>smallest hoofed mammal in the world</strong>: roughly the size of a rabbit, about 45 cm long and around 2 kg. Mouse-deer have no antlers at all. Instead, the males have little tusk-like teeth. They live in the forests of Southeast Asia, including Sumatra and Kalimantan, and they’re shy, quick and most active at dawn and dusk.</p>
+<aside class="ks"><b>Kancil says</b> Smallest hoofed animal on Earth, biggest curiosity. You don’t need to be big to ask big questions.</aside>
+<h2>The cleverest character in Indonesian stories</h2>
+<p>In folk tales from Java, Sumatra and the Malay world, the kancil is the classic trickster: small and weak, but too clever to be caught. Most Indonesians grew up with his stories. In the most famous one, he wants to cross a river full of hungry crocodiles. So he tells them the king has ordered a count of all the crocodiles, and asks them to line up. Then he hops across their backs, counting “one, two, three…”, all the way to the other side. And of course there’s the song about the naughty kancil who steals cucumbers from the farmer’s garden.</p>
+<p>He isn’t always a good boy. But he always uses his head instead of his muscles, and that’s exactly what archaeology is about.</p>
+<h2>Why he’s the perfect guide</h2>
+<ul>
+<li><strong>He’s curious.</strong> History starts with a question: who built this, when, and why?</li>
+<li><strong>He’s clever.</strong> Archaeologists are detectives, piecing together clues from stones, inscriptions and broken pots.</li>
+<li><strong>He’s small.</strong> Temples are huge and history is long. A small guide makes it feel friendly, especially for children.</li>
+<li><strong>He’s from here.</strong> The kancil lives in Indonesian forests and Indonesian stories. A guide to Indonesian heritage should be Indonesian too.</li>
+</ul>
+<h2>His look</h2>
+<p>Our Si Kancil wears a red scarf with a batik-style pattern and carries a small satchel for notebooks, maps and the occasional stolen cucumber (we don’t ask). You’ll find him in different moods around the site and the free downloads: waving hello, pointing the way, curious with a question mark, and wide-eyed when a fact is just too good.</p>
+<p>Is there a pose you’d like to see? A temple you think he should visit next? Tell us in the comments. He’s always looking for his next adventure.</p>
+""",
+ sources=[('Lesser mouse-deer (Wikipedia)', 'https://en.wikipedia.org/wiki/Lesser_mouse-deer'),
+          ('Smallest ungulate (Guinness World Records)', 'https://www.guinnessworldrecords.com/world-records/83199-smallest-ungulate'),
+          ('Lesser Mousedeer (National Parks Board, Singapore)', 'https://biodiversitysg.nparks.gov.sg/our-biodiversity/mammals/ungulates-hoofed-animals/lesser-mousedeer/'),
+          ('Chevrotain (Wikipedia)', 'https://en.wikipedia.org/wiki/Chevrotain')]),
+id=dict(
+ title='Kenapa pemandu kita seekor kancil? Kenalan dengan Si Kancil',
+ dek='Bukan tikus, bukan rusa, dan merupakan hewan berkuku terkecil di dunia. Inilah alasan ia pemandu yang paling pas untuk menjelajah candi.',
+ body="""
+<p>Kalau kamu sudah sering mampir ke The Candi Atlas, pasti sudah bertemu dengannya: hewan kecil berwarna cokelat dengan telinga besar, syal merah, dan tas selempang mungil, yang suka menunjuk peta dan terkagum-kagum melihat candi. Dialah <strong>Si Kancil</strong>. Begini ceritanya sampai ia terpilih menjadi pemandu.</p>
+<h2>Hewan sungguhan, dan kecil sekali</h2>
+<p>Kancil dalam bahasa Inggris disebut <strong>mouse-deer</strong> atau chevrotain, “tikus-rusa”. Padahal ia bukan tikus, juga bukan rusa. Kancil punya keluarga sendiri, dan kancil kecil adalah <strong>mamalia berkuku terkecil di dunia</strong>: kira-kira sebesar kelinci, panjangnya sekitar 45 cm dengan berat sekitar 2 kg. Kancil sama sekali tidak bertanduk. Sebagai gantinya, kancil jantan punya taring kecil yang mencuat seperti gading mini. Kancil hidup di hutan-hutan Asia Tenggara, termasuk Sumatra dan Kalimantan. Hewan ini pemalu, gesit, dan paling aktif saat fajar dan senja.</p>
+<aside class="ks"><b>Kata Kancil</b> Hewan berkuku paling kecil, tapi rasa ingin tahunya paling besar. Tidak perlu bertubuh besar untuk bertanya hal-hal besar.</aside>
+<h2>Tokoh paling cerdik dalam dongeng kita</h2>
+<p>Dalam dongeng Jawa, Sumatra, dan dunia Melayu, kancil adalah tokoh cerdik yang klasik: kecil dan lemah, tapi terlalu pintar untuk ditangkap. Hampir semua orang Indonesia tumbuh dengan kisah-kisahnya. Dalam cerita yang paling terkenal, Kancil ingin menyeberangi sungai yang penuh buaya lapar. Ia lalu bilang bahwa raja memerintahkan agar semua buaya dihitung, dan meminta mereka berbaris. Kancil pun melompat di atas punggung mereka sambil menghitung “satu, dua, tiga…” sampai tiba di seberang. Belum lagi lagu tentang si kancil anak nakal yang suka mencuri ketimun di kebun Pak Tani.</p>
+<p>Ia memang tidak selalu anak baik. Tapi ia selalu memakai otaknya, bukan ototnya, dan justru itulah inti dari arkeologi.</p>
+<h2>Kenapa ia pemandu yang paling pas</h2>
+<ul>
+<li><strong>Ia penasaran.</strong> Sejarah selalu dimulai dari pertanyaan: siapa yang membangun ini, kapan, dan untuk apa?</li>
+<li><strong>Ia cerdik.</strong> Arkeolog adalah detektif yang merangkai petunjuk dari batu, prasasti, dan pecahan gerabah.</li>
+<li><strong>Ia kecil.</strong> Candi itu besar dan sejarah itu panjang. Pemandu yang mungil membuatnya terasa akrab, apalagi bagi anak-anak.</li>
+<li><strong>Ia asli dari sini.</strong> Kancil hidup di hutan Indonesia dan dalam cerita-cerita Indonesia. Pemandu warisan budaya Indonesia sudah sepantasnya orang, eh, hewan Indonesia juga.</li>
+</ul>
+<h2>Penampilannya</h2>
+<p>Si Kancil kita memakai syal merah bermotif batik dan membawa tas selempang kecil berisi buku catatan, peta, dan sesekali ketimun curian (kami tidak bertanya). Kamu bisa menemukannya dengan berbagai ekspresi di seluruh situs dan unduhan gratis: melambai menyapa, menunjuk arah, penasaran dengan tanda tanya, dan terbelalak kalau ada fakta yang terlalu seru.</p>
+<p>Ada gaya yang ingin kamu lihat? Atau candi yang menurutmu harus ia kunjungi berikutnya? Tulis di kolom komentar, ya. Si Kancil selalu mencari petualangan berikutnya.</p>
+""",
+ sources=[('Lesser mouse-deer (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Lesser_mouse-deer'),
+          ('Smallest ungulate (Guinness World Records)', 'https://www.guinnessworldrecords.com/world-records/83199-smallest-ungulate'),
+          ('Lesser Mousedeer (National Parks Board, Singapura)', 'https://biodiversitysg.nparks.gov.sg/our-biodiversity/mammals/ungulates-hoofed-animals/lesser-mousedeer/'),
+          ('Chevrotain (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Chevrotain')])),
 ]
