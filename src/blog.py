@@ -54,8 +54,35 @@ U = {
     foot='The Candi Atlas · dibuat oleh Alexia Brelière-Sulistyono · <a href="/id/">thecandiatlas.org</a>',
     desc='Blog The Candi Atlas: cerita, mitos, tips jalan-jalan, dan pertanyaan besar seputar candi kuno di Indonesia.'),
 }
+UPD = {'en': 'Updated', 'id': 'Diperbarui'}
 def tname(key, k): t = TOP[key]; return t[1] if k == 'en' else t[2]
-def purl(p, k): return (U[k]['blog']) + p['slug'] + '/'
+def purl(p, k): return U[k]['blog'] + (p['slug'] if k == 'en' else p.get('idslug', p['slug'])) + '/'
+LINKS = blog_posts.LINKS
+
+def linkify(body, k):
+    """Link the first mention of each temple in paragraphs and list items to its atlas page."""
+    pre = '/temples/' if k == 'en' else '/id/temples/'
+    parts = re.split(r'(<[^>]+>)', body); done = set(); stack = []
+    for i, part in enumerate(parts):
+        if part.startswith('<'):
+            m = re.match(r'<(/?)(\w+)', part)
+            if m:
+                tag = m.group(2).lower()
+                if m.group(1): 
+                    if tag in stack: stack.remove(tag)
+                elif tag in ('a', 'h2', 'h3', 'aside', 'b'): stack.append(tag)
+            continue
+        if stack: continue
+        spans = []
+        for phrase, slug in sorted(LINKS, key=lambda x: -len(x[0])):
+            if slug in done: continue
+            for m in re.finditer(r'(?<![\w-])' + re.escape(phrase) + r'(?![\w-])', part):
+                if all(m.end() <= x or m.start() >= y for x, y, _ in spans):
+                    spans.append((m.start(), m.end(), slug)); done.add(slug); break
+        for x, y, slug in sorted(spans, reverse=True):
+            part = part[:x] + f'<a href="{pre}{slug}/">{part[x:y]}</a>' + part[y:]
+        parts[i] = part
+    return ''.join(parts)
 
 CSS = BASE_CSS + r'''
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
@@ -131,7 +158,7 @@ ICON = {
  'sh': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></svg>',
 }
 
-def head(k, title, desc, here, other, og, extra=''):
+def head(k, title, desc, here, other, og, extra='', ogt=''):
     t = U[k]
     en_href = here if k == 'en' else other; id_href = here if k == 'id' else other
     return f'''<!doctype html>
@@ -139,12 +166,12 @@ def head(k, title, desc, here, other, og, extra=''):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)} · The Candi Atlas</title>
+<title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{BASE}{here}">
 <link rel="alternate" hreflang="en" href="{BASE}{en_href}"><link rel="alternate" hreflang="id" href="{BASE}{id_href}">
 <meta property="og:type" content="{'article' if extra else 'website'}"><meta property="og:site_name" content="The Candi Atlas">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
+<meta property="og:title" content="{esc(ogt or title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{BASE}{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="{BASE}{here}"><meta property="og:locale" content="{'en_GB' if k == 'en' else 'id_ID'}">
 <meta name="twitter:card" content="summary_large_image">
@@ -184,7 +211,7 @@ def index(k):
 function show(t){cs.forEach(c=>c.setAttribute("aria-pressed",c.dataset.t===t));ss.forEach(s=>s.hidden=t!=="all"&&s.dataset.t!==t)}
 cs.forEach(c=>c.onclick=()=>{show(c.dataset.t);history.replaceState(null,"",c.dataset.t==="all"?location.pathname:"#"+c.dataset.t)});
 const h=location.hash.slice(1);if(cs.some(c=>c.dataset.t===h))show(h)}</script>'''
-    return head(k, t['title'], t['desc'], t['blog'], other, f'/blog/og/blog-{k}.png') + f'''
+    return head(k, t['title'] + ' · The Candi Atlas', t['desc'], t['blog'], other, f'/blog/og/blog-{k}.png') + f'''
 <header class="hero"><div class="wrap hrow">
   <div class="hcard"><h1>{t['title']}</h1><p>{t['lead']}</p></div>
   <div class="kan"><img src="/kancil/point.webp" alt="Si Kancil" width="600" height="825"></div>
@@ -220,23 +247,30 @@ def article(p, k):
     others = sorted(others, key=lambda x: (x['topic'] != p['topic'], x['date']))[:3]
     reasons = ''.join(f'<option value="{v}">{esc(l)}</option>' for v, l in t['reasons'])
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": a['title'], "description": a['dek'], "inLanguage": k,
-          "datePublished": p['date'], "dateModified": p['date'], "image": BASE + og, "url": url, "mainEntityOfPage": url,
+          "datePublished": p['date'], "dateModified": p.get('updated', p['date']), "image": BASE + og, "url": url, "mainEntityOfPage": url,
           "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono", "url": BASE + ('/about/' if k == 'en' else '/id/about/')},
           "publisher": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
           "license": "https://creativecommons.org/licenses/by-nc/4.0/", "articleSection": tname(p['topic'], k)}
     cfg = json.dumps(dict(post=p['slug'], lang=k, url=url, title=a['title'], t={x: t[x] for x in
         ('cempty', 'csending', 'csend', 'cthanks', 'cerr', 'cslow', 'report', 'rwhy', 'rsend', 'rdone', 'copied')}, reasons=t['reasons']), ensure_ascii=False)
-    return head(k, a['title'], a['dek'], here, other, og,
-                f'<meta property="article:published_time" content="{p["date"]}"><meta property="article:section" content="{esc(tname(p["topic"], k))}">\n') + f'''
+    upd = p.get('updated', p['date'])
+    crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "The Candi Atlas", "item": BASE + t['home']},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": BASE + t['blog']},
+        {"@type": "ListItem", "position": 3, "name": tname(p['topic'], k), "item": BASE + t['blog'] + '#' + p['topic']},
+        {"@type": "ListItem", "position": 4, "name": a['title'], "item": url}]}
+    return head(k, a.get('seo', a['title']), a['dek'], here, other, og,
+                f'<meta property="article:published_time" content="{p["date"]}"><meta property="article:modified_time" content="{upd}"><meta property="article:section" content="{esc(tname(p["topic"], k))}">\n'
+                f'<script type="application/ld+json">{json.dumps(crumb, ensure_ascii=False)}</script>\n', ogt=a['title']) + f'''
 <header class="hero"><div class="wrap hrow">
   <div class="hcard"><p class="crumb"><a href="{t['blog']}">{t['crumb']}</a> › <a href="{t['blog']}#{p['topic']}">{esc(tname(p['topic'], k))}</a></p>
   <span class="tpill" style="background:{col}">{esc(tname(p['topic'], k))}</span>
   <h1 style="margin-top:12px">{esc(a['title'])}</h1><p class="dek">{esc(a['dek'])}</p>
-  <div class="ameta"><span>{t['by']}</span><span>{fdate(p['date'], k)}</span><span>{mins(a['body'])} {t['read']}</span></div></div>
+  <div class="ameta"><span>{t['by']}</span><span>{fdate(p['date'], k)}</span>{f'<span>{UPD[k]} {fdate(upd, k)}</span>' if upd != p['date'] else ''}<span>{mins(a['body'])} {t['read']}</span></div></div>
   <div class="kan"><img src="/kancil/{p['kancil']}.webp" alt="Si Kancil" width="600" height="825"></div>
 </div></header>
 <main class="wrap"><div class="art">
-  <article class="abody">{a['body'].strip()}</article>
+  <article class="abody">{linkify(a['body'].strip(), k)}</article>
   <section class="box src"><h2>{t['sources']}</h2><ol>{srcs}</ol></section>
   <section class="box" aria-labelledby="shh"><h2 id="shh">{t['share']}</h2><div class="sh">{share}</div><p class="shmsg" role="status"></p></section>
   <section class="box" id="comments" aria-labelledby="cmh"><h2 id="cmh">{t['comments']}<span class="count" id="ccount"></span></h2>
@@ -341,9 +375,22 @@ for k, pre in (('en', ''), ('id', 'id/')):
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(index(k))
     open(os.path.join(d, 'feed.xml'), 'w', encoding='utf-8').write(feed(k))
     for p in POSTS:
-        os.makedirs(os.path.join(d, p['slug']), exist_ok=True)
-        open(os.path.join(d, p['slug'], 'index.html'), 'w', encoding='utf-8').write(article(p, k))
+        name = p['slug'] if k == 'en' else p.get('idslug', p['slug'])
+        os.makedirs(os.path.join(d, name), exist_ok=True)
+        open(os.path.join(d, name, 'index.html'), 'w', encoding='utf-8').write(article(p, k))
 og_images()
+
+import shutil
+red = []
+for p in POSTS:
+    if p.get('idslug') and p['idslug'] != p['slug']:
+        old = os.path.join(DIST, 'id', 'blog', p['slug'])
+        if os.path.isdir(old): shutil.rmtree(old)
+        red.append(f"/id/blog/{p['slug']}/  /id/blog/{p['idslug']}/  301")
+        red.append(f"/id/blog/{p['slug']}  /id/blog/{p['idslug']}/  301")
+rf = os.path.join(DIST, '_redirects')
+keep = [l for l in (open(rf, encoding='utf-8').read().splitlines() if os.path.exists(rf) else []) if not l.startswith('/id/blog/')]
+open(rf, 'w', encoding='utf-8').write('\n'.join(keep + red) + '\n')
 
 # the article list the comment functions accept
 lib = os.path.join(HERE, '..', 'netlify', 'lib', 'blogposts.mts')

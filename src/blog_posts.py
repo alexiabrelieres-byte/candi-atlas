@@ -9,10 +9,16 @@ TOPICS = [
     ('behind', 'Behind the scenes', 'Di balik layar', '#F2C6A0'),
 ]
 
+LINKS = [('Candi Sambisari', 'candi-sambisari'), ('Candi Ijo', 'candi-ijo'), ('Plaosan Lor', 'candi-plaosan'), ('Candi Plaosan', 'candi-plaosan'),
+    ('Candi Penataran', 'candi-penataran'), ('Penataran', 'candi-penataran'), ('Candi Sukuh', 'candi-sukuh'), ('Candi Cetho', 'candi-cetho'),
+    ('Candi Kidal', 'candi-kidal'), ('Candi Brahu', 'candi-brahu'), ('Candi Singosari', 'candi-singosari'), ('Candi Sewu', 'candi-sewu'),
+    ('Ratu Boko', 'ratu-boko'), ('Prambanan', 'prambanan'), ('Borobudur', 'borobudur')]
+
 POSTS = [
 # ---------------------------------------------------------------- 1. Myths
-dict(slug='roro-jonggrang-prambanan', topic='myths', date='2026-12-26', kancil='curious',
+dict(slug='roro-jonggrang-prambanan', idslug='legenda-roro-jonggrang-prambanan', topic='myths', date='2026-12-26', kancil='curious',
 en=dict(
+ seo='Roro Jonggrang Legend vs the Real History of Prambanan',
  title='Built in one night? The real story behind Roro Jonggrang',
  dek='A furious prince, an army of spirits and a princess who outsmarted them all. Then there’s what the stones actually say.',
  body='''
@@ -39,6 +45,7 @@ en=dict(
           ('Prambanan Temple Compounds (UNESCO)', 'https://whc.unesco.org/en/list/642/'),
           ('Mitos dan legenda Candi Prambanan (Gramedia)', 'https://www.gramedia.com/literasi/mitos-dan-legenda-candi-prambanan/')]),
 id=dict(
+ seo='Legenda Roro Jonggrang dan Sejarah Asli Candi Prambanan',
  title='Dibangun dalam semalam? Kisah sebenarnya di balik Roro Jonggrang',
  dek='Pangeran yang marah, pasukan jin, dan putri cerdik yang mengakali mereka semua. Lalu, apa kata batu-batu candinya?',
  body='''
@@ -66,8 +73,9 @@ id=dict(
           ('Mitos dan legenda Candi Prambanan (Gramedia)', 'https://www.gramedia.com/literasi/mitos-dan-legenda-candi-prambanan/')])),
 
 # ---------------------------------------------------------------- 2. Daily life
-dict(slug='ancient-javanese-food', topic='life', date='2026-12-26', kancil='wow',
+dict(slug='ancient-javanese-food', idslug='makanan-jawa-kuno', topic='life', date='2026-12-26', kancil='wow',
 en=dict(
+ seo='What Did Ancient Javanese People Eat? Food in Inscriptions',
  title='What did ancient Javanese people eat? A party menu from 1,100 years ago',
  dek='Buffalo, gourami, dendeng and palm wine, written down on copper plates. Plus two mystery fish nobody can identify.',
  body='''
@@ -99,6 +107,7 @@ en=dict(
           ('Kepala Sima, Kuliner dan Status Sosial Masyarakat Jawa Kuno (TIMES Indonesia)', 'https://salatiga.times.co.id/news/berita/ff61p747je/Kepala-Sima-Kuliner-dan-Status-Sosial-Masyarakat-Jawa-Kuno'),
           ('Tuak dan Kawan-kawannya dalam Prasasti Jawa Kuno (Cremiera)', 'https://cremiera.id/cerita/minuman-dalam-prasasti-jawa-kuno/')]),
 id=dict(
+ seo='Makanan Jawa Kuno: Menu Pesta dalam Prasasti Abad ke-10',
  title='Orang Jawa Kuno makan apa? Menu pesta dari 1.100 tahun lalu',
  dek='Kerbau, gurami, dendeng, dan tuak, tercatat di lempeng tembaga. Ditambah dua jenis ikan misterius yang belum terpecahkan.',
  body='''
@@ -131,8 +140,9 @@ id=dict(
           ('Tuak dan Kawan-kawannya dalam Prasasti Jawa Kuno (Cremiera)', 'https://cremiera.id/cerita/minuman-dalam-prasasti-jawa-kuno/')])),
 
 # ---------------------------------------------------------------- 3. Travel
-dict(slug='visiting-borobudur', topic='travel', date='2026-12-26', kancil='point',
+dict(slug='visiting-borobudur', idslug='tips-berkunjung-ke-borobudur', topic='travel', date='2026-12-26', kancil='point',
 en=dict(
+ seo='Visiting Borobudur: Climbing Rules, Upanat Sandals and Tips',
  title='How to visit Borobudur without being that tourist',
  dek='Special sandals, timed climbs and one wish-granting myth you really shouldn’t try. A friendly guide to the new rules.',
  body='''
@@ -160,6 +170,7 @@ en=dict(
           ('Borobudur (Wikipedia)', 'https://en.wikipedia.org/wiki/Borobudur'),
           ('Borobudur Temple Compounds (UNESCO)', 'https://whc.unesco.org/en/list/592/')]),
 id=dict(
+ seo='Tips Berkunjung ke Borobudur: Aturan Naik dan Sandal Upanat',
  title='Cara berkunjung ke Borobudur tanpa jadi turis yang menyebalkan',
  dek='Sandal khusus, jadwal naik candi, dan satu mitos “pengabul permintaan” yang sebaiknya tidak dicoba. Panduan santai untuk aturan barunya.',
  body='''
@@ -188,8 +199,9 @@ id=dict(
           ('Kompleks Candi Borobudur (UNESCO)', 'https://whc.unesco.org/en/list/592/')])),
 
 # ---------------------------------------------------------------- 4. Big questions
-dict(slug='returned-heritage', topic='questions', date='2026-12-26', kancil='curious',
+dict(slug='returned-heritage', idslug='pemulangan-benda-bersejarah', topic='questions', date='2026-12-26', kancil='curious',
 en=dict(
+ seo='Who Owns Indonesia’s Heritage? Statues Returned Home',
  title='Who owns a temple’s past?',
  dek='Statues carried off in 1804, a goddess sent home in 1978 and a fossil that flew back in a suitcase. The long road home for Indonesia’s heritage.',
  body='''
@@ -223,6 +235,7 @@ en=dict(
           ('Prajnaparamita of Java (Wikipedia)', 'https://en.wikipedia.org/wiki/Prajnaparamita_of_Java'),
           ('Borobudur: later history (Wikipedia)', 'https://en.wikipedia.org/wiki/Borobudur')]),
 id=dict(
+ seo='Pemulangan Benda Bersejarah Indonesia dari Belanda',
  title='Siapa pemilik masa lalu sebuah candi?',
  dek='Arca yang dibawa pergi pada 1804, dewi yang pulang pada 1978, dan fosil yang terbang kembali di dalam koper. Perjalanan panjang warisan kita pulang ke rumah.',
  body='''
@@ -257,8 +270,9 @@ id=dict(
           ('Borobudur (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Borobudur')])),
 
 # ---------------------------------------------------------------- 5. Behind the scenes
-dict(slug='how-the-atlas-is-made', topic='behind', date='2026-12-26', kancil='hello',
+dict(slug='how-the-atlas-is-made', idslug='di-balik-layar-candi-atlas', topic='behind', date='2026-12-26', kancil='hello',
 en=dict(
+ seo='How The Candi Atlas Is Made: Sources, Dates and Maps',
  title='Behind the scenes: how a temple gets onto The Candi Atlas',
  dek='Inscriptions, arguments about dates, dashed pins and a lot of double-checking. Here’s what happens before a candi appears on the map.',
  body='''
@@ -284,6 +298,7 @@ en=dict(
           ('BRIN archaeology journals', 'https://ejournal.brin.go.id/'),
           ('Perpustakaan Nasional RI: temple catalogue', 'https://candi.perpusnas.go.id/')]),
 id=dict(
+ seo='Di Balik Layar The Candi Atlas: Sumber, Tahun, dan Peta',
  title='Di balik layar: bagaimana sebuah candi masuk ke The Candi Atlas',
  dek='Prasasti, perdebatan soal tahun, pin bergaris putus-putus, dan banyak sekali pengecekan ulang. Inilah yang terjadi sebelum sebuah candi muncul di peta.',
  body='''
@@ -311,8 +326,9 @@ id=dict(
 
 # ================================================================ second batch
 # ---------------------------------------------------------------- 6. Myths
-dict(slug='ken-arok-cursed-kris', topic='myths', date='2026-12-26', kancil='wow',
+dict(slug='ken-arok-cursed-kris', idslug='ken-arok-keris-mpu-gandring', topic='myths', date='2026-12-26', kancil='wow',
 en=dict(
+ seo='Ken Arok and the Cursed Kris of Mpu Gandring',
  title='Ken Arok and the cursed kris: ancient Java’s greatest soap opera',
  dek='A thief who became a king, a stolen queen and a blade that killed seven. How much of the story is true?',
  body="""
@@ -338,6 +354,7 @@ en=dict(
           ('Pararaton (Wikipedia)', 'https://en.wikipedia.org/wiki/Pararaton'),
           ('Ken Dedes (Wikipedia)', 'https://en.wikipedia.org/wiki/Ken_Dedes')]),
 id=dict(
+ seo='Ken Arok dan Kutukan Keris Mpu Gandring',
  title='Ken Arok dan keris terkutuk: sinetron terseru dari Jawa Kuno',
  dek='Begal yang menjadi raja, permaisuri yang direbut, dan keris yang menelan tujuh nyawa. Seberapa banyak yang benar-benar terjadi?',
  body="""
@@ -364,8 +381,9 @@ id=dict(
           ('Ken Dedes (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Ken_Dedes')])),
 
 # ---------------------------------------------------------------- 7. Daily life
-dict(slug='sanskrit-words-in-indonesian', topic='life', date='2026-12-26', kancil='point',
+dict(slug='sanskrit-words-in-indonesian', idslug='kata-serapan-sanskerta', topic='life', date='2026-12-26', kancil='point',
 en=dict(
+ seo='Sanskrit Words in Indonesian and Their Original Meanings',
  title='You speak a little Sanskrit every day (and don’t even know it)',
  dek='Why “love” once meant “worry”, a “head” was a skull and a “country” was a city. The temple-age words hiding in Indonesian.',
  body="""
@@ -394,6 +412,7 @@ en=dict(
           ('Kata Serapan Bahasa Sanskerta dalam Bahasa Indonesia (Arif Budi Wurianto, Universitas Muhammadiyah Malang)', 'https://ejournal.umm.ac.id/index.php/kembara/article/download/2610/3262/7320'),
           ('Bhinneka Tunggal Ika (Wikipedia)', 'https://en.wikipedia.org/wiki/Bhinneka_Tunggal_Ika')]),
 id=dict(
+ seo='Kata Serapan Sanskerta dalam Bahasa Indonesia dan Artinya',
  title='Tanpa sadar, kamu berbahasa Sanskerta setiap hari',
  dek='Kenapa “cinta” dulu berarti “pikiran”, “kepala” berarti tengkorak, dan “negara” berarti kota. Kata-kata zaman candi yang bersembunyi dalam bahasa Indonesia.',
  body="""
@@ -423,8 +442,9 @@ id=dict(
           ('Bhinneka Tunggal Ika (Wikipedia)', 'https://id.wikipedia.org/wiki/Bhinneka_Tunggal_Ika')])),
 
 # ---------------------------------------------------------------- 8. Travel
-dict(slug='underrated-candi', topic='travel', date='2026-12-26', kancil='point',
+dict(slug='underrated-candi', idslug='candi-yang-jarang-dikunjungi', topic='travel', date='2026-12-26', kancil='point',
 en=dict(
+ seo='5 Underrated Temples in Java: Sambisari, Ijo, Sukuh and More',
  title='Five temples most visitors skip (and shouldn’t)',
  dek='A temple dug out of five metres of volcanic ash, a pyramid on a misty mountain and the best sunset in Yogyakarta. No crowds included.',
  body="""
@@ -452,6 +472,7 @@ en=dict(
           ('Penataran (Wikipedia)', 'https://en.wikipedia.org/wiki/Penataran'),
           ('Sukuh (Wikipedia)', 'https://en.wikipedia.org/wiki/Sukuh')]),
 id=dict(
+ seo='5 Candi yang Jarang Dikunjungi: Sambisari, Ijo, Sukuh',
  title='Lima candi yang sering dilewatkan (padahal sayang sekali)',
  dek='Candi yang digali dari timbunan abu gunung setebal lima meter, piramida di gunung berkabut, dan matahari terbenam terbaik di Yogyakarta. Bebas antre.',
  body="""
@@ -480,8 +501,9 @@ id=dict(
           ('Sukuh (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Sukuh')])),
 
 # ---------------------------------------------------------------- 9. Big questions
-dict(slug='why-java-stopped-building-temples', topic='questions', date='2026-12-26', kancil='curious',
+dict(slug='why-java-stopped-building-temples', idslug='kenapa-candi-berhenti-dibangun', topic='questions', date='2026-12-26', kancil='curious',
 en=dict(
+ seo='Why Did Java Stop Building Hindu-Buddhist Temples?',
  title='Why did Java stop building temples?',
  dek='For 800 years, Javanese kings built candi. Then, in the 1400s, the building stopped. Or did it just change shape?',
  body="""
@@ -507,6 +529,7 @@ en=dict(
           ('Majapahit (Wikipedia)', 'https://en.wikipedia.org/wiki/Majapahit'),
           ('The Candi Atlas: Candi Sukuh and Candi Cetho', 'https://thecandiatlas.org/temples/')]),
 id=dict(
+ seo='Kenapa Candi Hindu-Buddha Berhenti Dibangun di Jawa?',
  title='Kenapa orang Jawa berhenti membangun candi?',
  dek='Selama 800 tahun, raja-raja Jawa membangun candi. Lalu pada abad ke-15, pembangunannya berhenti. Atau sebenarnya hanya berganti rupa?',
  body="""
@@ -533,8 +556,9 @@ id=dict(
           ('The Candi Atlas: Candi Sukuh dan Candi Cetho', 'https://thecandiatlas.org/id/temples/')])),
 
 # ---------------------------------------------------------------- 10. Behind the scenes
-dict(slug='why-si-kancil', topic='behind', date='2026-12-26', kancil='hello',
+dict(slug='why-si-kancil', idslug='mengenal-si-kancil', topic='behind', date='2026-12-26', kancil='hello',
 en=dict(
+ seo='Si Kancil: The Mouse-Deer Guide of The Candi Atlas',
  title='Why is our guide a mouse-deer? Meet Si Kancil',
  dek='It isn’t a mouse, it isn’t a deer, and it’s the smallest hoofed animal on Earth. Here’s why it’s the perfect guide to the temples.',
  body="""
@@ -561,6 +585,7 @@ en=dict(
           ('Lesser Mousedeer (National Parks Board, Singapore)', 'https://biodiversitysg.nparks.gov.sg/our-biodiversity/mammals/ungulates-hoofed-animals/lesser-mousedeer/'),
           ('Chevrotain (Wikipedia)', 'https://en.wikipedia.org/wiki/Chevrotain')]),
 id=dict(
+ seo='Mengenal Si Kancil, Pemandu The Candi Atlas',
  title='Kenapa pemandu kita seekor kancil? Kenalan dengan Si Kancil',
  dek='Bukan tikus, bukan rusa, dan merupakan hewan berkuku terkecil di dunia. Inilah alasan ia pemandu yang paling pas untuk menjelajah candi.',
  body="""
