@@ -31,7 +31,7 @@ MODELS = [
  dict(key='majapahit-palace', path={'en': '/palaces/majapahit/', 'id': '/id/istana/majapahit/'}, scene='scene_majapahit_palace.js', spots=PAL_SPOTS, txt=PAL_TXT, src=PAL_SOURCES,
       kingdom='Majapahit', era={'en': '14th century · East Java', 'id': 'Abad ke-14 · Jawa Timur'}, kancil='curious'),
  dict(key='muaro-jambi', path={'en': '/3d/muaro-jambi/', 'id': '/id/3d/muaro-jambi/'}, scene='scene_muarojambi.js', spots=MJ_SPOTS, txt=MJ_TXT, src=MJ_SOURCES,
-      kingdom='Melayu · Sriwijaya', era={'en': '7th–12th century · Jambi, Sumatra', 'id': 'Abad ke-7–12 · Jambi, Sumatra'}, kancil='visit'),
+      kingdom='Melayu · Sriwijaya', era={'en': 'Mainly 9th–14th century · Jambi, Sumatra', 'id': 'Terutama abad ke-9–14 · Jambi, Sumatra'}, kancil='visit'),
  dict(key='majapahit-neighbourhood', path={'en': '/3d/majapahit-neighbourhood/', 'id': '/id/3d/permukiman-majapahit/'}, scene='scene_trowulan.js', spots=TW_SPOTS, txt=TW_TXT, src=TW_SOURCES,
       kingdom='Majapahit', era={'en': '14th century · Trowulan', 'id': 'Abad ke-14 · Trowulan'}, kancil='hello'),
 ]
