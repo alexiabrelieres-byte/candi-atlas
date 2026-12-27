@@ -88,6 +88,8 @@ MINI = [
   'Sehari-di-Trowulan', 'Sehari di Trowulan', 'Jalan-jalan sehari di bekas ibu kota Majapahit: peta, jadwal, enam tempat dari Wringin Lawang sampai Candi Tikus, serta info tiket dan cara ke sana.', 'trowulan-day', 6),
  ('Whos-Who-in-Stone', 'Who’s Who in Stone', 'Be a statue detective: recognise Shiva, Vishnu, Durga, Ganesha and Prajnaparamita by what they hold. With a quiz at the end.',
   'Kenalan-dengan-Arca-Candi', 'Kenalan dengan Arca Candi', 'Jadilah detektif arca: kenali Siwa, Wisnu, Durga, Ganesha, dan Prajnaparamita dari benda yang mereka pegang. Ada kuisnya juga di halaman terakhir.', 'who', 8),
+ ('Taken', 'Taken', 'How the gods of Java’s temples were lost, and how some came home: a governor’s garden, a gift to a king, night thefts and the art market. A serious read for adults, with sources.',
+  'Yang-Hilang-dari-Candi', 'Yang Hilang dari Candi', 'Bagaimana arca-arca di Jawa lenyap, dan bagaimana sebagian akhirnya pulang: taman sang gubernur, hadiah untuk raja, pencurian malam hari, sampai pasar barang seni. Bacaan serius untuk orang dewasa, lengkap dengan sumbernya.', 'taken', 16),
 ]
 T = {
  'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Back to the atlas',

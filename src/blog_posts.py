@@ -205,9 +205,9 @@ dict(slug='returned-heritage', idslug='pemulangan-benda-bersejarah', topic='ques
 en=dict(
  seo='Who Owns Indonesia’s Heritage? Statues Returned Home',
  title='Who owns a temple’s past?',
- dek='Statues carried off in 1804, a goddess sent home in 1978 and a fossil that flew back in a suitcase. The long road home for Indonesia’s heritage.',
+ dek='Statues carried off in the early 1800s, a goddess sent home in 1978 and a fossil that flew back in a suitcase. The long road home for Indonesia’s heritage.',
  body='''
-<p>In 1804, a Dutch colonial official named <strong>Nicolaus Engelhard</strong> took a liking to some statues at Candi Singosari in East Java. So he had them removed and set up in the garden of his residence in Semarang, as you do. They were later shipped to the Netherlands, and for about two hundred years they stood in a museum in Leiden, a very long way from the temple they were made for.</p>
+<p>Some time between late 1802 and 1808, a Dutch colonial official named <strong>Nicolaus Engelhard</strong> took a liking to some statues at Candi Singosari in East Java. So he had them removed and set up in the garden of his residence in Semarang, as you do. They were later shipped to the Netherlands, and for about two hundred years they stood in a museum in Leiden, a very long way from the temple they were made for.</p>
 <p>Stories like this one are behind one of the biggest questions in heritage today: <strong>where do these objects belong?</strong></p>
 <h2>The goddess who came home first</h2>
 <p>The most famous early return is the <strong>Prajnaparamita</strong>, the serene goddess of wisdom from Singhasari, often linked by local tradition with Queen Ken Dedes. After a long stay in Leiden, the Netherlands returned her to Indonesia in <strong>1978</strong>, and she is now one of the treasures of the National Museum in Jakarta.</p>
@@ -239,9 +239,9 @@ en=dict(
 id=dict(
  seo='Pemulangan Benda Bersejarah Indonesia dari Belanda',
  title='Siapa pemilik masa lalu sebuah candi?',
- dek='Arca yang dibawa pergi pada 1804, dewi yang pulang pada 1978, dan fosil yang terbang kembali di dalam koper. Perjalanan panjang warisan kita pulang ke rumah.',
+ dek='Arca yang dibawa pergi pada awal abad ke-19, dewi yang pulang pada 1978, dan fosil yang terbang kembali di dalam koper. Perjalanan panjang warisan kita pulang ke rumah.',
  body='''
-<p>Pada 1804, seorang pejabat kolonial Belanda bernama <strong>Nicolaus Engelhard</strong> rupanya terpikat pada beberapa arca di Candi Singosari, Jawa Timur. Maka arca-arca itu ia bongkar dan pajang di taman rumah dinasnya di Semarang, seolah itu hal yang biasa. Kemudian arca-arca tersebut dikapalkan ke Belanda, dan selama kurang lebih dua ratus tahun berdiri di sebuah museum di Leiden, sangat jauh dari candi tempat asalnya.</p>
+<p>Antara akhir 1802 dan 1808, seorang pejabat kolonial Belanda bernama <strong>Nicolaus Engelhard</strong> rupanya terpikat pada beberapa arca di Candi Singosari, Jawa Timur. Maka arca-arca itu ia bongkar dan pajang di taman rumah dinasnya di Semarang, seolah itu hal yang biasa. Kemudian arca-arca tersebut dikapalkan ke Belanda, dan selama kurang lebih dua ratus tahun berdiri di sebuah museum di Leiden, sangat jauh dari candi tempat asalnya.</p>
 <p>Kisah seperti ini memunculkan salah satu pertanyaan terbesar dalam dunia warisan budaya saat ini: <strong>di mana sebenarnya benda-benda ini seharusnya berada?</strong></p>
 <h2>Sang dewi yang pulang lebih dulu</h2>
 <p>Pemulangan awal yang paling terkenal adalah arca <strong>Prajnaparamita</strong>, dewi kebijaksanaan yang begitu tenang dari Singhasari, yang oleh tradisi setempat sering dikaitkan dengan Ken Dedes. Setelah lama berada di Leiden, Belanda mengembalikannya ke Indonesia pada <strong>1978</strong>. Kini ia menjadi salah satu koleksi paling berharga di Museum Nasional, Jakarta.</p>
