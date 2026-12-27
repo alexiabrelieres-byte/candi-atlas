@@ -33,6 +33,7 @@ CSS = CSS0.replace('.art{max-width:760px;margin:0 auto}', '.art{max-width:760px;
 @keyframes ping{0%{opacity:.9;transform:scale(.8)}70%,100%{opacity:0;transform:scale(1.5)}}
 @media (prefers-reduced-motion:reduce){.hs::after{animation:none}}
 @media (max-width:620px){.dots{order:-1;width:100%;justify-content:center}.stepper .btn{flex:1;font-size:15px;padding:8px 10px}.hs{width:30px;height:30px;font-size:14px}.scene{padding:16px 14px}}
+.pw.tall{max-width:560px;margin:0 auto}.pw.small{max-width:800px;margin:0 auto}
 .swipe{display:none;font-size:13px;font-weight:700;margin:6px 0 0;opacity:.75}
 @media (max-width:620px){.pw.wide{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px}.pw.wide .pic{min-width:660px}.swipe{display:block}}
 .credit{font-size:12px;margin:8px 0 0;color:#4a4552}.credit a{color:inherit}
@@ -52,21 +53,25 @@ def images(S):
     src = os.path.join(HERE, 'relief_img'); outd = os.path.join(DIST, 'reliefs', 'img'); os.makedirs(outd, exist_ok=True)
     for p in S['panels']:
         f = os.path.join(src, p['file'] + '.jpg'); img = Image.open(f).convert('RGB'); p['size'] = img.size
-        for w in (1600, 800):
+        p['big'] = 800 if img.width <= 800 else 1600  # small photos are never enlarged
+        for w in ((800,) if p['big'] == 800 else (1600, 800)):
             o = os.path.join(outd, f"{p['file']}-{w}.webp")
             if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(f):
-                img.resize((w, round(img.height * w / img.width)), Image.LANCZOS).save(o, 'WEBP', quality=78, method=6)
+                (img if img.width <= w and p['big'] == 800 else img.resize((w, round(img.height * w / img.width)), Image.LANCZOS)).save(o, 'WEBP', quality=78, method=6)
     f = os.path.join(src, S['panels'][S.get('share', 0)]['file'] + '.jpg'); o = os.path.join(outd, S['slug'] + '-share.jpg')
     if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(f):
         img = Image.open(f).convert('RGB'); W, H = img.size; ch = round(W * 630 / 1200)
-        img.crop((0, max(0, (H - ch) // 2), W, max(0, (H - ch) // 2) + ch)).resize((1200, 630), Image.LANCZOS).save(o, 'JPEG', quality=86, optimize=True, progressive=True)
+        top = round(max(0, H - ch) * S.get('sharey', .5)); img.crop((0, top, W, top + ch)).resize((1200, 630), Image.LANCZOS).save(o, 'JPEG', quality=86, optimize=True, progressive=True)
 
 def page(S, k):
     t = S[k]; ok = 'id' if k == 'en' else 'en'; here = path(S, k); url = BASE + here; n = len(S['panels'])
-    cred = f'{t["photos"]}: <a href="{S.get("credit_url", CR["url"])}" rel="noopener" target="_blank">{CR["name"]}, {CR["site"]}</a> · <a href="{CR["licurl"]}" rel="license noopener" target="_blank">{CR["lic"]}</a>'
+    def credit(p):
+        c = p.get('credit') or {**CR, 'url': S.get('credit_url', CR['url'])}
+        return f'{t["photos"]}: <a href="{c["url"]}" rel="noopener" target="_blank">{c["name"]}, {c["site"]}</a> · <a href="{c["licurl"]}" rel="license noopener" target="_blank">{c["lic"]}</a>'
     scenes = ''
     for i, p in enumerate(S['panels'], 1):
-        a = p[k]; w, h = p['size']; h1 = round(h * 1600 / w)
+        a = p[k]; w, h = p['size']; big = p['big']; W1 = min(w, 800) if big == 800 else 1600; h1 = round(h * W1 / w); tall = h > w
+        sset = '' if big == 800 else f'srcset="/reliefs/img/{p["file"]}-800.webp 800w, /reliefs/img/{p["file"]}-1600.webp 1600w" sizes="(max-width:1080px) 100vw, 1000px" '
         btns = ''.join(f'<button type="button" class="hs" style="left:{s["x"]}%;top:{s["y"]}%" aria-pressed="false" data-j="{j}" aria-label="{j}. {esc(s[k][0])}">{j}</button>'
                        for j, s in enumerate(p['spots'], 1))
         notes = ''.join(f'<li id="n{i}-{j}"><b>{esc(s[k][0])}.</b> {esc(s[k][1])}</li>' for j, s in enumerate(p['spots'], 1))
@@ -74,8 +79,8 @@ def page(S, k):
         scenes += f'''<section class="scene{' cur' if i == 1 else ''}" id="scene-{i}" data-i="{i}" aria-labelledby="h{i}">
   <h2 id="h{i}"><span class="num">{t['scene']} {i} {t['of']} {n}</span>{esc(a['t'])}</h2>
   <p class="story">{esc(a['s'])}</p>
-  <div class="pw{' wide' if w / h > 2.2 else ''}"><figure class="pic"><img src="/reliefs/img/{p['file']}-1600.webp" srcset="/reliefs/img/{p['file']}-800.webp 800w, /reliefs/img/{p['file']}-1600.webp 1600w" sizes="(max-width:1080px) 100vw, 1000px" width="1600" height="{h1}" alt="{esc(alt)}" {'fetchpriority="high"' if i == 1 else 'loading="lazy"'} decoding="async">{btns}</figure></div>{f'<p class="swipe">{t["swipe"]}</p>' if w / h > 2.2 else ''}
-  <p class="credit">{cred}</p>
+  <div class="pw{' wide' if w / h > 2.2 else ' tall' if tall else ' small' if big == 800 else ''}"><figure class="pic"><img src="/reliefs/img/{p['file']}-{big}.webp" {sset}width="{W1}" height="{h1}" alt="{esc(alt)}" {'fetchpriority="high"' if i == 1 else 'loading="lazy"'} decoding="async">{btns}</figure></div>{f'<p class="swipe">{t["swipe"]}</p>' if w / h > 2.2 else ''}
+  <p class="credit">{credit(p)}</p>
   <div class="tip" aria-live="polite"><span class="hint">{t['how']} (1–{len(p['spots'])}).</span></div>
   <details class="notes"><summary>{t['all']}</summary><ol>{notes}</ol></details>
   <aside class="ks"><b>{t['kicker']}</b>{esc(a['k'])}</aside>
@@ -84,12 +89,12 @@ def page(S, k):
     srcs = ''.join(f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(nm)}</a></li>' for nm, u in S['sources'])
     og = f'/reliefs/img/{S["slug"]}-share.jpg'
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": t['title'], "description": t['dek'], "inLanguage": k, "url": url,
-          "mainEntityOfPage": url, "datePublished": "2026-12-26", "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "mainEntityOfPage": url, "datePublished": S.get("date", "2026-12-26"), "license": "https://creativecommons.org/licenses/by-nc/4.0/",
           "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono", "url": BASE + ('/about/' if k == 'en' else '/id/about/')},
           "publisher": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
           "about": [{"@type": "LandmarksOrHistoricalBuildings", "name": S['tname'], "url": BASE + tpath(S, k)}],
-          "image": [{"@type": "ImageObject", "contentUrl": f"{BASE}/reliefs/img/{p['file']}-1600.webp", "name": p[k]['t'], "creator": {"@type": "Person", "name": CR['name']},
-                     "creditText": f"{CR['name']}, {CR['site']}", "license": CR['licurl'], "acquireLicensePage": CR['url']} for p in S['panels']]}
+          "image": [{"@type": "ImageObject", "contentUrl": f"{BASE}/reliefs/img/{p['file']}-{p['big']}.webp", "name": p[k]['t'], "creator": {"@type": "Organization" if p.get('credit') else "Person", "name": p.get('credit', CR)['name']},
+                     "creditText": f"{p.get('credit', CR)['name']}, {p.get('credit', CR)['site']}", "license": p.get('credit', CR)['licurl'], "acquireLicensePage": p.get('credit', {}).get('url') or S.get('credit_url', CR['url'])} for p in S['panels']]}
     crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "The Candi Atlas", "item": BASE + U[k]['home']},
         {"@type": "ListItem", "position": 2, "name": TAG[k], "item": BASE + HOME[k]},

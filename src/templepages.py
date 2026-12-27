@@ -256,6 +256,15 @@ def run():
     return urls
 
 STORYBOX = {
+ 'candi-penataran': {
+  'en': '<h2>Stories in stone</h2><p>Follow Hanuman into Rawana’s city, one relief at a time: <a href="/reliefs/hanuman-penataran/" style="font-weight:800;color:inherit">Hanuman’s fiery mission →</a></p>',
+  'id': '<h2>Kisah di batu</h2><p>Ikuti Hanoman masuk ke kota Rahwana, relief demi relief: <a href="/id/relief/hanoman-candi-penataran/" style="font-weight:800;color:inherit">Misi berapi Hanoman →</a></p>'},
+ 'candi-kidal': {
+  'en': '<h2>Stories in stone</h2><p>Tap the Garuda reliefs and find out how he won his mother’s freedom: <a href="/reliefs/garudeya-kidal/" style="font-weight:800;color:inherit">Garuda frees his mother →</a></p>',
+  'id': '<h2>Kisah di batu</h2><p>Sentuh relief Garuda dan cari tahu bagaimana ia membebaskan ibunya: <a href="/id/relief/garudeya-candi-kidal/" style="font-weight:800;color:inherit">Garuda membebaskan ibunya →</a></p>'},
+ 'yeh-pulu': {
+  'en': '<h2>Stories in stone</h2><p>Meet the farmers and hunters of the rock wall and solve the puzzle: <a href="/reliefs/yeh-pulu-everyday-life/" style="font-weight:800;color:inherit">The mystery wall of Yeh Pulu →</a></p>',
+  'id': '<h2>Kisah di batu</h2><p>Berkenalanlah dengan para petani dan pemburu di dinding batu ini, lalu ikut menebak ceritanya: <a href="/id/relief/keseharian-yeh-pulu/" style="font-weight:800;color:inherit">Dinding misterius Yeh Pulu →</a></p>'},
  'candi-tinggi-muaro-jambi': {
   'en': '<h2>Explore it in 3D</h2><p>See this temple with its walls, moat and canals in our interactive reconstruction: <a href="/3d/muaro-jambi/" style="font-weight:800;color:inherit">Muaro Jambi in 3D →</a></p>',
   'id': '<h2>Jelajahi dalam 3D</h2><p>Lihat candi ini beserta pagar, parit, dan kanalnya dalam rekonstruksi interaktif kami: <a href="/id/3d/muaro-jambi/" style="font-weight:800;color:inherit">Muaro Jambi 3D →</a></p>'},
