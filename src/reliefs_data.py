@@ -282,7 +282,7 @@ PENATARAN = dict(
   seo='Penataran Temple Reliefs: Hanuman Sets Lanka on Fire',
   title='Hanuman’s fiery mission: the reliefs of Candi Penataran',
   dek='One monkey, one secret mission and one very bad idea about a tail. Tap six panels of the main temple at Penataran and follow Hanuman into Rawana’s city.',
-  intro='<p>Candi Penataran, near Blitar, is one of the largest temple complexes in East Java. On the lowest level of its main temple, dated to the 14th century, the Ramayana is told in stone. This version puts the spotlight on one hero: Hanuman, the white monkey. You follow it anticlockwise, with the temple on your left, the opposite of the Ramayana at Prambanan.</p><p>The style is different too. Look at the flat bodies, the faces in profile and the curling clouds that fill every gap: many people are reminded of wayang, the shadow puppets of Java. Tap a number to see who is who. Some faces are badly worn, so where we aren’t sure, we say so.</p>',
+  intro='<p>Candi Penataran, near Blitar, is one of the largest temple complexes in East Java. On the lowest level of its main temple, dated to the 14th century, the Ramayana is told in stone. This version puts the spotlight on one hero: Hanuman, the white monkey. You follow it anticlockwise, with the temple on your left, the opposite of the Ramayana at Prambanan.</p><p>The style is different too. Look at the flat bodies, the faces in profile and the curling clouds that fill every gap: many people are reminded of wayang, the shadow puppets of Java. Tap a number to see who is who. Some faces are badly worn, so you’ll see the word “probably” now and then.</p>',
   end_h='What happens next?',
   end='<p>In the panels that follow, the monkeys haul rocks to build a causeway across the sea, and the great battle begins. One level up, the walls tell another story: how Krishna won his bride.</p><p>Want to compare? The same moment, Hanuman’s burning tail, was carved at Prambanan about five hundred years earlier.</p>',
   links=[('Compare with Prambanan', '/reliefs/ramayana-prambanan/#scene-5'), ('See Candi Penataran in the atlas', '/temples/candi-penataran/'), ('More stories in stone', '/reliefs/')]),
@@ -290,7 +290,7 @@ PENATARAN = dict(
   seo='Relief Candi Penataran: Hanoman Membakar Alengka',
   title='Misi berapi Hanoman: relief Candi Penataran',
   dek='Seekor kera, sebuah misi rahasia, dan satu ide yang sangat buruk soal ekor. Sentuh enam panel di candi induk Penataran dan ikuti Hanoman masuk ke kota Rahwana.',
-  intro='<p>Candi Penataran di dekat Blitar adalah salah satu kompleks candi terbesar di Jawa Timur. Di tingkat paling bawah candi induknya, yang berasal dari abad ke-14, terpahat kisah Ramayana. Bintang utamanya di sini adalah Hanoman, si kera putih. Ceritanya dibaca berlawanan arah jarum jam, dengan candi di sebelah kiri kita, kebalikan dari Ramayana di Prambanan.</p><p>Gayanya pun berbeda. Lihat tubuh-tubuh yang pipih, wajah yang tampak dari samping, dan awan ikal yang mengisi setiap celah. Banyak orang langsung teringat pada wayang kulit. Sentuh angkanya untuk berkenalan dengan para tokohnya. Beberapa wajah sudah sangat aus, jadi kalau kami belum yakin, kami akan bilang.</p>',
+  intro='<p>Candi Penataran di dekat Blitar adalah salah satu kompleks candi terbesar di Jawa Timur. Di tingkat paling bawah candi induknya, yang berasal dari abad ke-14, terpahat kisah Ramayana. Bintang utamanya di sini adalah Hanoman, si kera putih. Ceritanya dibaca berlawanan arah jarum jam, dengan candi di sebelah kiri kita, kebalikan dari Ramayana di Prambanan.</p><p>Gayanya pun berbeda. Lihat tubuh-tubuh yang pipih, wajah yang tampak dari samping, dan awan ikal yang mengisi setiap celah. Banyak orang langsung teringat pada wayang kulit. Sentuh angkanya untuk berkenalan dengan para tokohnya. Beberapa wajah sudah sangat aus, jadi sesekali kamu akan menemukan kata “kemungkinan”.</p>',
   end_h='Lalu apa yang terjadi?',
   end='<p>Di panel-panel berikutnya, para kera mengangkut batu untuk membuat jalan di atas laut, dan perang besar pun dimulai. Naik satu tingkat, dindingnya bercerita tentang hal lain: bagaimana Kresna mendapatkan calon istrinya.</p><p>Mau membandingkan? Adegan yang sama, ekor Hanoman yang terbakar, sudah dipahat di Prambanan sekitar lima ratus tahun sebelumnya.</p>',
   links=[('Bandingkan dengan Prambanan', '/id/relief/ramayana-prambanan/#scene-5'), ('Lihat Candi Penataran di atlas', '/id/temples/candi-penataran/'), ('Kisah di batu lainnya', '/id/relief/')]),
@@ -306,7 +306,7 @@ PENATARAN = dict(
    spots=[
     dict(x=24, y=41, en=('Hanuman', 'Hanuman kneels before Sita. His face has worn away, but his big curly hairstyle is still clear.'), id=('Hanoman', 'Hanoman bersimpuh di hadapan Sinta. Wajahnya sudah aus, tetapi rambut ikalnya yang besar masih jelas.')),
     dict(x=33, y=56, en=('Hands together', 'He presses his palms together in the sembah, a gesture of deep respect. People still use it in Java and Bali.'), id=('Tangan menyembah', 'Kedua telapak tangannya dirapatkan dalam sikap sembah, tanda hormat yang masih kita kenal sampai sekarang.')),
-    dict(x=9, y=73, en=('A tail?', 'This long shape behind his back is probably his tail. Remember it. It will be important.'), id=('Ekor?', 'Bentuk panjang di belakang punggungnya ini kemungkinan ekornya. Ingat baik-baik, nanti penting.')),
+    dict(x=9, y=73, en=('His tail', 'This long shape behind his back is probably his tail. Remember it. It will be important.'), id=('Ekornya', 'Bentuk panjang di belakang punggungnya ini kemungkinan ekornya. Ingat baik-baik, nanti penting.')),
     dict(x=57, y=36, en=('Sita', 'Sita sits on a raised seat, leaning towards her visitor.'), id=('Sinta', 'Sinta duduk di tempat yang lebih tinggi, condong ke arah tamunya.')),
     dict(x=78, y=39, en=('Trijata', 'The woman behind her is probably Trijata, Rawana’s kind niece and Sita’s only friend here.'), id=('Trijata', 'Perempuan di belakangnya kemungkinan Trijata, keponakan Rahwana yang baik hati dan satu-satunya teman Sinta di sini.'))]),
   dict(file='penataran-2-garden',
@@ -327,8 +327,8 @@ PENATARAN = dict(
      k='Benarkah Hanoman kalah? Dalam banyak versi, ia sengaja membiarkan dirinya ditangkap supaya bisa bertemu langsung dengan Rahwana. Cerdik, kan?'),
    spots=[
     dict(x=33, y=29, en=('A powerful demon', 'Bulging eyes, flying hair and a very large chest. You can spot a rakshasa, a demon, straight away.'), id=('Raksasa yang perkasa', 'Mata melotot, rambut berkibar, dada bidang. Raksasa memang langsung kelihatan.')),
-    dict(x=70, y=36, en=('Someone with a crown', 'A noble figure in a tall crown. Is this Indrajit? The face is too worn to be sure.'), id=('Tokoh bermahkota', 'Seorang bangsawan dengan mahkota tinggi. Apakah ini Indrajit? Wajahnya terlalu aus untuk dipastikan.')),
-    dict(x=38, y=60, en=('Hanuman, tied up?', 'Follow this band of loops across the panel. It’s probably Hanuman, wrapped in the magic arrow and lying across the bearers.'), id=('Hanoman yang terikat?', 'Ikuti lilitan yang melintang di panel ini. Kemungkinan ini Hanoman, terbelit panah sakti dan dibaringkan di atas para pemikul.')),
+    dict(x=70, y=36, en=('Indrajit', 'The noble figure in the tall crown is probably Indrajit, Rawana’s son.'), id=('Indrajit', 'Tokoh bangsawan bermahkota tinggi ini kemungkinan Indrajit, putra Rahwana.')),
+    dict(x=38, y=60, en=('Hanuman, tied up', 'Follow this band of loops across the panel. It’s probably Hanuman, wrapped in the magic arrow and lying across the bearers.'), id=('Hanoman yang terikat', 'Ikuti lilitan yang melintang di panel ini. Kemungkinan ini Hanoman, terbelit panah sakti dan dibaringkan di atas para pemikul.')),
     dict(x=57, y=81, en=('Five bearers', 'Five little demons with bent knees do the carrying. It looks heavy.'), id=('Lima pemikul', 'Lima raksasa kecil memikul beban dengan lutut tertekuk. Kelihatannya berat.'))]),
   dict(file='penataran-4-tail-fire',
    en=dict(t='A very bad idea', s='Rawana wants to punish his prisoner. What does a monkey love most? His tail! So the demons set it on fire. Hanuman breaks free, and now he’s a monkey with a torch.',
@@ -338,7 +338,7 @@ PENATARAN = dict(
    spots=[
     dict(x=24, y=57, en=('Hanuman', 'This is probably Hanuman, on the left. His face is gone, but look down at his feet.'), id=('Hanoman', 'Yang di kiri ini kemungkinan Hanoman. Wajahnya sudah hilang, tetapi coba lihat ke arah kakinya.')),
     dict(x=30, y=89, en=('A very long tail', 'The tail winds across the ground like a snake.'), id=('Ekor yang sangat panjang', 'Ekornya meliuk-liuk di tanah seperti ular.')),
-    dict(x=51, y=40, en=('Fire!', 'Tongues of flame, carved like leaves. Is it a torch, or the burning tail itself? You decide.'), id=('Api!', 'Lidah api yang dipahat seperti dedaunan. Obor, atau ekornya sendiri yang terbakar? Menurutmu?')),
+    dict(x=51, y=40, en=('Fire!', 'Tongues of flame, carved like leaves. It’s probably the torch that set his tail alight.'), id=('Api!', 'Lidah api yang dipahat seperti dedaunan. Kemungkinan ini obor yang menyulut ekornya.')),
     dict(x=76, y=59, en=('A demon', 'This wild-haired figure with a big, richly decorated belly must be one of Rawana’s demons.'), id=('Raksasa', 'Sosok berambut liar dengan perut besar yang penuh hiasan ini pasti salah satu raksasa Rahwana.')),
     dict(x=40, y=25, en=('Flying sparks', 'Flames float through the air. This will not end well for the city.'), id=('Lidah api beterbangan', 'Nyala api melayang di udara. Nasib kota ini sudah bisa ditebak.'))]),
   dict(file='penataran-5-lanka-burns',
@@ -349,9 +349,9 @@ PENATARAN = dict(
    spots=[
     dict(x=18, y=33, en=('The flames', 'Long flames cover the whole roof and climb out of the picture.'), id=('Kobaran api', 'Api yang panjang menutupi seluruh atap, sampai keluar dari bidang gambar.')),
     dict(x=39, y=54, en=('The house', 'Under the fire you can still see the building, with its ringed wooden posts.'), id=('Rumahnya', 'Di bawah api, bangunannya masih terlihat, lengkap dengan tiang kayu bergelang-gelang.')),
-    dict(x=62, y=55, en=('Run!', 'A man looks back at the fire, his arm stretched out to the others. Perhaps he’s pulling someone along.'), id=('Lari!', 'Seorang lelaki menoleh ke arah api dengan lengan terulur. Mungkin ia sedang menarik seseorang.')),
+    dict(x=62, y=55, en=('Run!', 'A man looks back at the fire, his arm stretched out to the others. He’s probably pulling someone along.'), id=('Lari!', 'Seorang lelaki menoleh ke arah api dengan lengan terulur. Kemungkinan ia sedang menarik seseorang.')),
     dict(x=17, y=80, en=('Long hair', 'Someone has fallen, seen from behind, with long hair hanging loose.'), id=('Rambut terurai', 'Seseorang terjatuh membelakangi kita, rambut panjangnya terurai.')),
-    dict(x=84, y=67, en=('Someone small', 'A smaller figure waits at the edge. Perhaps a child.'), id=('Sosok yang lebih kecil', 'Sesosok tubuh yang lebih kecil menunggu di tepi. Mungkin seorang anak.'))]),
+    dict(x=84, y=67, en=('Someone small', 'A smaller figure waits at the edge, probably a child.'), id=('Sosok yang lebih kecil', 'Sesosok tubuh yang lebih kecil menunggu di tepi, kemungkinan seorang anak.'))]),
   dict(file='penataran-6-march',
    en=dict(t='The march to Alengka', s='Hanuman cools his tail in the sea, leaps home and tells Rama the good news: Sita is alive. The whole monkey army sets off for Alengka to bring her back.',
      k='In stone, important people are bigger. By that rule, the mouse-deer should be about ten metres tall.'),
@@ -359,7 +359,7 @@ PENATARAN = dict(
      k='Di relief, tokoh penting dibuat lebih besar. Kalau begitu aturannya, kancil seharusnya setinggi sepuluh meter.'),
    spots=[
     dict(x=29, y=57, en=('A monkey soldier', 'His monkey face is still easy to recognise.'), id=('Prajurit kera', 'Wajah keranya masih mudah dikenali.')),
-    dict(x=57, y=62, en=('A leader', 'A larger figure with a crown and jewellery: one of the leaders of the army. We don’t know which one, as the face is damaged.'), id=('Sang pemimpin', 'Sosok yang lebih besar, dengan mahkota dan perhiasan: salah satu pemimpin pasukan. Wajahnya rusak, jadi belum jelas siapa.')),
+    dict(x=57, y=62, en=('A leader', 'The larger figure with a crown and jewellery is probably one of the leaders of the monkey army.'), id=('Sang pemimpin', 'Sosok yang lebih besar, dengan mahkota dan perhiasan, kemungkinan salah satu pemimpin pasukan kera.')),
     dict(x=45, y=32, en=('Clouds', 'Thick, curling clouds roll above them. In East Java, sculptors rarely left a gap empty.'), id=('Awan', 'Awan ikal yang tebal bergulung di atas mereka. Pemahat Jawa Timur jarang membiarkan ada ruang kosong.'))]),
  ])
 
