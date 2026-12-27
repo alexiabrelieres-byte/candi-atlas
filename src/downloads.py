@@ -74,9 +74,18 @@ footer.wrap{border-top:2px solid var(--line);padding-block:22px 40px;font-size:1
 
 DLICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11 M7 10l5 5 5-5 M5 20h14"/></svg>'
 
+# mini books: (EN pdf, EN title, EN text, ID pdf, ID title, ID text, cover name, pages)
+MINI = [
+ ('How-to-Read-a-Temple', 'How to Read a Temple', 'A pocket guide for your next visit: how to tell a Hindu temple from a Buddhist one, what the faces above the door mean, which way to walk to follow the reliefs, and 12 things to find.',
+  'Cara-Membaca-Candi', 'Cara Membaca Candi', 'Panduan saku untuk dibawa ke candi: cara membedakan candi Hindu dan Buddha, arti wajah di atas pintu, arah berjalan untuk mengikuti cerita relief, dan 12 hal yang bisa dicari.', 'read', 8),
+ ('One-Day-in-Trowulan', 'One Day in Trowulan', 'A day trip through the old Majapahit capital: a map, a timetable, six stops from Wringin Lawang to Candi Tikus, and tips on tickets and getting there.',
+  'Sehari-di-Trowulan', 'Sehari di Trowulan', 'Jalan-jalan sehari di bekas ibu kota Majapahit: peta, jadwal, enam tempat dari Wringin Lawang sampai Candi Tikus, serta info tiket dan cara ke sana.', 'trowulan-day', 6),
+ ('Whos-Who-in-Stone', 'Who’s Who in Stone', 'Be a statue detective: recognise Shiva, Vishnu, Durga, Ganesha and Prajnaparamita by what they hold. With a quiz at the end.',
+  'Kenalan-dengan-Arca-Candi', 'Kenalan dengan Arca Candi', 'Jadilah detektif arca: kenali Siwa, Wisnu, Durga, Ganesha, dan Prajnaparamita dari benda yang mereka pegang. Ada kuisnya juga di halaman terakhir.', 'who', 8),
+]
 T = {
  'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Back to the atlas',
-   lead='Free ebooks, an activity book, colouring books, word cards, paper crafts and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
+   lead='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
    free='Free for everyone', bubble='Knowledge should be free for all!',
    h2='Ebooks', tagE='English edition', tagI='Indonesian edition',
    descE='An illustrated guide to the temples of Majapahit, with Si Kancil: kings and queens, the brick city of Trowulan, stories on the walls, mountain shrines, a timeline and eight detective tasks.',
@@ -86,6 +95,7 @@ T = {
    desc2I='The same book in Bahasa Indonesia.', meta2='52 pages · PDF · {mb} MB',
    desc3E='Become a time detective with Si Kancil: how archaeologists find, dig, study, rebuild and protect Indonesia’s lost places, with real discoveries from Liyangan, Candi Kedulan, Leang Karampuang and Wonoboyo, and activity pages to try at home.',
    desc3I='The same book in Bahasa Indonesia.', meta3='35 pages · PDF · {mb} MB',
+   h2n='Mini books', leadN='Short and phone-sized: read one on the way to the temple.', metaN='{n} pages · A5 PDF · {mb} MB',
    h2a='Activity book', tagAE='English edition', tagAI='Indonesian edition',
    descAE='An exercise for your imagination, for children aged 8 to 12. Invent your own kingdom, draw it, write its legends and join four pages into one big map. True stories from Indonesia’s past, from Kutai to Majapahit, help the ideas along.',
    metaA='24 pages · A4 PDF to print · {mb} MB',
@@ -108,10 +118,11 @@ T = {
    descTI='The same map of Trowulan in Bahasa Indonesia.', metaM='1 page · PDF to print · A3 or A4 (A3 is easier to read)', a3='A3', a4='A4',
    noteH='Free, and free to share', note='You may copy, print and share everything on this page, with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC 4.0. Please do not sell them, in print or as files. Picture credits are inside each file.',
    foot='The Candi Atlas · made by Alexia Brelière-Sulistyono · <a href="/">thecandiatlas.org</a>',
-   desc='Free ebooks, an activity book, colouring books, word cards, paper crafts and maps from The Candi Atlas to download, in English and Indonesian.'),
+   desc='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts and maps from The Candi Atlas to download, in English and Indonesian.'),
  'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Kembali ke atlas',
-   lead='E-book, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
+   lead='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
    free='Gratis untuk semua', bubble='Pengetahuan harus gratis untuk semua!',
+   h2n='Buku mini', leadN='Singkat dan pas di layar ponsel. Bisa dibaca di jalan menuju candi.', metaN='{n} halaman · PDF A5 · {mb} MB',
    h2='E-book', tagE='Edisi bahasa Inggris', tagI='Edisi bahasa Indonesia',
    descE='Panduan bergambar candi-candi Majapahit bersama Si Kancil, dalam bahasa Inggris.',
    descI='Panduan bergambar candi-candi Majapahit bersama Si Kancil: raja dan ratu, kota bata Trowulan, kisah di dinding candi, candi di gunung, lini masa, dan delapan tugas detektif.',
@@ -143,7 +154,7 @@ T = {
    descTI='Ibu kota Majapahit di masa kejayaannya, sekitar 1350–1389: kanal, kolam, perkiraan kawasan istana, dan 13 situs yang bisa dikunjungi sekarang, lengkap dengan garis waktu. Letak situs hanya perkiraan.', metaM='1 halaman · PDF untuk dicetak · A3 atau A4 (A3 lebih mudah dibaca)', a3='A3', a4='A4',
    noteH='Gratis, dan boleh dibagikan', note='Kamu boleh menyalin, mencetak, dan membagikan semua yang ada di halaman ini dengan menyebut The Candi Atlas, di bawah lisensi Creative Commons CC BY-NC 4.0. Mohon jangan dijual, baik cetak maupun berkas. Kredit gambar ada di dalam setiap berkas.',
    foot='The Candi Atlas · dibuat oleh Alexia Brelière-Sulistyono · <a href="/id/">thecandiatlas.org</a>',
-   desc='E-book, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
+   desc='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
 # Indonesian editions are described in Indonesian on both pages
 ID_DESC = ('descI', 'desc2I', 'desc3I', 'descAI', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI')
@@ -208,6 +219,11 @@ def page(k):
         for pdf, cv, ttl, tg, ds, m, bl in books)
     cards2 = mk(books2, t['meta2'])
     cards3 = mk(books3, t['meta3'])
+    mini = ''
+    for fe, te, de, fi, ti, di, cv, n in MINI:
+        e = (f'/downloads/{fe}.pdf', f'/downloads/mini-{cv}-en.webp', te, t['tagE'], de if k == 'en' else 'Buku mini yang sama dalam bahasa Inggris.', mb(fe + '.pdf'), 'en')
+        i = (f'/downloads/{fi}.pdf', f'/downloads/mini-{cv}-id.webp', ti, t['tagI'], di, mb(fi + '.pdf'), 'id')
+        mini += mk([e, i] if k == 'en' else [i, e], t['metaN'].replace('{n}', str(n)))
     en_cur = 'aria-current="true"' if k == 'en' else ''
     id_cur = 'aria-current="true"' if k == 'id' else ''
     en_href = t['here'] if k == 'en' else t['other']
@@ -242,6 +258,9 @@ def page(k):
   <div class="books">{cards}</div>
   <div class="books" style="margin-top:22px">{cards2}</div>
   <div class="books" style="margin-top:22px">{cards3}</div>
+  <h2 class="h2c" id="mini">{t['h2n']}</h2>
+  <p style="margin:-10px 0 18px;font-size:16px">{t['leadN']}</p>
+  <div class="books">{mini}</div>
   <h2 class="h2c">{t['h2a']}</h2>
   <div class="books">{acards}</div>
   <h2 class="h2c">{t['h2c']}</h2>
