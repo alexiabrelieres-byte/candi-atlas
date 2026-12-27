@@ -213,7 +213,7 @@ def make_images():
         if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(f):
             img = Image.open(f).convert('RGB'); W, H = img.size; ch = round(W * 630 / 1200)
             if ch > H: cw = round(H * 1200 / 630); img = img.crop(((W - cw) // 2, 0, (W - cw) // 2 + cw, H))
-            else: img = img.crop((0, (H - ch) // 2, W, (H - ch) // 2 + ch))
+            else: y = round((H - ch) * im['hero'].get('focus', .5)); img = img.crop((0, y, W, y + ch))
             img.resize((1200, 630), Image.LANCZOS).save(o, 'JPEG', quality=86, optimize=True, progressive=True)
 
 def figure(d, k, hero=False):
@@ -221,7 +221,7 @@ def figure(d, k, hero=False):
     srcset = f"/blog/img/{d['file']}-768.webp 768w, /blog/img/{d['file']}-1536.webp {w1}w"
     load = 'fetchpriority="high"' if hero else 'loading="lazy"'
     cap = d.get('c' + k, '')
-    small = f' style="max-width:{w1}px;margin:0 auto"' if w1 < 700 else ''
+    small = f' style="max-width:{w1}px;margin:0 auto"' if w1 < 700 else ' style="max-width:540px;margin-left:auto;margin-right:auto"' if h > w else ''
     return (f'<figure class="afig"{small}><img src="/blog/img/{d["file"]}-1536.webp" srcset="{srcset}" sizes="(max-width:800px) 100vw, 760px" '
             f'width="{w1}" height="{h1}" alt="{esc(d[k])}" {load} decoding="async">'
             f'<figcaption>{esc(cap)}<small>{PLBL[k] if d.get("label") == "photo" else ILBL[k]}</small></figcaption></figure>')
@@ -233,10 +233,14 @@ def place_inside(body, slug, k):
         body = body[:at] + figure(d, k) + '\n' + body[at:]
     return body
 
+def focus(p):
+    y = IMAGES[p['slug']]['hero'].get('focus')
+    return '' if y is None else f' style="object-position:50% {round(y * 100)}%"'
+
 def card(p, k):
     a = p[k]; col = TOP[p['topic']][3]
     return (f'<article class="pc"><div class="ph{" phw" if p["slug"] in IMAGES else ""}" style="background:{col}"><span class="tpill" style="background:#fbfbf5">{esc(tname(p["topic"], k))}</span>'
-            + (f'<img class="phi" src="/blog/img/{IMAGES[p["slug"]]["hero"]["file"]}-768.webp" alt="" width="768" height="512" loading="lazy">' if p['slug'] in IMAGES else f'<img src="/kancil/{p["kancil"]}.webp" alt="" width="120" height="120" loading="lazy">') + '</div>'
+            + (f'<img class="phi" src="/blog/img/{IMAGES[p["slug"]]["hero"]["file"]}-768.webp" alt="" width="768" height="512" loading="lazy"{focus(p)}>' if p['slug'] in IMAGES else f'<img src="/kancil/{p["kancil"]}.webp" alt="" width="120" height="120" loading="lazy">') + '</div>'
             f'<div class="pb"><h3><a href="{purl(p, k)}">{esc(a["title"])}</a></h3><p>{esc(a["dek"])}</p>'
             f'<span class="meta">{fdate(p["date"], k)} · {mins(a["body"])} {U[k]["read"]}</span></div></article>')
 

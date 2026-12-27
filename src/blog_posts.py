@@ -12,6 +12,8 @@ TOPICS = [
 LINKS = [('Candi Sambisari', 'candi-sambisari'), ('Candi Ijo', 'candi-ijo'), ('Plaosan Lor', 'candi-plaosan'), ('Candi Plaosan', 'candi-plaosan'),
     ('Candi Penataran', 'candi-penataran'), ('Penataran', 'candi-penataran'), ('Candi Sukuh', 'candi-sukuh'), ('Candi Cetho', 'candi-cetho'),
     ('Candi Kidal', 'candi-kidal'), ('Candi Brahu', 'candi-brahu'), ('Candi Singosari', 'candi-singosari'), ('Candi Sewu', 'candi-sewu'),
+    ('Tirta Empul', 'pura-tirta-empul'), ('Gunung Kawi', 'gunung-kawi'), ('Goa Gajah', 'goa-gajah'), ('Yeh Pulu', 'yeh-pulu'),
+    ('Bajang Ratu', 'candi-bajang-ratu'), ('Wringin Lawang', 'gapura-wringin-lawang'), ('Candi Gayatri', 'candi-gayatri-boyolangu'),
     ('Ratu Boko', 'ratu-boko'), ('Prambanan', 'prambanan'), ('Borobudur', 'borobudur')]
 
 POSTS = [
@@ -611,6 +613,353 @@ id=dict(
           ('Smallest ungulate (Guinness World Records)', 'https://www.guinnessworldrecords.com/world-records/83199-smallest-ungulate'),
           ('Lesser Mousedeer (National Parks Board, Singapura)', 'https://biodiversitysg.nparks.gov.sg/our-biodiversity/mammals/ungulates-hoofed-animals/lesser-mousedeer/'),
           ('Chevrotain (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Chevrotain')])),
+
+# ---------------------------------------------------------------- 11. Myths
+dict(slug='garuda-who-freed-his-mother', idslug='kisah-garudeya-candi-kidal', topic='myths', date='2026-12-27', kancil='wow',
+en=dict(
+ seo='Garudeya: The Garuda Story Carved at Candi Kidal',
+ title='Garuda’s rescue mission: a cheated bet, a pot of immortality and one determined son',
+ dek='He’s on the national emblem, the banknotes and the tail of a plane. But first, Garuda had to get his mother out of trouble.',
+ body="""
+<p>You’ve seen him a thousand times: wings spread, chest out, looking very official. But long before Garuda became Indonesia’s national emblem, he was a son with a family problem. And it all started with a horse’s tail.</p>
+<h2>Never bet against your sister</h2>
+<p>Two sisters, <strong>Winata</strong> and <strong>Kadru</strong>, are married to the same holy man. Winata is the mother of Garuda. Kadru is the mother of a great many snakes. (Family dinners must have been tense.)</p>
+<p>One day they argue about a divine horse. Winata says it’s pure white. Kadru says it has a black tail. They make a bet, and the loser will become the winner’s slave. Then Kadru finds out that she’s wrong. So she calls her children, and in the version told in Java and Bali, the snakes spray the tail with their venom until it turns black. Winata loses, and spends her days serving her own sister.</p>
+<h2>The price of freedom</h2>
+<p>When Garuda learns why his mother is a slave, he asks the snakes what it would take to free her. Their answer: bring us <em>amerta</em>, the elixir of immortality. It belongs to the gods, who are not known for lending it out.</p>
+<p>Garuda goes anyway. He fights his way to the elixir and meets <strong>Vishnu</strong>, and the two of them come to an agreement: Garuda may take it, and in return he’ll carry Vishnu on his back from then on. That’s why Vishnu rides a Garuda in so much of Javanese and Balinese art. It’s a career that began as a favour for his mum.</p>
+<p>He delivers the pot, and Winata is free. And the snakes? In a well-known ending, the gods take the elixir back before they can drink it. The snakes lick the sharp grass where the pot had stood, hoping for a drop, and split their tongues. They’ve been forked ever since.</p>
+<aside class="ks"><b>Kancil says</b> He fought the gods, tricked a thousand snakes and changed jobs, all for his mother. And you still haven’t called yours back.</aside>
+<h2>Three panels in a village near Malang</h2>
+<p>The best place to meet this Garuda is <strong>Candi Kidal</strong>, a slim, elegant temple east of Malang. It’s a memorial to <strong>Anusapati</strong>, the second king of Singhasari, who died in 1248. Around its base are three large carvings:</p>
+<ul>
+<li><strong>Garuda with the snakes</strong>, his troublesome cousins.</li>
+<li><strong>Garuda with the pot of elixir</strong>, the best preserved of the three.</li>
+<li><strong>Garuda carrying his mother</strong>, free at last.</li>
+</ul>
+<p>Start on the south side and walk <strong>anticlockwise</strong>, keeping the temple on your left. That direction is called <em>prasawya</em>, and it’s often linked with rites for the dead, which suits a royal memorial.</p>
+<h2>A message for Ken Dedes?</h2>
+<p>Why this story, on this temple? A popular explanation is that Anusapati wanted to honour and “free” his own mother, <strong>Ken Dedes</strong>. According to the <em>Pararaton</em>, a later chronicle, she was carried off by Ken Arok after he murdered her husband. If anyone in Javanese history deserved a Garuda, she did.</p>
+<p>It’s a beautiful idea, and it may even be right. But nobody carved an explanation next to the panels, so it stays an interpretation. What we can say is that someone chose this story, out of hundreds, for a king’s memorial: a son who wouldn’t give up on his mother.</p>
+<h2>From temple wall to national emblem</h2>
+<p>On <strong>11 February 1950</strong>, the young republic adopted the Garuda Pancasila, designed by Sultan Hamid II of Pontianak. Count his feathers and you get a date: 17 on each wing, 8 on the tail, 19 below the shield and 45 on the neck. That’s 17 August 1945, the day independence was proclaimed.</p>
+<p>A bird who won his mother’s freedom, on the emblem of a country that had just won its own. You could hardly ask for a better candidate.</p>
+""",
+ sources=[('Candi Kidal (National Library of Indonesia)', 'https://candi.perpusnas.go.id/temples_en/deskripsi-east_java-kidal_12'),
+          ('Relief Candi Kidal dan Singosari (Universitas Gadjah Mada)', 'https://luk.staff.ugm.ac.id/krci/37.html'),
+          ('The story of Garuda (NOW! Bali)', 'https://www.nowbali.co.id/garuda-2/'),
+          ('Myth of Garuda (EBSCO Research Starters)', 'https://www.ebsco.com/research-starters/religion-and-philosophy/myth-garuda'),
+          ('National emblem of Indonesia (Wikipedia)', 'https://en.wikipedia.org/wiki/National_emblem_of_Indonesia')]),
+id=dict(
+ seo='Kisah Garudeya di Candi Kidal: Garuda Membebaskan Ibunya',
+ title='Misi penyelamatan Garuda: taruhan curang, air keabadian, dan seorang anak yang pantang menyerah',
+ dek='Sekarang ia gagah di lambang negara. Tapi jauh sebelum itu, Garuda harus menolong ibunya dulu.',
+ body="""
+<p>Kamu pasti sudah ribuan kali melihatnya: sayap terbentang, dada tegap, wajah serius. Tapi jauh sebelum menjadi lambang negara, Garuda adalah seorang anak yang keluarganya sedang kacau. Dan semua bermula dari ekor kuda.</p>
+<h2>Jangan pernah bertaruh dengan saudara sendiri</h2>
+<p>Alkisah, dua bersaudara, <strong>Winata</strong> dan <strong>Kadru</strong>, menikah dengan resi yang sama. Winata adalah ibu Garuda, sedangkan Kadru adalah ibu dari banyak sekali ular. (Bisa dibayangkan suasana makan malamnya.)</p>
+<p>Suatu hari mereka berdebat soal seekor kuda kahyangan. Kata Winata, kuda itu putih mulus. Kata Kadru, ekornya hitam. Mereka pun bertaruh: siapa yang kalah harus menjadi budak yang menang. Belakangan Kadru sadar bahwa ia keliru. Bukannya mengaku, ia malah memanggil anak-anaknya. Dalam versi yang dikenal di Jawa dan Bali, para ular menyemburkan bisa ke ekor kuda itu sampai menghitam. Winata kalah, dan sejak itu harus melayani saudaranya sendiri.</p>
+<h2>Harga sebuah kebebasan</h2>
+<p>Begitu tahu kenapa ibunya diperbudak, Garuda bertanya kepada para ular: apa tebusannya? Jawabannya bukan main: <em>tirta amerta</em>, air keabadian milik para dewa. Tentu saja para dewa tidak meminjamkannya kepada sembarang orang.</p>
+<p>Garuda tetap berangkat. Ia bertarung sampai berhasil mendapatkan amerta, lalu bertemu <strong>Dewa Wisnu</strong>. Keduanya membuat kesepakatan: Garuda boleh membawa amerta itu, asalkan setelahnya ia bersedia menjadi tunggangan Wisnu. Itulah sebabnya dalam seni Jawa dan Bali, Wisnu sering digambarkan menunggang Garuda. Karier yang gemilang, dan semuanya berawal dari niat menolong ibu.</p>
+<p>Amerta diserahkan, Winata pun bebas. Lalu bagaimana dengan para ular? Dalam salah satu akhir cerita yang terkenal, para dewa keburu mengambil kembali amerta itu. Para ular hanya bisa menjilati rumput tajam bekas tempat kendinya, siapa tahu masih ada yang menetes. Lidah mereka terbelah, dan bercabang sampai sekarang.</p>
+<aside class="ks"><b>Kata Kancil</b> Garuda melawan para dewa, menghadapi ribuan ular, sampai ganti pekerjaan, semuanya demi ibu. Kamu sudah menelepon ibumu hari ini?</aside>
+<h2>Tiga panel di sebuah desa dekat Malang</h2>
+<p>Tempat terbaik untuk bertemu Garuda yang ini adalah <strong>Candi Kidal</strong>, candi ramping yang anggun di sebelah timur Malang. Candi ini dibangun untuk mengenang <strong>Anusapati</strong>, raja kedua Singhasari yang wafat pada 1248. Di sekeliling kakinya ada tiga relief besar:</p>
+<ul>
+<li><strong>Garuda bersama para ular</strong>, sepupu-sepupunya yang merepotkan.</li>
+<li><strong>Garuda membawa kendi amerta</strong>, panel yang paling utuh.</li>
+<li><strong>Garuda menggendong ibunya</strong>, yang akhirnya bebas.</li>
+</ul>
+<p>Mulailah dari sisi selatan, lalu berjalan <strong>berlawanan arah jarum jam</strong>, dengan candi di sebelah kirimu. Arah ini disebut <em>prasawya</em> dan sering dikaitkan dengan upacara kematian. Cocok untuk candi yang didirikan demi mengenang seorang raja.</p>
+<h2>Pesan untuk Ken Dedes?</h2>
+<p>Kenapa cerita ini yang dipilih? Penjelasan yang paling sering terdengar: Anusapati ingin memuliakan dan “membebaskan” ibunya sendiri, <strong>Ken Dedes</strong>. Menurut <em>Pararaton</em>, kitab yang ditulis jauh kemudian, Ken Dedes diperistri Ken Arok setelah suaminya dibunuh. Kalau ada tokoh sejarah Jawa yang layak ditolong Garuda, dialah orangnya.</p>
+<p>Gagasannya indah, dan bisa jadi memang benar. Tapi tidak ada tulisan apa pun di samping panel itu yang menjelaskannya, jadi ini tetap sebuah tafsir. Yang pasti, dari sekian banyak cerita, seseorang memilih yang satu ini untuk candi seorang raja: kisah anak yang tidak pernah menyerah demi ibunya.</p>
+<h2>Dari dinding candi ke lambang negara</h2>
+<p>Pada <strong>11 Februari 1950</strong>, republik yang masih muda ini menetapkan Garuda Pancasila, rancangan Sultan Hamid II dari Pontianak, sebagai lambang negara. Coba hitung bulunya: 17 helai di tiap sayap, 8 di ekor, 19 di bawah perisai, dan 45 di leher. Ya, 17 Agustus 1945.</p>
+<p>Burung yang merebut kebebasan ibunya, di lambang negeri yang baru saja merebut kemerdekaannya. Rasanya sulit mencari calon yang lebih pas.</p>
+""",
+ sources=[('Candi Kidal (Perpustakaan Nasional RI, bahasa Inggris)', 'https://candi.perpusnas.go.id/temples_en/deskripsi-east_java-kidal_12'),
+          ('Relief Candi Kidal dan Singosari (Universitas Gadjah Mada)', 'https://luk.staff.ugm.ac.id/krci/37.html'),
+          ('The story of Garuda (NOW! Bali, bahasa Inggris)', 'https://www.nowbali.co.id/garuda-2/'),
+          ('Myth of Garuda (EBSCO Research Starters, bahasa Inggris)', 'https://www.ebsco.com/research-starters/religion-and-philosophy/myth-garuda'),
+          ('National emblem of Indonesia (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/National_emblem_of_Indonesia')])),
+
+# ---------------------------------------------------------------- 12. Daily life
+dict(slug='majapahit-piggy-banks', idslug='celengan-majapahit', topic='life', date='2026-12-27', kancil='point',
+en=dict(
+ seo='Majapahit Piggy Banks: The Clay Celengan of Trowulan',
+ title='The people of Majapahit had piggy banks too (and also had to smash them)',
+ dek='Fat little clay boars with a slot in the back have been turning up at Trowulan for years. What were they saving for?',
+ body="""
+<p>Picture the capital of Majapahit, about 650 years ago. Red-brick walls, canals, a busy market. And at home, on a shelf or under a bed, a small round clay boar with a slot in its back, slowly getting heavier.</p>
+<p>It looks so familiar that it’s almost funny. Empires fall, languages change, and people still feed coins to a pig.</p>
+<h2>Small change from far away</h2>
+<p>To need a money box, you need money, and preferably small money. Majapahit had plenty: <strong>kepeng</strong>, round copper coins with a square hole in the middle, brought in from China in large numbers. Thread a string through the holes and you’ve got a wallet. Excavations at <strong>Trowulan</strong>, the old capital in East Java, still turn them up.</p>
+<p>Gold and silver were for big occasions. Kepeng were for vegetables, a snack, or the thing at the market you hadn’t planned to buy.</p>
+<h2>Enter the pig</h2>
+<p>Many terracotta boars with coin slots have been found around Trowulan, and today you’ll find them in museums from Jakarta to Oxford and New York. They’re full of character: puffed cheeks, bristly backs, short legs. Some even wear a chain with a bell, like a wild boar that has agreed to behave.</p>
+<p>The best known one, in the <strong>National Museum in Jakarta</strong>, was found in pieces and patiently put back together. That’s no surprise. These boxes had a way in but no way out, so sooner or later you had to choose between your savings and your pig.</p>
+<aside class="ks"><b>Kancil says</b> No lid, no key, no app. The original savings plan: you can have your money, but you’ll have to explain it to the pig.</aside>
+<h2>Not only pigs</h2>
+<p>The archaeologist Supratikno Rahardjo studied the money boxes of Trowulan and noted sheep, turtles, horses and elephants as well as pigs, plus jars and little human figures. The Los Angeles County Museum of Art even has one shaped like a boy’s head. Clearly, saving money called for a sense of humour.</p>
+<h2>So does “celengan” mean “pig thing”?</h2>
+<p>Indonesians still call a money box a <strong>celengan</strong>, and <em>celeng</em> is a wild boar. Case closed? Not quite. Supratikno points out that Old Javanese texts know <em>celeng</em> (boar) and <em>pacelengan</em> (pigsty), but not <em>celengan</em> as a money box. The name may have come along later. The pigs are Majapahit; the word might be younger.</p>
+<h2>What we still don’t know</h2>
+<ul>
+<li><strong>Were they the first in the world?</strong> You’ll often read that. They’re certainly among the oldest known pig-shaped ones, but old examples have been reported from Germany too, and the Greeks and Romans had money boxes in other shapes.</li>
+<li><strong>Whose idea was it?</strong> Historians have looked to China, to Europe and to Java itself. Nobody has settled it.</li>
+<li><strong>Were they all banks?</strong> Some of the boars have no slot at all. Perhaps they were gifts, offerings or toys, or simply nice to look at.</li>
+<li><strong>Why a pig?</strong> Pigs grow fat on scraps and have lots of piglets, which is roughly what everyone hopes their savings will do. It’s a good guess, but it’s still a guess.</li>
+</ul>
+<h2>Go and say hello</h2>
+<p>Most of what we know about Majapahit comes from kings, poems and temples. A broken clay pig tells you about everyone else: someone who counted small coins, had a plan, and one day picked up something heavy and went <em>crack</em>.</p>
+<p>You can see the famous boar at the National Museum in Jakarta, and more Majapahit terracotta at the museum in Trowulan. Combine it with the gates <strong>Bajang Ratu</strong> and <strong>Wringin Lawang</strong>, both close by. And tell us in the comments: what was your first celengan, and how long did it survive?</p>
+""",
+ sources=[('Standing Boar (The Metropolitan Museum of Art)', 'https://www.metmuseum.org/art/collection/search/39060'),
+          ('Head of a Boy in the Form of a Money Box (LACMA)', 'https://collections.lacma.org/object/45249'),
+          ('Artefak celengan, with Supratikno Rahardjo’s study (Good News From Indonesia)', 'https://www.goodnewsfromindonesia.id/2022/08/31/artefak-celengan-bukti-tradisi-menabung-masyarakat-indonesia-sejak-zaman-majapahit'),
+          ('Studying Majapahit ‘Piggy Banks’ (Ryan Mealiffe, University of Oxford)', 'https://medieval.ox.ac.uk/?p=4618'),
+          ('Majapahit Piggy Bank (Atlas Obscura)', 'https://www.atlasobscura.com/places/majapahit-piggy-bank-oxford')]),
+id=dict(
+ seo='Celengan Majapahit: Kisah Celengan Babi dari Trowulan',
+ title='Orang Majapahit juga punya celengan (dan juga harus memecahkannya)',
+ dek='Babi-babi gendut dari tanah liat dengan lubang koin di punggungnya banyak ditemukan di Trowulan. Mereka menabung untuk apa, ya?',
+ body="""
+<p>Bayangkan ibu kota Majapahit sekitar 650 tahun lalu. Tembok bata merah, kanal, pasar yang ramai. Lalu di sudut sebuah rumah, ada babi kecil dari tanah liat dengan lubang di punggungnya, yang makin hari makin berat.</p>
+<p>Rasanya akrab sekali, sampai agak lucu. Kerajaan boleh runtuh, bahasa boleh berubah, tapi orang tetap saja memberi makan babi dengan uang receh.</p>
+<h2>Uang receh dari negeri jauh</h2>
+<p>Supaya bisa menabung receh, harus ada recehnya dulu. Majapahit punya banyak: <strong>uang kepeng</strong>, koin tembaga bundar berlubang persegi yang didatangkan dari Cina dalam jumlah besar. Masukkan tali ke lubangnya, jadilah dompet. Penggalian di <strong>Trowulan</strong>, bekas ibu kota Majapahit di Jawa Timur, masih terus menemukannya.</p>
+<p>Emas dan perak dipakai untuk urusan besar. Kepeng untuk urusan sehari-hari: sayur, jajanan, atau barang di pasar yang sebenarnya tidak ada dalam rencana.</p>
+<h2>Lalu datanglah si babi</h2>
+<p>Banyak celengan babi dari terakota ditemukan di sekitar Trowulan. Sekarang mereka tersimpan di berbagai museum, dari Jakarta sampai Oxford dan New York. Wajahnya penuh karakter: pipi menggembung, bulu tengkuk berdiri, kaki pendek. Ada pula yang memakai kalung berlonceng, seperti celeng liar yang akhirnya mau diajak berdamai.</p>
+<p>Yang paling terkenal ada di <strong>Museum Nasional, Jakarta</strong>. Waktu ditemukan, celengan itu hancur berkeping-keping, lalu disusun kembali dengan sabar. Tidak heran. Uang bisa masuk, tapi tidak ada jalan keluarnya. Cepat atau lambat, pemiliknya harus memilih: tabungannya atau babinya.</p>
+<aside class="ks"><b>Kata Kancil</b> Tanpa tutup, tanpa kunci, tanpa aplikasi. Uangnya boleh diambil kapan saja, asal kamu tega sama babinya.</aside>
+<h2>Bukan cuma babi</h2>
+<p>Arkeolog Supratikno Rahardjo, yang meneliti celengan Trowulan, mencatat bentuk domba, kura-kura, kuda, dan gajah selain babi. Ada juga yang berbentuk guci dan sosok manusia kecil. Museum LACMA di Los Angeles bahkan menyimpan celengan berbentuk kepala anak laki-laki. Rupanya sejak dulu menabung memang perlu selera humor.</p>
+<h2>Jadi, “celengan” dari kata “celeng”?</h2>
+<p>Kedengarannya jelas sekali: <em>celeng</em> berarti babi hutan, tinggal ditambah akhiran. Ternyata belum tentu sesederhana itu. Menurut Supratikno, bahasa Jawa Kuno mengenal kata <em>celeng</em> dan <em>pacelengan</em> (kandang babi), tetapi tidak mengenal <em>celengan</em> dalam arti tempat menyimpan uang. Mungkin sebutan itu baru muncul belakangan. Babinya dari zaman Majapahit, namanya bisa jadi lebih muda.</p>
+<h2>Yang masih jadi teka-teki</h2>
+<ul>
+<li><strong>Apakah ini celengan babi pertama di dunia?</strong> Banyak yang bilang begitu. Yang jelas, celengan ini termasuk yang tertua. Tapi celengan babi kuno juga dilaporkan ditemukan di Jerman, dan orang Yunani serta Romawi sudah punya kotak uang dengan bentuk lain.</li>
+<li><strong>Siapa yang punya ide?</strong> Ada yang menengok ke Cina, ada yang ke Eropa, ada pula yang yakin idenya lahir di Jawa. Belum ada kata sepakat.</li>
+<li><strong>Apakah semuanya untuk menabung?</strong> Beberapa babi sama sekali tidak berlubang. Mungkin hadiah, sesaji, mainan, atau sekadar pajangan.</li>
+<li><strong>Kenapa babi?</strong> Babi cepat gemuk walau hanya diberi makanan sisa, dan anaknya banyak. Kira-kira begitulah harapan semua orang terhadap tabungannya. Tebakan yang masuk akal, tapi tetap tebakan.</li>
+</ul>
+<h2>Mampir, yuk</h2>
+<p>Kebanyakan kisah Majapahit datang dari raja, kakawin, dan candi. Pecahan celengan bercerita tentang yang lain: seseorang yang menghitung uang receh, punya keinginan, lalu suatu hari mengambil benda berat dan… <em>prak!</em></p>
+<p>Celengan terkenal itu bisa kamu lihat di Museum Nasional, Jakarta. Koleksi terakota Majapahit lainnya ada di museum di Trowulan, tidak jauh dari gapura <strong>Bajang Ratu</strong> dan <strong>Wringin Lawang</strong>. Kalau kamu, celengan pertamamu bentuknya apa? Dan bertahan berapa lama? Ceritakan di kolom komentar, ya.</p>
+""",
+ sources=[('Standing Boar (The Metropolitan Museum of Art, bahasa Inggris)', 'https://www.metmuseum.org/art/collection/search/39060'),
+          ('Head of a Boy in the Form of a Money Box (LACMA, bahasa Inggris)', 'https://collections.lacma.org/object/45249'),
+          ('Artefak celengan, memuat kajian Supratikno Rahardjo (Good News From Indonesia)', 'https://www.goodnewsfromindonesia.id/2022/08/31/artefak-celengan-bukti-tradisi-menabung-masyarakat-indonesia-sejak-zaman-majapahit'),
+          ('Studying Majapahit ‘Piggy Banks’ (Ryan Mealiffe, University of Oxford, bahasa Inggris)', 'https://medieval.ox.ac.uk/?p=4618'),
+          ('Majapahit Piggy Bank (Atlas Obscura, bahasa Inggris)', 'https://www.atlasobscura.com/places/majapahit-piggy-bank-oxford')])),
+
+# ---------------------------------------------------------------- 13. Travel
+dict(slug='ancient-bali-in-a-day', idslug='wisata-bali-kuno-sehari', topic='travel', date='2026-12-27', kancil='point',
+en=dict(
+ seo='Ancient Bali in a Day: 4 Temples and Reliefs Near Ubud',
+ title='Ancient Bali in a day: holy water, royal cliffs, a demon’s mouth and a very long wall',
+ dek='Four places near Ubud that were already old when Majapahit arrived, or not far off. Beach club optional.',
+ body="""
+<p>Most people come to Bali for the beaches, the rice fields and the smoothie bowls. All fine choices. But an easy drive from Ubud, in the valleys of the <strong>Pakerisan</strong> and <strong>Petanu</strong> rivers, there’s an older island: springs, caves and cliffs carved up to a thousand years ago.</p>
+<p>Here’s a route that fits into one day, with time for lunch.</p>
+<h2>1. Early morning: Tirta Empul</h2>
+<p>Go first thing, because this holy spring gets busy. An inscription kept in the nearby village of Manukaya records that pools were made here in the 960s, under King Jayasingha Warmadewa. The water has been in use ever since. That’s more than a thousand years of people standing in the same cold spring.</p>
+<p>If you’d like to join the purification bath, called <em>melukat</em>, treat it as a prayer and not as a photo shoot. Rent the bathing sarong, watch how others do it, and ask the temple staff which spouts to skip: some are reserved for rites for the dead.</p>
+<h2>2. Late morning: Gunung Kawi</h2>
+<p>A few minutes down the road, about <strong>300 steps</strong> lead down to the river. At the bottom, ten temple fronts have been carved straight into the rock. They’re not buildings; they’re cliffs shaped like buildings. They date from the 11th century and are thought to be memorials for King Anak Wungsu and his queens.</p>
+<p>Look for the small cells cut into the rock nearby, where hermits once stayed. Then look back at the 300 steps, and remember that they also go up.</p>
+<aside class="ks"><b>Kancil says</b> Going down 300 steps: philosophy. Going up 300 steps: cardio.</aside>
+<h2>3. After lunch: Goa Gajah</h2>
+<p>Drive south towards Bedulu for the famous “Elephant Cave”, where you enter through the wide-open mouth of a carved demon. Don’t look for elephants. The name may come from the statue of Ganesha inside, or from someone long ago who thought the face looked like one. Legend prefers a third version: the giant <strong>Kebo Iwa</strong> scratched the whole thing out with his fingernail.</p>
+<p>The cave has been known to archaeologists since 1923, but the bathing pools in front of it stayed hidden until 1954. Walk down to the stream as well. There you’ll find Buddhist carvings, a few minutes from Shiva’s symbols in the cave. Hindu and Buddhist, side by side.</p>
+<h2>4. Late afternoon: Yeh Pulu</h2>
+<p>This is the one most people miss, and it might become your favourite. About a kilometre from Goa Gajah, among the rice fields, is a rock wall <strong>25 metres long and 2 metres high</strong>, covered in nearly life-size people. A man carries jars on a pole. A hunter on horseback attacks a boar. Someone holds on to a horse’s tail.</p>
+<p>What’s it about? Good question. Some researchers see ordinary life and everyday heroes, and others see the story of Krishna. Its age isn’t certain either, though the 14th or 15th century is the usual guess. You’ll probably have the wall to yourself, so take your time and come up with your own theory.</p>
+<h2>Before you go</h2>
+<ul>
+<li><strong>Dress:</strong> wear a sarong and sash, and cover your shoulders. They’re usually lent or rented out at the entrance.</li>
+<li><strong>Tickets:</strong> guides from late 2026 give about Rp 75,000 for foreign adults at Tirta Empul, Rp 50,000–75,000 at Gunung Kawi, Rp 50,000 at Goa Gajah and Rp 30,000 at Yeh Pulu. Indonesian visitors pay less. Prices change, so check on the day and bring cash.</li>
+<li><strong>Hours:</strong> the bigger sites open from about 8:00 until late afternoon, and can change on holy days. Everything closes for Nyepi, the Day of Silence.</li>
+<li><strong>Manners:</strong> these are living temples. Don’t step over offerings, don’t climb on anything carved, and never stand higher than a priest. By Balinese custom, women who are menstruating are asked not to enter temples.</li>
+<li><strong>Getting around:</strong> hire a driver for the day. The four sites are close together, but not close enough for flip-flops.</li>
+</ul>
+<h2>If you only have half a day</h2>
+<p>Do Gunung Kawi early, then Yeh Pulu. One will make you feel tiny, the other will make you feel at home. And if you work out what that wall is about, the comments are open. A lot of archaeologists would like to know.</p>
+""",
+ sources=[('Cultural Landscape of Bali Province (UNESCO)', 'https://whc.unesco.org/en/list/1194/'),
+          ('Tirta Empul tickets and entrance fee', 'https://tirta-empul.org/tickets/'),
+          ('Goa Gajah (Wikipedia)', 'https://en.wikipedia.org/wiki/Goa_Gajah'),
+          ('Exploring Yeh Pulu Relief (I Wayan Adnyana et al., Mudra, 2017)', 'https://media.neliti.com/media/publications/195190-EN-exploring-yeh-pulu-relief-an-iconography.pdf'),
+          ('Gaya Seni Relief Yeh Pulu (Kadek Dedy Prawirajaya and Heri Purwanto, Kalpataru, 2021)', 'https://ejournal.brin.go.id/kalpataru/article/view/2700'),
+          ('Bali entrance fees 2026 (Ubud Center)', 'https://www.ubudcenter.com/bali-entrance-fees/')]),
+id=dict(
+ seo='Wisata Bali Kuno Sehari: 4 Situs Bersejarah Dekat Ubud',
+ title='Bali kuno dalam sehari: mata air suci, tebing para raja, mulut raksasa, dan dinding penuh cerita',
+ dek='Empat tempat di sekitar Ubud yang usianya sudah berabad-abad. Pantainya besok saja.',
+ body="""
+<p>Kebanyakan orang ke Bali untuk pantai, sawah, dan kafe-kafenya. Tidak salah. Tapi tidak jauh dari Ubud, di lembah <strong>Sungai Pakerisan</strong> dan <strong>Sungai Petanu</strong>, ada Bali yang jauh lebih tua: mata air, gua, dan tebing yang sebagian sudah dipahat seribu tahun lalu.</p>
+<p>Rute ini cukup untuk sehari, sudah termasuk makan siang.</p>
+<h2>1. Pagi-pagi: Tirta Empul</h2>
+<p>Datanglah sepagi mungkin, karena mata air suci ini cepat ramai. Sebuah prasasti yang disimpan di Desa Manukaya mencatat pembuatan kolam di sini pada tahun 960-an, di masa Raja Jayasingha Warmadewa. Airnya dipakai terus sampai hari ini. Artinya, sudah seribu tahun lebih orang berdiri kedinginan di mata air yang sama.</p>
+<p>Kalau ingin ikut <em>melukat</em>, ingatlah bahwa ini doa, bukan sesi foto. Sewa kain khusus untuk masuk kolam, perhatikan urutannya, dan tanyakan kepada petugas pura pancuran mana yang harus dilewati, karena ada yang khusus untuk upacara kematian.</p>
+<h2>2. Menjelang siang: Gunung Kawi</h2>
+<p>Beberapa menit dari sana, sekitar <strong>300 anak tangga</strong> turun ke arah sungai. Di bawah, sepuluh candi dipahat langsung di dinding tebing. Jadi bukan bangunan yang didirikan, melainkan tebing yang dibentuk menjadi bangunan. Usianya dari abad ke-11, dan diduga dibuat untuk mengenang Raja Anak Wungsu beserta para permaisurinya.</p>
+<p>Perhatikan juga ceruk-ceruk kecil di sekitarnya, tempat para pertapa dulu tinggal. Setelah itu, tengoklah ke atas. Ya, 300 anak tangga tadi harus dinaiki lagi.</p>
+<aside class="ks"><b>Kata Kancil</b> Turun 300 anak tangga: merenungi hidup. Naik 300 anak tangga: menyesali gorengan.</aside>
+<h2>3. Setelah makan siang: Goa Gajah</h2>
+<p>Lanjut ke selatan, ke arah Bedulu. Pintu masuk guanya berupa mulut raksasa yang menganga lebar. Jangan mencari gajahnya, karena memang tidak ada. Namanya mungkin berasal dari arca Ganesha di dalam gua, atau dari orang zaman dulu yang mengira wajah di pintunya wajah gajah. Legenda punya versi sendiri: gua ini dibuat <strong>Kebo Iwa</strong>, si raksasa sakti, hanya dengan kuku jarinya.</p>
+<p>Para arkeolog mengenal gua ini sejak 1923, tapi kolam pemandian di depannya baru ditemukan pada 1954. Sempatkan turun ke sungai kecil di bawah. Di sana ada pahatan bercorak Buddha, hanya beberapa menit dari lambang Siwa di dalam gua. Hindu dan Buddha, bertetangga dengan damai.</p>
+<h2>4. Sore hari: Yeh Pulu</h2>
+<p>Inilah yang paling sering terlewat, padahal bisa jadi malah favoritmu. Sekitar satu kilometer dari Goa Gajah, di tengah sawah, ada dinding batu sepanjang <strong>25 meter dan setinggi 2 meter</strong> yang penuh sosok manusia, hampir seukuran aslinya. Ada orang memikul guci. Ada pemburu berkuda yang menyerang babi hutan. Ada pula yang berpegangan pada ekor kuda.</p>
+<p>Ceritanya tentang apa? Nah, itu dia. Sebagian peneliti melihat kehidupan sehari-hari dengan pahlawan-pahlawan biasa, sebagian lagi melihat kisah Kresna. Umurnya pun belum pasti, walau biasanya diperkirakan dari abad ke-14 atau ke-15. Tempat ini sering sepi, jadi nikmati pelan-pelan dan buatlah teorimu sendiri.</p>
+<h2>Sebelum berangkat</h2>
+<ul>
+<li><strong>Pakaian:</strong> kenakan kain dan selendang, dan tutupi bahu. Biasanya bisa dipinjam atau disewa di pintu masuk.</li>
+<li><strong>Tiket:</strong> tarif untuk wisatawan Indonesia lebih murah daripada untuk wisatawan asing. Sebagai gambaran, panduan akhir 2026 menyebut sekitar Rp30.000 untuk dewasa di Tirta Empul dan Gunung Kawi, serta sekitar Rp20.000 di Yeh Pulu. Harga bisa berubah, jadi cek lagi di hari kunjungan dan siapkan uang tunai.</li>
+<li><strong>Jam buka:</strong> situs yang besar buka kira-kira pukul 08.00 sampai sore, dan bisa berubah saat hari raya. Pada hari Nyepi semuanya tutup.</li>
+<li><strong>Sopan santun:</strong> ini tempat ibadah yang masih hidup. Jangan melangkahi sesajen, jangan memanjat pahatan, dan jangan berdiri lebih tinggi dari pemangku. Menurut adat Bali, perempuan yang sedang haid diminta tidak masuk ke pura.</li>
+<li><strong>Transportasi:</strong> paling enak menyewa mobil dengan sopir seharian. Jarak keempatnya memang dekat, tapi tidak sedekat itu untuk jalan kaki pakai sandal jepit.</li>
+</ul>
+<h2>Kalau cuma punya setengah hari</h2>
+<p>Pilih Gunung Kawi pagi-pagi, lalu Yeh Pulu. Yang satu membuatmu merasa kecil, yang satu lagi membuatmu merasa di rumah. Dan kalau kamu berhasil menebak cerita di dinding Yeh Pulu, tulis di kolom komentar, ya. Banyak arkeolog yang ikut penasaran.</p>
+""",
+ sources=[('Cultural Landscape of Bali Province (UNESCO, bahasa Inggris)', 'https://whc.unesco.org/en/list/1194/'),
+          ('Tirta Empul 2026: tiket dan melukat (Destined for Bali, bahasa Inggris)', 'https://destinedforbali.com/blog/tirta-empul-temple-2026/'),
+          ('Goa Gajah (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Goa_Gajah'),
+          ('Yeh Pulu (NOW! Bali, bahasa Inggris)', 'https://www.nowbali.co.id/yeh-pulu-temple-ancient-carvings-of-the-ascetics/'),
+          ('Exploring Yeh Pulu Relief (I Wayan Adnyana dkk., Mudra, 2017)', 'https://media.neliti.com/media/publications/195190-EN-exploring-yeh-pulu-relief-an-iconography.pdf'),
+          ('Gaya Seni Relief Yeh Pulu (Kadek Dedy Prawirajaya dan Heri Purwanto, Kalpataru, 2021)', 'https://ejournal.brin.go.id/kalpataru/article/view/2700')])),
+
+# ---------------------------------------------------------------- 14. Big questions
+dict(slug='prajnaparamita-whose-face', idslug='wajah-arca-prajnaparamita', topic='questions', date='2026-12-27', kancil='curious',
+en=dict(
+ seo='Prajnaparamita of Java: Ken Dedes, Gayatri or a Goddess?',
+ title='Whose face is this? The mystery of Java’s most beautiful statue',
+ dek='A goddess of wisdom, a legendary queen or the grandmother of an empire? Three suspects, one calm smile and no signature.',
+ body="""
+<p>In the National Museum in Jakarta there’s a woman who has been keeping a secret for about 700 years. She sits cross-legged on a lotus, eyes lowered, hands raised as if she’s explaining something for the last time. She’s 126 cm tall, and she makes a whole room go quiet.</p>
+<p>Officially, she’s <strong>Prajnaparamita</strong>, the Buddhist goddess of perfect wisdom. You can tell from the lotus beside her, which carries her book. But for two centuries people have looked at that face and asked the same question: is she also <em>someone</em>?</p>
+<h2>A well-travelled goddess</h2>
+<p>A Dutch official named Monnereau came across her in 1818 near <strong>Candi Singosari</strong>, north of Malang. Within a few years she was on a ship to the Netherlands, and she spent more than 150 years in Leiden. In <strong>1978</strong> she came home, one of the most celebrated returns in Indonesia’s history.</p>
+<h2>Suspect no. 1: Ken Dedes</h2>
+<p>When the statue was found, local people already had a name for her: <strong>Putri Dedes</strong>, Princess Dedes. Ken Dedes was the wife of Ken Arok, founder of Singhasari, and legend says she was so radiant that whoever married her would rule Java.</p>
+<p><strong>For:</strong> the local tradition, and the place itself, right in the old kingdom of Singhasari.</p>
+<p><strong>Against:</strong> Ken Dedes lived in the early 13th century, and the statue is often linked with the time of King Kertanegara, two generations later. Our most colourful source about her, the <em>Pararaton</em>, was written later still. The identification also owes something to Monnereau himself, who connected the statue with the story people told him.</p>
+<h2>Suspect no. 2: Gayatri</h2>
+<p><strong>Gayatri Rajapatni</strong> was Kertanegara’s youngest daughter. She survived the fall of Singhasari, married the founder of Majapahit and became the mother of one ruler, Queen Tribhuwana, and the grandmother of another, Hayam Wuruk. In later life she became a Buddhist nun.</p>
+<p><strong>For:</strong> we know she really was honoured as this goddess. The court poem <em>Desawarnana</em> of 1365 describes a grand seven-day ceremony held for her in 1362, and names a shrine for her called <em>Prajnaparamitapuri</em>, the “city of Prajnaparamita”.</p>
+<p><strong>Against:</strong> that shrine is usually placed at Boyolangu in Tulungagung, a long way from Singosari. And at Boyolangu, in <strong>Candi Gayatri</strong>, there’s already a Prajnaparamita. Sadly, she has lost her head, so she can’t help us with the face.</p>
+<aside class="ks"><b>Kancil says</b> Two queens, two statues, one missing head. This is why detectives drink so much coffee.</aside>
+<h2>Suspect no. 3: nobody at all</h2>
+<p>Maybe she’s simply the goddess. Her perfect oval face, lowered eyes and calm expression follow the rules for showing an enlightened being. She even has a relative in Sumatra, a headless Prajnaparamita found in Jambi in a very similar style. Perhaps the sculptor wasn’t thinking of a queen, but of wisdom itself.</p>
+<h2>Were ancient statues ever portraits?</h2>
+<p>In a way, yes. In East Java, kings and queens who had died were often honoured with a statue of the god they were believed to have rejoined. But that doesn’t mean the statue <em>looked</em> like them. It showed who they had become, not who they saw in the mirror. So even if she does honour a queen, we may be looking at her soul rather than her nose.</p>
+<h2>And the verdict?</h2>
+<p>There’s no name on the statue, and no text that says “this one”. Ken Dedes has the legend, Gayatri has the poem, and the goddess has the book. For now, the case stays open.</p>
+<p>I must admit that I have a soft spot for Gayatri. But that’s an opinion, not evidence. What do you see when you look at her? Vote in the comments, and bring arguments.</p>
+""",
+ sources=[('Prajñāpāramitā statue (Museum Nasional Indonesia, Google Arts & Culture)', 'https://artsandculture.google.com/asset/prajñāparamitā-statue/AAH9opMWA7Ozjg'),
+          ('Sapardan, on the return of the Prajñāpāramitā statue (Pratu, SOAS)', 'https://eprints.soas.ac.uk/39539/1/Pratu_v2_2021-23_a2_Sapardan.pdf'),
+          ('Suwardono, Identifikasi Ken Dedes dalam arca perwujudan sebagai Dewi Prajnaparamita (Berkala Arkeologi)', 'https://ejournal.brin.go.id/berkalaarkeologi/article/view/4680'),
+          ('Desawarnana (Nagarakretagama), text and translation (University of Hamburg)', 'https://www.spaetmittelalter.uni-hamburg.de/java-history/JavaNagara-Kertagama.html'),
+          ('Prajnaparamita of Java (Wikipedia)', 'https://en.wikipedia.org/wiki/Prajnaparamita_of_Java')]),
+id=dict(
+ seo='Arca Prajnaparamita: Ken Dedes, Gayatri, atau Sang Dewi?',
+ title='Wajah siapa ini? Misteri arca tercantik dari tanah Jawa',
+ dek='Dewi kebijaksanaan, ratu dalam legenda, atau nenek seorang raja besar? Tiga dugaan, satu senyum tenang, dan tidak ada nama.',
+ body="""
+<p>Di Museum Nasional, Jakarta, ada seorang perempuan yang sudah sekitar 700 tahun menyimpan rahasia. Ia duduk bersila di atas teratai, matanya menunduk, tangannya terangkat seperti sedang menjelaskan sesuatu dengan sangat sabar. Tingginya hanya 126 cm, tapi seisi ruangan bisa ikut diam di hadapannya.</p>
+<p>Secara resmi, ia adalah <strong>Prajnaparamita</strong>, dewi kebijaksanaan tertinggi dalam agama Buddha. Tandanya ada pada teratai di sampingnya, tempat kitabnya diletakkan. Tapi sudah dua abad orang memandangi wajah itu dan bertanya: apakah ia juga <em>seseorang</em>?</p>
+<h2>Dewi yang sudah berkelana jauh</h2>
+<p>Pada 1818, seorang pejabat Belanda bernama Monnereau menemukannya di dekat <strong>Candi Singosari</strong>, di utara Malang. Beberapa tahun kemudian arca ini sudah berlayar ke Belanda, dan tinggal di Leiden selama lebih dari 150 tahun. Baru pada <strong>1978</strong> ia pulang. Kepulangannya menjadi salah satu yang paling dikenang di Indonesia.</p>
+<h2>Dugaan pertama: Ken Dedes</h2>
+<p>Ketika arca ini ditemukan, warga setempat sudah punya sebutan untuknya: <strong>Putri Dedes</strong>. Ken Dedes adalah istri Ken Arok, pendiri Singhasari. Konon pesonanya begitu bercahaya, sampai-sampai siapa pun yang memperistrinya akan menjadi penguasa Jawa.</p>
+<p><strong>Yang mendukung:</strong> cerita turun-temurun warga, dan tempat penemuannya yang memang di wilayah Singhasari.</p>
+<p><strong>Yang meragukan:</strong> Ken Dedes hidup pada awal abad ke-13, sedangkan arca ini sering dikaitkan dengan masa Raja Kertanegara, dua generasi sesudahnya. <em>Pararaton</em>, sumber paling seru tentang dirinya, juga ditulis jauh kemudian. Lagi pula, Monnereau sendirilah yang ikut menghubungkan arca ini dengan cerita yang ia dengar dari warga.</p>
+<h2>Dugaan kedua: Gayatri</h2>
+<p><strong>Gayatri Rajapatni</strong> adalah putri bungsu Kertanegara. Ia selamat dari runtuhnya Singhasari, menikah dengan pendiri Majapahit, lalu menjadi ibu Ratu Tribhuwana dan nenek Raja Hayam Wuruk. Di masa tuanya, ia memilih hidup sebagai biksuni.</p>
+<p><strong>Yang mendukung:</strong> Gayatri memang pernah dimuliakan sebagai dewi ini. Kakawin <em>Desawarnana</em> dari tahun 1365 menceritakan upacara besar selama tujuh hari untuknya pada 1362, dan menyebut bangunan suci baginya yang bernama <em>Prajnaparamitapuri</em>.</p>
+<p><strong>Yang meragukan:</strong> bangunan suci itu biasanya diperkirakan berada di Boyolangu, Tulungagung, jauh dari Singosari. Di sana, di <strong>Candi Gayatri</strong>, sudah ada arca Prajnaparamita yang lain. Sayangnya kepalanya hilang, jadi kita tidak bisa membandingkan wajahnya.</p>
+<aside class="ks"><b>Kata Kancil</b> Dua ratu, dua arca, satu kepala hilang. Pantas saja detektif butuh banyak kopi.</aside>
+<h2>Dugaan ketiga: bukan siapa-siapa</h2>
+<p>Bisa jadi ia memang sang dewi, titik. Wajah oval yang sempurna, mata yang menunduk, dan raut yang tenang mengikuti aturan untuk menggambarkan sosok yang tercerahkan. Ia bahkan punya “saudara” di Sumatra: arca Prajnaparamita tanpa kepala dari Jambi yang gayanya sangat mirip. Mungkin yang dibayangkan sang pemahat bukan seorang ratu, melainkan kebijaksanaan itu sendiri.</p>
+<h2>Memangnya arca zaman dulu dibuat mirip orangnya?</h2>
+<p>Bisa dibilang iya, bisa juga tidak. Di Jawa Timur, raja dan ratu yang sudah wafat sering dimuliakan lewat arca dewa yang diyakini telah menyatu dengan mereka. Tapi bukan berarti arcanya <em>mirip</em> mereka. Yang digambarkan adalah menjadi apa mereka setelah wafat, bukan wajah yang mereka lihat di cermin. Jadi, kalaupun arca ini memang untuk seorang ratu, mungkin yang kita lihat adalah jiwanya, bukan bentuk hidungnya.</p>
+<h2>Lalu, siapa dia?</h2>
+<p>Tidak ada nama di arcanya, dan tidak ada naskah yang menunjuk “ini orangnya”. Ken Dedes punya legendanya, Gayatri punya kakawinnya, dan sang dewi punya kitabnya. Untuk sementara, kasus ini belum ditutup.</p>
+<p>Saya sendiri, jujur saja, sedikit memihak Gayatri. Tapi itu pendapat, bukan bukti. Kalau kamu, siapa yang kamu lihat di wajah itu? Tulis pilihanmu di kolom komentar, lengkap dengan alasannya, ya.</p>
+""",
+ sources=[('Arca Prajñāpāramitā (Museum Nasional Indonesia, Google Arts & Culture)', 'https://artsandculture.google.com/asset/prajñāparamitā-statue/AAH9opMWA7Ozjg'),
+          ('Sapardan, tentang kepulangan arca Prajñāpāramitā (Pratu, SOAS)', 'https://eprints.soas.ac.uk/39539/1/Pratu_v2_2021-23_a2_Sapardan.pdf'),
+          ('Suwardono, Identifikasi Ken Dedes dalam arca perwujudan sebagai Dewi Prajnaparamita (Berkala Arkeologi)', 'https://ejournal.brin.go.id/berkalaarkeologi/article/view/4680'),
+          ('Desawarnana (Nagarakretagama), teks dan terjemahan (Universitas Hamburg, bahasa Inggris)', 'https://www.spaetmittelalter.uni-hamburg.de/java-history/JavaNagara-Kertagama.html'),
+          ('Prajnaparamita of Java (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Prajnaparamita_of_Java')])),
+
+# ---------------------------------------------------------------- 15. Behind the scenes
+dict(slug='rebuilding-a-lost-palace', idslug='membangun-ulang-istana-majapahit', topic='behind', date='2026-12-27', kancil='hello',
+en=dict(
+ seo='How We Rebuilt the Majapahit Palace in 3D',
+ title='How do you rebuild a palace nobody has seen for 500 years?',
+ dek='You need a poem, a lot of broken bricks and the courage to write “this bit is a guess”. Behind our 3D Majapahit palace.',
+ body="""
+<p>On the atlas you can <a href="/palaces/majapahit/">walk around the palace of Majapahit in 3D</a>: spin it, zoom in, even take off the roofs. There’s only one small problem with the original. It’s gone.</p>
+<p>The wooden pavilions rotted away long ago, and the brick walls were carried off, one brick at a time, by people who needed bricks. So how do you draw something that isn’t there? Here’s how it was done, including the parts I’m least sure about.</p>
+<h2>Clue 1: a poet with an eye for detail</h2>
+<p>In 1365, the court poet <strong>Mpu Prapanca</strong> finished the <em>Nagarakretagama</em>, also called the <em>Desawarnana</em>. Early in the poem he takes you through the palace, courtyard by courtyard: a high wall of red brick, a gate on the north side with decorated iron doors, a wide field with shady trees, halls for the guards, and people waiting to be called before the king.</p>
+<p>It’s the closest thing we have to a guided tour. But Prapanca was a poet, not an architect. He tells you that the wall was thick and high. He doesn’t tell you <em>how</em> thick, which is very rude of him.</p>
+<h2>Clue 2: what’s in the ground</h2>
+<p>At <strong>Trowulan</strong>, archaeologists have found brick foundations, stone bases for wooden pillars, clay roof tiles, brick drains, and wells lined with stacked rings of clay. None of them has a sign saying “palace, this way”, but they tell you how people built.</p>
+<p>So when you see a well in the model, it’s a kind of well that really has been dug up there. The fact that it stands in <em>that</em> corner is my decision.</p>
+<h2>Clue 3: buildings that survived</h2>
+<p>For shapes, I borrowed from the neighbours. The north gate is based on <strong>Bajang Ratu</strong>, a tall Majapahit gate still standing in Trowulan, and the split gates on <strong>Wringin Lawang</strong>. The tiled roofs on wooden pillars come from little buildings carved on temple reliefs. Majapahit artists drew their own houses for us, and they had no idea how useful that would be.</p>
+<aside class="ks"><b>Kancil says</b> It’s like doing a jigsaw with half the pieces missing, no picture on the box, and a poet telling you it was “magnificent”.</aside>
+<h2>Then come the arguments</h2>
+<p>Even translators disagree. Were the bathing pavilions on the east side of the courtyard, or the west? It depends on whose translation you read.</p>
+<p>And where in Trowulan did the palace actually stand? Scholars have argued about that for about a century. One team, Amrit Gomperts, Arnoud Haag and Peter Carey, compared the poem with old maps, excavation plans and satellite images, and placed it in the hamlet of Kedaton, with an outer wall about 2.6 km around. Others have drawn it differently. The model shows how the palace may have been arranged. It doesn’t claim to know which rice field to dig up.</p>
+<h2>The most important button</h2>
+<p>A 3D model has a dangerous talent: it looks certain. Text can say “perhaps”. A roof just sits there looking like a fact.</p>
+<p>That’s why every number you tap has a note called <strong>“How we know”</strong>. It tells you whether that part comes from the poem, from the ground, from another building, or from my best guess. If you remember only one thing from the palace, I hope it’s that note and not the roof.</p>
+<h2>So is it wrong?</h2>
+<p>Almost certainly, somewhere. A new excavation could move a wall or turn a hall around, and then I’ll happily move it too. That’s the nice thing about building with pixels: nobody has to carry the bricks back.</p>
+<p>Go and <a href="/palaces/majapahit/">have a look inside</a>, or visit the <a href="/3d/">other 3D models</a>. If you find something that can’t be right, tell me in the comments. Bonus points if you bring a source.</p>
+""",
+ sources=[('The Archaeological Identification of the Majapahit Royal Palace (Gomperts, Haag and Carey, Journal of the Siam Society)', 'https://so06.tci-thaijo.org/index.php/pub_jss/article/download/158156/114570'),
+          ('Mapping Majapahit: Wardenaar’s Archaeological Survey at Trowulan in 1815 (Gomperts, Haag and Carey, Indonesia)', 'https://hdl.handle.net/1813/54575'),
+          ('Nagarakertagama dan Trowulan (A.S. Wibowo, Berkala Arkeologi)', 'https://ejournal.brin.go.id/berkalaarkeologi/article/view/5466'),
+          ('Trowulan (Wikipedia)', 'https://en.wikipedia.org/wiki/Trowulan')]),
+id=dict(
+ seo='Di Balik Rekonstruksi 3D Istana Majapahit',
+ title='Bagaimana cara membangun ulang istana yang sudah 500 tahun hilang?',
+ dek='Bekalnya: sebuah kakawin, setumpuk pecahan bata, dan keberanian untuk menulis “bagian ini cuma perkiraan”.',
+ body="""
+<p>Di atlas ini, kamu bisa <a href="/id/istana/majapahit/">berkeliling istana Majapahit dalam bentuk 3D</a>: memutarnya, mendekat, bahkan melepas atapnya. Masalahnya cuma satu. Istana aslinya sudah tidak ada.</p>
+<p>Balai-balai kayunya sudah lama lapuk. Tembok batanya diangkut sedikit demi sedikit oleh orang-orang yang memang sedang butuh bata. Lalu, bagaimana menggambar sesuatu yang sudah hilang? Begini ceritanya, termasuk bagian yang saya sendiri kurang yakin.</p>
+<h2>Petunjuk 1: pujangga yang jeli</h2>
+<p>Pada 1365, pujangga istana <strong>Mpu Prapanca</strong> menyelesaikan <em>Nagarakretagama</em>, yang juga disebut <em>Desawarnana</em>. Di bagian awal, ia mengajak pembaca masuk ke istana, halaman demi halaman: tembok bata merah yang tinggi, gerbang utara dengan pintu besi berhias, tanah lapang dengan pohon-pohon rindang, balai para penjaga, sampai orang-orang yang menunggu dipanggil menghadap raja.</p>
+<p>Inilah yang paling mendekati tur keliling istana. Sayangnya, Prapanca itu pujangga, bukan arsitek. Ia bilang temboknya tebal dan tinggi. Setebal apa? Beliau tidak merasa perlu menjelaskan.</p>
+<h2>Petunjuk 2: yang tersisa di dalam tanah</h2>
+<p>Di <strong>Trowulan</strong>, para arkeolog menemukan fondasi bata, umpak batu untuk tiang kayu, genteng, saluran air, dan sumur yang dilapisi tumpukan cincin tanah liat. Tentu tidak ada papan bertuliskan “istana belok kiri”. Tapi dari situ kita tahu bagaimana orang Majapahit membangun.</p>
+<p>Jadi, sumur yang kamu lihat di model itu memang jenis sumur yang benar-benar pernah ditemukan di sana. Kalau letaknya di pojok <em>itu</em>, nah, itu keputusan saya.</p>
+<h2>Petunjuk 3: bangunan yang masih berdiri</h2>
+<p>Untuk bentuknya, saya meminjam dari tetangga. Gerbang utaranya meniru <strong>Bajang Ratu</strong>, gapura tinggi dari masa Majapahit yang masih berdiri di Trowulan, sedangkan gapura bentarnya meniru <strong>Wringin Lawang</strong>. Atap genteng di atas tiang kayu diambil dari rumah-rumah kecil yang terpahat di relief candi. Para pemahat Majapahit ternyata sudah menggambarkan rumah mereka sendiri, tanpa tahu betapa bergunanya itu buat kita.</p>
+<aside class="ks"><b>Kata Kancil</b> Rasanya seperti menyusun puzzle yang separuh kepingnya hilang, tanpa gambar contoh, sambil ditemani pujangga yang terus bilang “pokoknya indah sekali”.</aside>
+<h2>Lalu mulailah perdebatannya</h2>
+<p>Para penerjemah pun tidak selalu sepakat. Balai pemandiannya di sisi timur atau barat halaman? Tergantung terjemahan siapa yang kamu baca.</p>
+<p>Lalu, di sebelah mana Trowulan istana itu berdiri? Soal ini sudah diperdebatkan sekitar seabad. Satu tim peneliti, Amrit Gomperts, Arnoud Haag, dan Peter Carey, membandingkan kakawin dengan peta lama, denah penggalian, dan citra satelit. Kesimpulan mereka: istananya ada di Dusun Kedaton, dengan keliling tembok luar sekitar 2,6 km. Peneliti lain punya gambaran berbeda. Model di atlas ini menunjukkan kira-kira bagaimana istana itu ditata, bukan sawah mana yang harus digali.</p>
+<h2>Bagian yang paling penting</h2>
+<p>Model 3D punya satu bakat berbahaya: kelihatan meyakinkan. Tulisan bisa bilang “mungkin”. Atap, begitu digambar, langsung tampak seperti kenyataan.</p>
+<p>Karena itu, setiap angka yang kamu sentuh punya catatan <strong>“Dari mana kita tahu”</strong>. Di situ dijelaskan apakah bagian itu berasal dari kakawin, dari temuan di dalam tanah, dari bangunan lain, atau dari perkiraan saya. Kalau hanya satu hal yang kamu ingat dari istana ini, semoga catatan itu, bukan atapnya.</p>
+<h2>Jadi, apakah modelnya keliru?</h2>
+<p>Hampir pasti ada yang keliru, entah di bagian mana. Penggalian baru bisa saja menggeser tembok atau memutar arah balai, dan saya akan ikut menggesernya dengan senang hati. Itulah enaknya membangun dengan piksel: tidak ada yang harus mengangkut batanya kembali.</p>
+<p>Silakan <a href="/id/istana/majapahit/">masuk ke istananya</a>, atau mampir ke <a href="/id/3d/">model 3D lainnya</a>. Kalau ada yang menurutmu tidak masuk akal, tulis di kolom komentar, ya. Apalagi kalau ada sumbernya, wah, saya senang sekali.</p>
+""",
+ sources=[('The Archaeological Identification of the Majapahit Royal Palace (Gomperts, Haag, dan Carey, Journal of the Siam Society)', 'https://so06.tci-thaijo.org/index.php/pub_jss/article/download/158156/114570'),
+          ('Mapping Majapahit: Wardenaar’s Archaeological Survey at Trowulan in 1815 (Gomperts, Haag, dan Carey, Indonesia)', 'https://hdl.handle.net/1813/54575'),
+          ('Nagarakertagama dan Trowulan (A.S. Wibowo, Berkala Arkeologi)', 'https://ejournal.brin.go.id/berkalaarkeologi/article/view/5466'),
+          ('Trowulan (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Trowulan')])),
 ]
 
 # ---------- pictures (originals in src/blog_img/, web copies written to site/blog/img/) ----------
@@ -701,4 +1050,58 @@ IMAGES = {
     id='Ilustrasi kancil sungguhan, hewan berkuku yang mungil dan cokelat dengan kaki ramping, mata hitam besar, dan garis putih di lehernya, berdiri di antara pakis dan dedaunan kering.',
     cen='The real kancil: about 45 cm long and the size of a rabbit, with no antlers at all.',
     cid='Kancil sungguhan: panjangnya sekitar 45 cm, sebesar kelinci, dan sama sekali tidak bertanduk.')]},
+ 'garuda-who-freed-his-mother': {
+  'hero': dict(file='garuda-mother-1', focus=.2,
+    en='Illustration of Garuda, with an eagle’s head and wings and a human body in Javanese royal dress, flying above the clouds with a glowing golden pot of elixir while snakes look up from below.',
+    id='Ilustrasi Garuda berkepala dan bersayap elang dengan tubuh manusia berbusana raja Jawa, terbang di atas awan membawa kendi emas amerta yang bercahaya, sementara para ular menatap dari bawah.'),
+  'inside': [dict(file='garuda-mother-2', before=3,
+    en='Illustration of Candi Kidal, a slim grey stone temple near Malang, with a visitor looking at a carving of Garuda on its base.',
+    id='Ilustrasi Candi Kidal, candi batu abu-abu yang ramping di dekat Malang, dengan seorang pengunjung mengamati relief Garuda di kaki candi.',
+    cen='Candi Kidal near Malang: the three Garuda panels are carved around its base.',
+    cid='Candi Kidal di dekat Malang: tiga panel Garuda terpahat di sekeliling kaki candi.')]},
+ 'majapahit-piggy-banks': {
+  'hero': dict(file='celengan-1',
+    en='Illustration of a Majapahit girl dropping a copper coin with a square hole into a round terracotta boar, in a house with woven bamboo walls.',
+    id='Ilustrasi seorang gadis Majapahit memasukkan uang kepeng berlubang persegi ke celengan babi bundar dari terakota, di rumah berdinding anyaman bambu.'),
+  'inside': [dict(file='celengan-2', before=1,
+    en='Illustration of a broken terracotta boar money box on a mat, with old copper coins with square holes spilling out.',
+    id='Ilustrasi celengan babi terakota yang pecah di atas tikar, dengan uang kepeng tembaga berlubang persegi berhamburan.',
+    cen='A way in, but no way out: most money boxes ended up like this.',
+    cid='Ada jalan masuk, tidak ada jalan keluar: kebanyakan celengan berakhir seperti ini.')]},
+ 'ancient-bali-in-a-day': {
+  'hero': dict(file='bali-day-1',
+    en='Illustration of a family in sarongs and sashes looking up at tall temple fronts carved into the green cliff of Gunung Kawi, Bali.',
+    id='Ilustrasi sebuah keluarga berkain dan berselendang menatap candi-candi tinggi yang dipahat di tebing hijau Gunung Kawi, Bali.'),
+  'inside': [dict(file='bali-day-2', before=3,
+    en='Illustration of the long carved rock wall of Yeh Pulu beside rice fields, with figures of a man carrying jars on a pole and a hunter on horseback drawing his bow at a deer.',
+    id='Ilustrasi dinding batu berelief Yeh Pulu yang panjang di tepi sawah, dengan sosok orang memikul guci dan pemburu berkuda yang membidik rusa.',
+    cen='Yeh Pulu: 25 metres of people going about their day. Or is it the story of Krishna? (Freely drawn: on the real wall, the hunters are after a boar.)',
+    cid='Yeh Pulu: 25 meter penuh orang yang sibuk dengan urusannya. Atau jangan-jangan kisah Kresna? (Digambar bebas: di dinding aslinya, yang diburu adalah babi hutan.)')]},
+ 'prajnaparamita-whose-face': {
+  'hero': dict(file='prajnaparamita-1', focus=.2,
+    en='Illustration of a museum visitor seen from behind, looking at the statue of Prajnaparamita, with the faint shapes of two Javanese queens in the light on either side.',
+    cen='Goddess, Ken Dedes or Gayatri? The statue is freely drawn here; the photo below shows the real one.',
+    id='Ilustrasi seorang pengunjung museum dari belakang yang menatap arca Prajnaparamita, dengan bayangan samar dua ratu Jawa dalam cahaya di kiri dan kanannya.',
+    cid='Sang dewi, Ken Dedes, atau Gayatri? Arcanya digambar bebas; foto aslinya ada di bawah.'),
+  'inside': [dict(file='returned-heritage-2', before=0, label='photo',
+    en='Photograph of the stone statue of Prajnaparamita from Singhasari, seated cross-legged on a lotus with her hands in the teaching gesture.',
+    id='Foto arca batu Prajnaparamita dari Singhasari, duduk bersila di atas teratai dengan tangan dalam sikap mengajar.',
+    cen='The Prajnaparamita of Singhasari, National Museum of Indonesia, Jakarta.',
+    cid='Prajnaparamita dari Singhasari, Museum Nasional Indonesia, Jakarta.')]},
+ 'rebuilding-a-lost-palace': {
+  'hero': dict(file='lost-palace-1', focus=.38,
+    en='Illustration of Si Kancil the mouse-deer placing a small roof on a model of the red-brick Majapahit palace, half built from real bricks and half drawn as glowing outlines.',
+    id='Ilustrasi Si Kancil memasang atap kecil pada model istana Majapahit dari bata merah, separuhnya dari bata sungguhan dan separuhnya lagi berupa garis bercahaya.'),
+  'inside': [dict(file='lost-palace-2', before=2,
+    en='The 3D model of the Majapahit palace on The Candi Atlas, with red-brick walls, courtyards and tiled pavilions.',
+    id='Model 3D istana Majapahit di The Candi Atlas, dengan tembok bata merah, halaman-halaman, dan balai beratap genteng.',
+    cen='The 3D palace: the order of the courtyards follows the poem, the sizes are guesses.',
+    cid='Istana 3D: urutan halamannya mengikuti kakawin, ukurannya perkiraan.')]},
 }
+
+# Pictures still to come: leave them out until the file is in src/blog_img/, so the page builds either way.
+import os as _os
+def _has(d): return _os.path.exists(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'blog_img', d['file'] + '.png'))
+MISSING = [d['file'] for im in IMAGES.values() for d in [im['hero']] + im.get('inside', []) if not _has(d)]
+IMAGES = {k: dict(im, inside=[d for d in im.get('inside', []) if _has(d)]) for k, im in IMAGES.items() if _has(im['hero'])}
+if MISSING: print('blog pictures still to come:', ', '.join(MISSING))
