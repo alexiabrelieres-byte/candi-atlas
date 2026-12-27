@@ -85,7 +85,7 @@ MINI = [
 ]
 T = {
  'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Back to the atlas',
-   lead='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
+   lead='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts, posters and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
    free='Free for everyone', bubble='Knowledge should be free for all!',
    h2='Ebooks', tagE='English edition', tagI='Indonesian edition',
    descE='An illustrated guide to the temples of Majapahit, with Si Kancil: kings and queens, the brick city of Trowulan, stories on the walls, mountain shrines, a timeline and eight detective tasks.',
@@ -111,6 +111,9 @@ T = {
    descBE='Eight bookmarks to cut, fold and glue: Borobudur, Prambanan, Candi Sewu, Candi Tikus, Candi Sambisari, Candi Sukuh, Goa Gajah and Muara Takus. Each has a picture on the front and a fun fact or an old legend on the back.', metaB='8 bookmarks · 3 A4 pages · print single-sided at 100% · {mb} MB', tagPE='English edition', tagPI='Indonesian edition',
    descPE='Cut, fold and glue three temples: Candi Bajang Ratu, a Borobudur stupa and Prambanan’s Shiva temple. Every part is numbered, with step-by-step instructions and a picture of each finished model.',
    descPI='The same paper models in Bahasa Indonesia.', metaP='10 A4 pages · print at 100% on thick paper · {mb} MB',
+   h2o='Posters', metaO='1 page · PDF to print · A2 or A3 (A2 is easier to read)', a2='A2',
+   descRE='The family behind Singhasari and Majapahit on one wall chart: 16 rulers from Ken Arok to Ranawijaya, who married whom, and the temples linked to each reign. It also shows where the old texts disagree, and why tradition names Brawijaya V as the last king.',
+   descYE='The kings the records name, from 682 to the 1300s, on a timeline drawn to scale. See which names come from Sumatra, China, India or Thailand, and where the records go silent for a hundred years or more.',
    h2m='Maps', tagME='English and Indonesian labels', tagMI='Indonesian edition',
    descME='All 122 temples on one accurate map of Indonesia, with close-ups of Central Java, East Java and Bali, a legend and a numbered list of sites. Print it for a wall or a classroom.',
    descMI='The same map, with every label in Bahasa Indonesia.',
@@ -118,9 +121,9 @@ T = {
    descTI='The same map of Trowulan in Bahasa Indonesia.', metaM='1 page · PDF to print · A3 or A4 (A3 is easier to read)', a3='A3', a4='A4',
    noteH='Free, and free to share', note='You may copy, print and share everything on this page, with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC 4.0. Please do not sell them, in print or as files. Picture credits are inside each file.',
    foot='The Candi Atlas · made by Alexia Brelière-Sulistyono · <a href="/">thecandiatlas.org</a>',
-   desc='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts and maps from The Candi Atlas to download, in English and Indonesian.'),
+   desc='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts, posters and maps from The Candi Atlas to download, in English and Indonesian.'),
  'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Kembali ke atlas',
-   lead='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
+   lead='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
    free='Gratis untuk semua', bubble='Pengetahuan harus gratis untuk semua!',
    h2n='Buku mini', leadN='Singkat dan pas di layar ponsel. Bisa dibaca di jalan menuju candi.', metaN='{n} halaman · PDF A5 · {mb} MB',
    h2='E-book', tagE='Edisi bahasa Inggris', tagI='Edisi bahasa Indonesia',
@@ -147,6 +150,11 @@ T = {
    descBE='Pembatas buku yang sama dalam bahasa Inggris.', descBI='Delapan pembatas buku untuk digunting, dilipat, dan dilem: Borobudur, Prambanan, Candi Sewu, Candi Tikus, Candi Sambisari, Candi Sukuh, Goa Gajah, dan Muara Takus. Di depannya ada gambar, di belakangnya ada fakta unik atau legenda.', metaB='8 pembatas buku · 3 halaman A4 · cetak satu sisi, 100% · {mb} MB', tagPE='Edisi bahasa Inggris', tagPI='Edisi bahasa Indonesia',
    descPE='Model kertas yang sama dalam bahasa Inggris.',
    descPI='Gunting, lipat, dan lem tiga candi: Candi Bajang Ratu, stupa Borobudur, dan candi Siwa di Prambanan. Setiap bagian bernomor, lengkap dengan langkah-langkah pembuatan dan gambar model yang sudah jadi.', metaP='10 halaman A4 · cetak 100% di kertas tebal · {mb} MB',
+   h2o='Poster', metaO='1 halaman · PDF untuk dicetak · A2 atau A3 (A2 lebih mudah dibaca)', a2='A2',
+   descRE='Poster silsilah yang sama dalam bahasa Inggris.',
+   descRI='Keluarga di balik Singhasari dan Majapahit dalam satu poster: 16 penguasa dari Ken Arok sampai Ranawijaya, siapa menikah dengan siapa, dan candi-candi yang terkait dengan masa pemerintahan mereka. Ada juga penjelasan kenapa naskah-naskah lama kadang berbeda, dan kenapa Brawijaya V dikenal sebagai raja terakhir.',
+   descYE='Poster raja-raja Sriwijaya yang sama dalam bahasa Inggris.',
+   descYI='Raja-raja yang namanya tercatat, dari tahun 682 sampai abad ke-14, dalam garis waktu yang digambar sesuai skala. Lihat nama mana yang berasal dari catatan di Sumatra, Tiongkok, India, atau Thailand, dan kapan catatannya kosong sampai seratus tahun atau lebih.',
    h2m='Peta', tagME='Label bahasa Inggris dan Indonesia', tagMI='Edisi bahasa Indonesia',
    descME='Peta yang sama, dengan label dalam bahasa Inggris dan Indonesia.',
    descMI='Semua 122 candi dalam satu peta Indonesia yang akurat, dengan peta kecil Jawa Tengah, Jawa Timur, dan Bali, keterangan, serta daftar situs bernomor. Cetak untuk dinding atau kelas.',
@@ -154,10 +162,10 @@ T = {
    descTI='Ibu kota Majapahit di masa kejayaannya, sekitar 1350–1389: kanal, kolam, perkiraan kawasan istana, dan 13 situs yang bisa dikunjungi sekarang, lengkap dengan garis waktu. Letak situs hanya perkiraan.', metaM='1 halaman · PDF untuk dicetak · A3 atau A4 (A3 lebih mudah dibaca)', a3='A3', a4='A4',
    noteH='Gratis, dan boleh dibagikan', note='Kamu boleh menyalin, mencetak, dan membagikan semua yang ada di halaman ini dengan menyebut The Candi Atlas, di bawah lisensi Creative Commons CC BY-NC 4.0. Mohon jangan dijual, baik cetak maupun berkas. Kredit gambar ada di dalam setiap berkas.',
    foot='The Candi Atlas · dibuat oleh Alexia Brelière-Sulistyono · <a href="/id/">thecandiatlas.org</a>',
-   desc='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
+   desc='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
 # Indonesian editions are described in Indonesian on both pages
-ID_DESC = ('descI', 'desc2I', 'desc3I', 'descAI', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI')
+ID_DESC = ('descI', 'desc2I', 'desc3I', 'descAI', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI', 'descRI', 'descYI')
 T['en'].update({d: T['id'][d] for d in ID_DESC})
 def mb(f): return f'{os.path.getsize(os.path.join(DIST, "downloads", f))/1e6:.0f}'
 def page(k):
@@ -205,6 +213,16 @@ def page(k):
     mI = ('Peta-Candi-Candi-Kuno-Indonesia', '/downloads/map-thumb-id.webp', 'Peta Candi-Candi Kuno Indonesia', t['tagMI'], t['descMI'], 'id')
     tE = ('Trowulan-Majapahit-Royal-City-Map', '/downloads/trowulan-thumb-en.webp', 'Trowulan: Majapahit’s Royal City', t['tagE'], t['descTE'], 'en')
     tI = ('Peta-Trowulan-Kota-Raja-Majapahit', '/downloads/trowulan-thumb-id.webp', 'Trowulan: Kota Raja Majapahit', t['tagI'], t['descTI'], 'id')
+    rE = ('Rajasa-Dynasty-Family-Tree', '/downloads/rajasa-thumb-en.webp', 'The Rajasa Dynasty', t['tagE'], t['descRE'], 'en')
+    rI = ('Silsilah-Wangsa-Rajasa', '/downloads/rajasa-thumb-id.webp', 'Wangsa Rajasa', t['tagI'], t['descRI'], 'id')
+    yE = ('Kings-of-Sriwijaya-Timeline', '/downloads/sriwijaya-thumb-en.webp', 'The Kings of Sriwijaya', t['tagE'], t['descYE'], 'en')
+    yI = ('Raja-Raja-Sriwijaya', '/downloads/sriwijaya-thumb-id.webp', 'Raja-Raja Sriwijaya', t['tagI'], t['descYI'], 'id')
+    ocards = ''.join(
+        f'<article class="book"><img src="{cv}" alt="" width="900" height="1273" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
+        f'<span class="tag">{tg}</span><p{" lang=id" if bl == "id" else ""}>{ds}</p><p class="meta">{t["metaO"]}</p><div class="dls">'
+        + ''.join(f'<a class="dl" href="/downloads/{base}-{sz}.pdf" download>{DLICON}{t["dl"]} · {sz} ({mb(base + "-" + sz + ".pdf")} MB)</a>' for sz in ('A2', 'A3'))
+        + '</div></div></article>'
+        for base, cv, ttl, tg, ds, bl in ([rE, rI, yE, yI] if k == 'en' else [rI, rE, yI, yE]))
     maps = [mE, mI, tE, tI] if k == 'en' else [mI, mE, tI, tE]
     mcards = ''.join(
         f'<article class="book map"><img src="{cv}" alt="" width="900" height="637" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
@@ -270,6 +288,8 @@ def page(k):
   <h2 class="h2c">{t['h2p']}</h2>
   <div class="books">{bmcards}</div>
   <div class="books" style="margin-top:22px">{pcards}</div>
+  <h2 class="h2c" id="posters">{t['h2o']}</h2>
+  <div class="books">{ocards}</div>
   <h2 class="h2c">{t['h2m']}</h2>
   <div class="books maps">{mcards}</div>
   <div class="note"><b>{t['noteH']}</b>{t['note']}</div>

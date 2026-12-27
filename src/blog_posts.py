@@ -637,7 +637,7 @@ en=dict(
 <li><strong>Garuda with the pot of elixir</strong>, the best preserved of the three.</li>
 <li><strong>Garuda carrying his mother</strong>, free at last.</li>
 </ul>
-<p>Start on the south side and walk <strong>anticlockwise</strong>, keeping the temple on your left. That direction is called <em>prasawya</em>, and it’s often linked with rites for the dead, which suits a royal memorial.</p>
+<p>Start on the south side and walk <strong>anticlockwise</strong>, keeping the temple on your left. That direction is called <em>prasawya</em>, and it’s often linked with rites for the dead, which suits a royal memorial. Can’t get to Malang? <a href="/reliefs/garudeya-kidal/">Follow the story panel by panel</a> here on the atlas.</p>
 <h2>A message for Ken Dedes?</h2>
 <p>Why this story, on this temple? A popular explanation is that Anusapati wanted to honour and “free” his own mother, <strong>Ken Dedes</strong>. According to the <em>Pararaton</em>, a later chronicle, she was carried off by Ken Arok after he murdered her husband. If anyone in Javanese history deserved a Garuda, she did.</p>
 <p>It’s a beautiful idea, and it may even be right. But nobody carved an explanation next to the panels, so it stays an interpretation. What we can say is that someone chose this story, out of hundreds, for a king’s memorial: a son who wouldn’t give up on his mother.</p>
@@ -671,7 +671,7 @@ id=dict(
 <li><strong>Garuda membawa kendi amerta</strong>, panel yang paling utuh.</li>
 <li><strong>Garuda menggendong ibunya</strong>, yang akhirnya bebas.</li>
 </ul>
-<p>Mulailah dari sisi selatan, lalu berjalan <strong>berlawanan arah jarum jam</strong>, dengan candi di sebelah kirimu. Arah ini disebut <em>prasawya</em> dan sering dikaitkan dengan upacara kematian. Cocok untuk candi yang didirikan demi mengenang seorang raja.</p>
+<p>Mulailah dari sisi selatan, lalu berjalan <strong>berlawanan arah jarum jam</strong>, dengan candi di sebelah kirimu. Arah ini disebut <em>prasawya</em> dan sering dikaitkan dengan upacara kematian. Cocok untuk candi yang didirikan demi mengenang seorang raja. Belum sempat ke Malang? <a href="/id/relief/garudeya-candi-kidal/">Ikuti ceritanya panel demi panel</a> di atlas ini.</p>
 <h2>Pesan untuk Ken Dedes?</h2>
 <p>Kenapa cerita ini yang dipilih? Penjelasan yang paling sering terdengar: Anusapati ingin memuliakan dan “membebaskan” ibunya sendiri, <strong>Ken Dedes</strong>. Menurut <em>Pararaton</em>, kitab yang ditulis jauh kemudian, Ken Dedes diperistri Ken Arok setelah suaminya dibunuh. Kalau ada tokoh sejarah Jawa yang layak ditolong Garuda, dialah orangnya.</p>
 <p>Gagasannya indah, dan bisa jadi memang benar. Tapi tidak ada tulisan apa pun di samping panel itu yang menjelaskannya, jadi ini tetap sebuah tafsir. Yang pasti, dari sekian banyak cerita, seseorang memilih yang satu ini untuk candi seorang raja: kisah anak yang tidak pernah menyerah demi ibunya.</p>
@@ -777,7 +777,7 @@ en=dict(
 <p>The cave has been known to archaeologists since 1923, but the bathing pools in front of it stayed hidden until 1954. Walk down to the stream as well. There you’ll find Buddhist carvings, a few minutes from Shiva’s symbols in the cave. Hindu and Buddhist, side by side.</p>
 <h2>4. Late afternoon: Yeh Pulu</h2>
 <p>This is the one most people miss, and it might become your favourite. About a kilometre from Goa Gajah, among the rice fields, is a rock wall <strong>25 metres long and 2 metres high</strong>, covered in nearly life-size people. A man carries jars on a pole. A hunter on horseback attacks a boar. Someone holds on to a horse’s tail.</p>
-<p>What’s it about? Good question. Some researchers see ordinary life and everyday heroes, and others see the story of Krishna. Its age isn’t certain either, though the 14th or 15th century is the usual guess. You’ll probably have the wall to yourself, so take your time and come up with your own theory.</p>
+<p>What’s it about? Good question. Some researchers see ordinary life and everyday heroes, and others see the story of Krishna. Its age isn’t certain either, though the 14th or 15th century is the usual guess. You’ll probably have the wall to yourself, so take your time and come up with your own theory. You can <a href="/reliefs/yeh-pulu-everyday-life/">practise on the photos</a> first.</p>
 <h2>Before you go</h2>
 <ul>
 <li><strong>Dress:</strong> wear a sarong and sash, and cover your shoulders. They’re usually lent or rented out at the entrance.</li>
@@ -814,7 +814,7 @@ id=dict(
 <p>Para arkeolog mengenal gua ini sejak 1923, tapi kolam pemandian di depannya baru ditemukan pada 1954. Sempatkan turun ke sungai kecil di bawah. Di sana ada pahatan bercorak Buddha, hanya beberapa menit dari lambang Siwa di dalam gua. Hindu dan Buddha, bertetangga dengan damai.</p>
 <h2>4. Sore hari: Yeh Pulu</h2>
 <p>Inilah yang paling sering terlewat, padahal bisa jadi malah favoritmu. Sekitar satu kilometer dari Goa Gajah, di tengah sawah, ada dinding batu sepanjang <strong>25 meter dan setinggi 2 meter</strong> yang penuh sosok manusia, hampir seukuran aslinya. Ada orang memikul guci. Ada pemburu berkuda yang menyerang babi hutan. Ada pula yang berpegangan pada ekor kuda.</p>
-<p>Ceritanya tentang apa? Nah, itu dia. Sebagian peneliti melihat kehidupan sehari-hari dengan pahlawan-pahlawan biasa, sebagian lagi melihat kisah Kresna. Umurnya pun belum pasti, walau biasanya diperkirakan dari abad ke-14 atau ke-15. Tempat ini sering sepi, jadi nikmati pelan-pelan dan buatlah teorimu sendiri.</p>
+<p>Ceritanya tentang apa? Nah, itu dia. Sebagian peneliti melihat kehidupan sehari-hari dengan pahlawan-pahlawan biasa, sebagian lagi melihat kisah Kresna. Umurnya pun belum pasti, walau biasanya diperkirakan dari abad ke-14 atau ke-15. Tempat ini sering sepi, jadi nikmati pelan-pelan dan buatlah teorimu sendiri. Kamu juga bisa <a href="/id/relief/keseharian-yeh-pulu/">berlatih lewat foto-fotonya</a> dulu.</p>
 <h2>Sebelum berangkat</h2>
 <ul>
 <li><strong>Pakaian:</strong> kenakan kain dan selendang, dan tutupi bahu. Biasanya bisa dipinjam atau disewa di pintu masuk.</li>
