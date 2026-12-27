@@ -69,6 +69,12 @@ main h2{font-size:clamp(26px,4vw,34px);margin-bottom:20px}
 .dl svg{width:20px;height:20px;flex:none}
 .note{margin-top:32px;background:var(--card);border:2px dashed var(--ink);border-radius:14px;padding:18px 20px;font-size:15px}
 .note b{display:block;margin-bottom:4px}
+.filt{display:grid;gap:16px;margin:0 0 36px}.filt b{display:block;margin-bottom:10px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font-family:inherit;font-weight:800;font-size:15px;line-height:1.2;min-height:44px;padding:8px 16px;border:2px solid #2b2833;border-radius:99px;background:#fbfbf5;color:#2b2833;box-shadow:2px 2px 0 #2b2833;cursor:pointer}
+.chip small{font-size:12px;opacity:.75;margin-left:3px}.chip[aria-pressed=true]{background:#2b2833;color:#fbfbf5}
+.chip:focus-visible{outline:3px solid #ED6A5A;outline-offset:2px}
+.dsec+.dsec{margin-top:44px}.dsec[hidden],.dsec [hidden]{display:none!important}.dsec .books+.books{margin-top:22px}
 footer.wrap{border-top:2px solid var(--line);padding-block:22px 40px;font-size:14px;color:var(--soft)}
 '''
 
@@ -167,6 +173,13 @@ T = {
 # Indonesian editions are described in Indonesian on both pages
 ID_DESC = ('descI', 'desc2I', 'desc3I', 'descAI', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI', 'descRI', 'descYI')
 T['en'].update({d: T['id'][d] for d in ID_DESC})
+FILTERJS = """<script>{const q=(s,e=document)=>[...e.querySelectorAll(s)],K=q("[data-k]"),L=q("[data-l]"),S=q(".dsec");let k="all",l="all";
+const go=()=>{K.forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));L.forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+S.forEach(s=>s.hidden=k!=="all"&&s.dataset.t!==k);q(".dsec .book").forEach(c=>c.hidden=l!=="all"&&c.querySelector("h3").lang!==l);
+const v=S.filter(s=>!s.hidden);S.forEach(s=>s.style.marginTop=s===v[0]?"0":"")};
+const fromHash=()=>{const h=location.hash.slice(1);if(S.some(s=>s.dataset.t===h)){k=h;go();document.getElementById("filter").scrollIntoView()}};
+K.forEach(b=>b.onclick=()=>{k=b.dataset.k;history.replaceState(null,"",k==="all"?location.pathname+location.search:"#"+k);go()});
+L.forEach(b=>b.onclick=()=>{l=b.dataset.l;go()});addEventListener("hashchange",fromHash);fromHash()}</script>"""
 def mb(f): return f'{os.path.getsize(os.path.join(DIST, "downloads", f))/1e6:.0f}'
 def page(k):
     t = T[k]
@@ -242,6 +255,14 @@ def page(k):
         e = (f'/downloads/{fe}.pdf', f'/downloads/mini-{cv}-en.webp', te, t['tagE'], de if k == 'en' else 'Buku mini yang sama dalam bahasa Inggris.', mb(fe + '.pdf'), 'en')
         i = (f'/downloads/{fi}.pdf', f'/downloads/mini-{cv}-id.webp', ti, t['tagI'], di, mb(fi + '.pdf'), 'id')
         mini += mk([e, i] if k == 'en' else [i, e], t['metaN'].replace('{n}', str(n)))
+    # filter by type (and by language: every item comes in both)
+    kinds = [('ebooks', t['h2'], 3), ('mini', t['h2n'], len(MINI)), ('activity', t['h2a'], 1), ('colouring', t['h2c'], 2), ('cards', t['h2k'], 1), ('craft', t['h2p'], 2), ('posters', t['h2o'], 2), ('maps', t['h2m'], 2)]
+    F = dict(en=('What are you looking for?', 'Everything', 'Language', 'Both', 'English', 'Indonesian'), id=('Cari unduhan apa?', 'Semua', 'Bahasa', 'Keduanya', 'Inggris', 'Indonesia'))[k]
+    chip = lambda a, v, lab, on, n='': f'<button type="button" class="chip" data-{a}="{v}" aria-pressed="{"true" if on else "false"}">{lab}{f" <small>{n}</small>" if n else ""}</button>'
+    filt = (f'<div class="filt" id="filter"><div role="group" aria-labelledby="ft"><b id="ft">{F[0]}</b><div class="chips">'
+            + chip('k', 'all', F[1], True, sum(x[2] for x in kinds)) + ''.join(chip('k', a, b, False, n) for a, b, n in kinds)
+            + f'</div></div><div role="group" aria-labelledby="fl"><b id="fl">{F[2]}</b><div class="chips">'
+            + chip('l', 'all', F[3], True) + chip('l', 'en', F[4], False) + chip('l', 'id', F[5], False) + '</div></div></div>')
     en_cur = 'aria-current="true"' if k == 'en' else ''
     id_cur = 'aria-current="true"' if k == 'id' else ''
     en_href = t['here'] if k == 'en' else t['other']
@@ -272,28 +293,30 @@ def page(k):
   <div class="kan"><div class="bubble">{t['bubble']}</div><img src="/kancil/hello.webp" alt="Si Kancil" width="600" height="825"></div>
 </div></header>
 <main class="wrap">
-  <h2>{t['h2']}</h2>
+  {filt}
+  <section class="dsec" data-t="ebooks"><h2>{t['h2']}</h2>
   <div class="books">{cards}</div>
-  <div class="books" style="margin-top:22px">{cards2}</div>
-  <div class="books" style="margin-top:22px">{cards3}</div>
-  <h2 class="h2c" id="mini">{t['h2n']}</h2>
+  <div class="books">{cards2}</div>
+  <div class="books">{cards3}</div></section>
+  <section class="dsec" data-t="mini"><h2 id="mini">{t['h2n']}</h2>
   <p style="margin:-10px 0 18px;font-size:16px">{t['leadN']}</p>
-  <div class="books">{mini}</div>
-  <h2 class="h2c">{t['h2a']}</h2>
-  <div class="books">{acards}</div>
-  <h2 class="h2c">{t['h2c']}</h2>
-  <div class="books">{ccards}</div>
-  <h2 class="h2c">{t['h2k']}</h2>
-  <div class="books maps">{kcards}</div>
-  <h2 class="h2c">{t['h2p']}</h2>
+  <div class="books">{mini}</div></section>
+  <section class="dsec" data-t="activity"><h2>{t['h2a']}</h2>
+  <div class="books">{acards}</div></section>
+  <section class="dsec" data-t="colouring"><h2>{t['h2c']}</h2>
+  <div class="books">{ccards}</div></section>
+  <section class="dsec" data-t="cards"><h2>{t['h2k']}</h2>
+  <div class="books maps">{kcards}</div></section>
+  <section class="dsec" data-t="craft"><h2>{t['h2p']}</h2>
   <div class="books">{bmcards}</div>
-  <div class="books" style="margin-top:22px">{pcards}</div>
-  <h2 class="h2c" id="posters">{t['h2o']}</h2>
-  <div class="books">{ocards}</div>
-  <h2 class="h2c">{t['h2m']}</h2>
-  <div class="books maps">{mcards}</div>
+  <div class="books">{pcards}</div></section>
+  <section class="dsec" data-t="posters"><h2 id="posters">{t['h2o']}</h2>
+  <div class="books">{ocards}</div></section>
+  <section class="dsec" data-t="maps"><h2>{t['h2m']}</h2>
+  <div class="books maps">{mcards}</div></section>
   <div class="note"><b>{t['noteH']}</b>{t['note']}</div>
 </main>
+{FILTERJS}
 <footer class="wrap">{t['foot']}</footer>
 </body>
 </html>

@@ -776,7 +776,7 @@ en=dict(
 <p>Drive south towards Bedulu for the famous “Elephant Cave”, where you enter through the wide-open mouth of a carved demon. Don’t look for elephants. The name may come from the statue of Ganesha inside, or from someone long ago who thought the face looked like one. Legend prefers a third version: the giant <strong>Kebo Iwa</strong> scratched the whole thing out with his fingernail.</p>
 <p>The cave has been known to archaeologists since 1923, but the bathing pools in front of it stayed hidden until 1954. Walk down to the stream as well. There you’ll find Buddhist carvings, a few minutes from Shiva’s symbols in the cave. Hindu and Buddhist, side by side.</p>
 <h2>4. Late afternoon: Yeh Pulu</h2>
-<p>This is the one most people miss, and it might become your favourite. About a kilometre from Goa Gajah, among the rice fields, is a rock wall <strong>25 metres long and 2 metres high</strong>, covered in nearly life-size people. A man carries jars on a pole. A hunter on horseback attacks a boar. Someone holds on to a horse’s tail.</p>
+<p>This is the one most people miss, and it might become your favourite. About a kilometre from Goa Gajah, among the rice fields, is a rock wall <strong>25 metres long and 2 metres high</strong>, covered in nearly life-size people. A man carries jars on a pole. A rider trots past. Another man stands face to face with a wild animal (a boar or a tiger? Even that is debated), and two men carry boars home on a pole. Someone holds on to a horse’s tail.</p>
 <p>What’s it about? Good question. Some researchers see ordinary life and everyday heroes, and others see the story of Krishna. Its age isn’t certain either, though the 14th or 15th century is the usual guess. You’ll probably have the wall to yourself, so take your time and come up with your own theory. You can <a href="/reliefs/yeh-pulu-everyday-life/">practise on the photos</a> first.</p>
 <h2>Before you go</h2>
 <ul>
@@ -813,7 +813,7 @@ id=dict(
 <p>Lanjut ke selatan, ke arah Bedulu. Pintu masuk guanya berupa mulut raksasa yang menganga lebar. Jangan mencari gajahnya, karena memang tidak ada. Namanya mungkin berasal dari arca Ganesha di dalam gua, atau dari orang zaman dulu yang mengira wajah di pintunya wajah gajah. Legenda punya versi sendiri: gua ini dibuat <strong>Kebo Iwa</strong>, si raksasa sakti, hanya dengan kuku jarinya.</p>
 <p>Para arkeolog mengenal gua ini sejak 1923, tapi kolam pemandian di depannya baru ditemukan pada 1954. Sempatkan turun ke sungai kecil di bawah. Di sana ada pahatan bercorak Buddha, hanya beberapa menit dari lambang Siwa di dalam gua. Hindu dan Buddha, bertetangga dengan damai.</p>
 <h2>4. Sore hari: Yeh Pulu</h2>
-<p>Inilah yang paling sering terlewat, padahal bisa jadi malah favoritmu. Sekitar satu kilometer dari Goa Gajah, di tengah sawah, ada dinding batu sepanjang <strong>25 meter dan setinggi 2 meter</strong> yang penuh sosok manusia, hampir seukuran aslinya. Ada orang memikul guci. Ada pemburu berkuda yang menyerang babi hutan. Ada pula yang berpegangan pada ekor kuda.</p>
+<p>Inilah yang paling sering terlewat, padahal bisa jadi malah favoritmu. Sekitar satu kilometer dari Goa Gajah, di tengah sawah, ada dinding batu sepanjang <strong>25 meter dan setinggi 2 meter</strong> yang penuh sosok manusia, hampir seukuran aslinya. Ada orang memikul guci. Ada penunggang kuda yang melintas. Ada orang yang berhadapan langsung dengan binatang buas (babi hutan atau harimau? Itu pun masih diperdebatkan), lalu dua orang memikul babi hutan hasil buruan. Ada pula yang berpegangan pada ekor kuda.</p>
 <p>Ceritanya tentang apa? Nah, itu dia. Sebagian peneliti melihat kehidupan sehari-hari dengan pahlawan-pahlawan biasa, sebagian lagi melihat kisah Kresna. Umurnya pun belum pasti, walau biasanya diperkirakan dari abad ke-14 atau ke-15. Tempat ini sering sepi, jadi nikmati pelan-pelan dan buatlah teorimu sendiri. Kamu juga bisa <a href="/id/relief/keseharian-yeh-pulu/">berlatih lewat foto-fotonya</a> dulu.</p>
 <h2>Sebelum berangkat</h2>
 <ul>
@@ -1051,7 +1051,7 @@ IMAGES = {
     cen='The real kancil: about 45 cm long and the size of a rabbit, with no antlers at all.',
     cid='Kancil sungguhan: panjangnya sekitar 45 cm, sebesar kelinci, dan sama sekali tidak bertanduk.')]},
  'garuda-who-freed-his-mother': {
-  'hero': dict(file='garuda-mother-1', focus=.2,
+  'hero': dict(file='garuda-mother-1', focus=.05,
     en='Illustration of Garuda, with an eagle’s head and wings and a human body in Javanese royal dress, flying above the clouds with a glowing golden pot of elixir while snakes look up from below.',
     id='Ilustrasi Garuda berkepala dan bersayap elang dengan tubuh manusia berbusana raja Jawa, terbang di atas awan membawa kendi emas amerta yang bercahaya, sementara para ular menatap dari bawah.'),
   'inside': [dict(file='garuda-mother-2', before=3,
@@ -1073,15 +1073,15 @@ IMAGES = {
     en='Illustration of a family in sarongs and sashes looking up at tall temple fronts carved into the green cliff of Gunung Kawi, Bali.',
     id='Ilustrasi sebuah keluarga berkain dan berselendang menatap candi-candi tinggi yang dipahat di tebing hijau Gunung Kawi, Bali.'),
   'inside': [dict(file='bali-day-2', before=3,
-    en='Illustration of the long carved rock wall of Yeh Pulu beside rice fields, with figures of a man carrying jars on a pole and a hunter on horseback drawing his bow at a deer.',
-    id='Ilustrasi dinding batu berelief Yeh Pulu yang panjang di tepi sawah, dengan sosok orang memikul guci dan pemburu berkuda yang membidik rusa.',
-    cen='Yeh Pulu: 25 metres of people going about their day. Or is it the story of Krishna? (Freely drawn: on the real wall, the hunters are after a boar.)',
-    cid='Yeh Pulu: 25 meter penuh orang yang sibuk dengan urusannya. Atau jangan-jangan kisah Kresna? (Digambar bebas: di dinding aslinya, yang diburu adalah babi hutan.)')]},
+    en='Illustration of the long carved rock wall of Yeh Pulu beside rice fields, with figures of a man carrying jars on a pole, a rider on horseback, and two men carrying boars that hang from a pole.',
+    id='Ilustrasi dinding batu berelief Yeh Pulu yang panjang di tepi sawah, dengan sosok orang memikul guci, penunggang kuda, dan dua orang memikul babi hutan yang digantung pada sebatang pikulan.',
+    cen='Yeh Pulu: 25 metres of people going about their day. Or is it the story of Krishna?',
+    cid='Yeh Pulu: 25 meter penuh orang yang sibuk dengan urusannya. Atau jangan-jangan kisah Kresna?')]},
  'prajnaparamita-whose-face': {
-  'hero': dict(file='prajnaparamita-1', focus=.2,
-    en='Illustration of a museum visitor seen from behind, looking at the statue of Prajnaparamita, with the faint shapes of two Javanese queens in the light on either side.',
+  'hero': dict(file='prajnaparamita-1', focus=.1,
+    en='Illustration of a museum visitor seen from behind, looking at the statue of Prajnaparamita, whose book rests on a lotus beside her, with the faint shapes of two Javanese queens in the light on either side.',
     cen='Goddess, Ken Dedes or Gayatri? The statue is freely drawn here; the photo below shows the real one.',
-    id='Ilustrasi seorang pengunjung museum dari belakang yang menatap arca Prajnaparamita, dengan bayangan samar dua ratu Jawa dalam cahaya di kiri dan kanannya.',
+    id='Ilustrasi seorang pengunjung museum dari belakang yang menatap arca Prajnaparamita dengan kitab di atas teratai di sampingnya, dan bayangan samar dua ratu Jawa dalam cahaya di kiri dan kanannya.',
     cid='Sang dewi, Ken Dedes, atau Gayatri? Arcanya digambar bebas; foto aslinya ada di bawah.'),
   'inside': [dict(file='returned-heritage-2', before=0, label='photo',
     en='Photograph of the stone statue of Prajnaparamita from Singhasari, seated cross-legged on a lotus with her hands in the teaching gesture.',
