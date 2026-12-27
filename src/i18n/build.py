@@ -125,6 +125,8 @@ open(DIST + '/sitemap.xml', 'w').write(
     f'<url><loc>{BASE}/id/</loc><lastmod>{today}</lastmod>{alt}</url>\n'
     f'<url><loc>{BASE}/downloads/</loc><lastmod>{today}</lastmod></url>\n'
     f'<url><loc>{BASE}/id/downloads/</loc><lastmod>{today}</lastmod></url>\n'
+    f'<url><loc>{BASE}/downloads/paper-models/</loc><lastmod>{today}</lastmod></url>\n'
+    f'<url><loc>{BASE}/id/downloads/model-kertas/</loc><lastmod>{today}</lastmod></url>\n'
     f'<url><loc>{BASE}/trip/</loc><lastmod>{today}</lastmod></url>\n'
     f'<url><loc>{BASE}/id/trip/</loc><lastmod>{today}</lastmod></url>\n'
     f'<url><loc>{BASE}/kingdoms/</loc><lastmod>{today}</lastmod></url>\n'

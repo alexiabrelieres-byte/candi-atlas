@@ -57,6 +57,7 @@ main h2{font-size:clamp(26px,4vw,34px);margin-bottom:20px}
 .book:not(.map)>div{align-self:stretch;display:flex;flex-direction:column;align-items:flex-start}
 .book:not(.map) .meta{margin-bottom:14px}
 .book:not(.map) .dl{margin-top:auto}
+.book .dl.alt{margin-top:10px;background:#F4F1BB}
 @media(max-width:420px){.book{grid-template-columns:minmax(0,1fr)}.book img{max-width:200px}}
 .book img{width:100%;height:auto;border:2px solid #2b2833;border-radius:6px;display:block;background:#fff}
 .book h3{font-size:22px}
@@ -183,6 +184,9 @@ def page(k):
     pE = ('/downloads/Build-a-Candi-Paper-Models.pdf', '/downloads/models-cover-en.webp', 'Build a Candi! Paper Models', t['tagPE'], t['descPE'], mb('Build-a-Candi-Paper-Models.pdf'), 'en')
     pI = ('/downloads/Ayo-Membuat-Candi-Model-Kertas.pdf', '/downloads/models-cover-id.webp', 'Ayo Membuat Candi! Model Kertas', t['tagPI'], t['descPI'], mb('Ayo-Membuat-Candi-Model-Kertas.pdf'), 'id')
     pcards = mk([pE, pI] if k == 'en' else [pI, pE], t['metaP'])
+    p3 = '/downloads/paper-models/' if k == 'en' else '/id/downloads/model-kertas/'
+    p3t = 'See them fold in 3D' if k == 'en' else 'Lihat cara melipatnya dalam 3D'
+    pcards = pcards.replace('</a></div></article>', f'</a><a class="dl alt" href="{p3}">▶ {p3t}</a></div></article>')
     bmE = ('/downloads/Candi-Atlas-Bookmarks.pdf', '/downloads/bookmarks-cover-en.webp', 'Temple Bookmarks', t['tagPE'], t['descBE'], mb('Candi-Atlas-Bookmarks.pdf'), 'en')
     bmI = ('/downloads/Candi-Atlas-Pembatas-Buku.pdf', '/downloads/bookmarks-cover-id.webp', 'Pembatas Buku Candi', t['tagPI'], t['descBI'], mb('Candi-Atlas-Pembatas-Buku.pdf'), 'id')
     bmcards = mk([bmE, bmI] if k == 'en' else [bmI, bmE], t['metaB'])
@@ -259,6 +263,7 @@ os.makedirs(os.path.join(DIST, 'downloads'), exist_ok=True)
 os.makedirs(os.path.join(DIST, 'id', 'downloads'), exist_ok=True)
 open(os.path.join(DIST, 'downloads', 'index.html'), 'w', encoding='utf-8').write(page('en'))
 open(os.path.join(DIST, 'id', 'downloads', 'index.html'), 'w', encoding='utf-8').write(page('id'))
+exec(open(os.path.join(HERE, 'papermodels.py'), encoding='utf-8').read())
 if __name__ == '__main__' or __file__.endswith('downloads.py'):
     exec(open(os.path.join(HERE, 'sidenav.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, 'sidenav.py')})
     exec(open(os.path.join(HERE, 'counter.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, 'counter.py')})
