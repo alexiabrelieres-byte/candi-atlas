@@ -290,7 +290,7 @@ en=dict(
 <h2>Step 4: choose a kingdom</h2>
 <p>Temples don’t always fit neatly into one kingdom. <strong>Candi Penataran</strong>, for example, was in use from 1197 until the 15th century, from Kediri all the way into Majapahit. So each temple is placed under the kingdom it’s most linked with, and the notes explain the rest.</p>
 <h2>Step 5: draw, scan and share</h2>
-<p>The little drawings show a <strong>typical example</strong> of each kind of site (a temple, a gate, a bathing place) rather than a measured plan of every building. Where researchers have made 3D scans, you can turn the temple around on your screen. And visitors can share their own photos: the location data is removed on your phone before anything is sent, so nobody can tell where you were.</p>
+<p>The little drawings show a <strong>typical example</strong> of each kind of site (a temple, a gate, a bathing place) rather than a measured plan of every building. Where researchers have made 3D scans, you can turn the temple around on your screen.</p>
 <h2>Step 6: say it twice</h2>
 <p>Everything on the atlas is written in <strong>English and Bahasa Indonesia</strong>. The Indonesian isn’t a word-for-word copy; it’s written to sound natural, because a site about Indonesian heritage should feel at home in Indonesian.</p>
 <h2>Step 7: get it wrong, then fix it</h2>
@@ -316,7 +316,7 @@ id=dict(
 <h2>Langkah 4: pilih kerajaannya</h2>
 <p>Candi tidak selalu bisa dimasukkan dengan rapi ke satu kerajaan. <strong>Candi Penataran</strong>, misalnya, digunakan sejak 1197 sampai abad ke-15, dari masa Kediri hingga Majapahit. Jadi setiap candi saya tempatkan di bawah kerajaan yang paling erat hubungannya, dan sisanya dijelaskan dalam catatan.</p>
 <h2>Langkah 5: gambar, pindai, dan bagikan</h2>
-<p>Gambar-gambar kecil di atlas menunjukkan <strong>contoh umum</strong> tiap jenis situs (candi, gapura, petirtaan), bukan denah terukur setiap bangunan. Kalau para peneliti sudah membuat pindaian 3D, kamu bisa memutar candinya di layar. Pengunjung juga bisa berbagi foto sendiri: data lokasinya dihapus di ponselmu sebelum foto dikirim, jadi tidak ada yang bisa tahu di mana kamu berada.</p>
+<p>Gambar-gambar kecil di atlas menunjukkan <strong>contoh umum</strong> tiap jenis situs (candi, gapura, petirtaan), bukan denah terukur setiap bangunan. Kalau para peneliti sudah membuat pindaian 3D, kamu bisa memutar candinya di layar.</p>
 <h2>Langkah 6: tulis dua kali</h2>
 <p>Semua isi atlas ditulis dalam <strong>bahasa Inggris dan bahasa Indonesia</strong>. Versi Indonesianya bukan terjemahan kata per kata, melainkan ditulis supaya terasa alami, karena situs tentang warisan budaya Indonesia memang seharusnya terasa akrab dalam bahasa Indonesia.</p>
 <h2>Langkah 7: salah, lalu diperbaiki</h2>
