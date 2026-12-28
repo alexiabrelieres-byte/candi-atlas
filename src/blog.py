@@ -28,7 +28,7 @@ def mins(h): return max(2, round(words(h) / 200))
 U = {
  'en': dict(home='/', blog='/blog/', back='← Back to the atlas', title='Blog', crumb='Blog',
     lead='Stories, myths and surprises from the world of the candi, for curious grown-ups. Written in English and Indonesian.',
-    all='All topics', read='min read', by='By Alexia Brelière-Sulistyono', more='Read the story →', sources='Sources and further reading',
+    all='All topics', read='min read', by='By The Candi Atlas', more='Read the story →', sources='Sources and further reading',
     share='Share this story', copy='Copy link', copied='Link copied!', native='Share…', email='Email',
     comments='Comments', cempty='No comments yet. Be the first to share your thoughts!', cname='Your name or nickname',
     ctext='Your comment', csend='Post comment', csending='Posting…', cthanks='Thank you! Your comment is now on the page.',
@@ -38,11 +38,11 @@ U = {
     report='Report', rwhy='Why are you reporting this comment?', rsend='Send report', rdone='Thanks. This comment is hidden until we check it.',
     reasons=[('offensive', 'Offensive or hateful'), ('spam', 'Spam or advertising'), ('personal', 'Shares someone’s personal details'), ('other', 'Something else')],
     loading='Loading comments…', keep='More stories', tbl='Topics',
-    foot='The Candi Atlas · made by Alexia Brelière-Sulistyono · <a href="/">thecandiatlas.org</a>',
+    foot='The Candi Atlas · <a href="/">thecandiatlas.org</a>',
     desc='The Candi Atlas blog: stories, myths, travel tips and big questions about the ancient temples of Indonesia.'),
  'id': dict(home='/id/', blog='/id/blog/', back='← Kembali ke atlas', title='Blog', crumb='Blog',
     lead='Cerita, mitos, dan kejutan seputar dunia candi, untuk pembaca dewasa yang penasaran. Ditulis dalam bahasa Indonesia dan Inggris.',
-    all='Semua topik', read='menit baca', by='Oleh Alexia Brelière-Sulistyono', more='Baca ceritanya →', sources='Sumber dan bacaan lanjutan',
+    all='Semua topik', read='menit baca', by='Oleh The Candi Atlas', more='Baca ceritanya →', sources='Sumber dan bacaan lanjutan',
     share='Bagikan cerita ini', copy='Salin tautan', copied='Tautan tersalin!', native='Bagikan…', email='Email',
     comments='Komentar', cempty='Belum ada komentar. Jadilah yang pertama berbagi pendapat!', cname='Nama atau nama panggilanmu',
     ctext='Komentarmu', csend='Kirim komentar', csending='Mengirim…', cthanks='Terima kasih! Komentarmu sudah tampil di halaman ini.',
@@ -52,7 +52,7 @@ U = {
     report='Laporkan', rwhy='Kenapa kamu melaporkan komentar ini?', rsend='Kirim laporan', rdone='Terima kasih. Komentar ini disembunyikan sampai kami periksa.',
     reasons=[('offensive', 'Kasar atau penuh kebencian'), ('spam', 'Spam atau iklan'), ('personal', 'Membagikan data pribadi orang lain'), ('other', 'Alasan lain')],
     loading='Memuat komentar…', keep='Cerita lainnya', tbl='Topik',
-    foot='The Candi Atlas · dibuat oleh Alexia Brelière-Sulistyono · <a href="/id/">thecandiatlas.org</a>',
+    foot='The Candi Atlas · <a href="/id/">thecandiatlas.org</a>',
     desc='Blog The Candi Atlas: cerita, mitos, tips jalan-jalan, dan pertanyaan besar seputar candi kuno di Indonesia.'),
 }
 UPD = {'en': 'Updated', 'id': 'Diperbarui'}
@@ -299,7 +299,7 @@ def article(p, k):
     reasons = ''.join(f'<option value="{v}">{esc(l)}</option>' for v, l in t['reasons'])
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": a['title'], "description": a['dek'], "inLanguage": k,
           "datePublished": p['date'], "dateModified": p.get('updated', p['date']), "image": ([BASE + f'/blog/img/{im["hero"]["file"]}-1536.webp', BASE + og] if im else BASE + og), "url": url, "mainEntityOfPage": url,
-          "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"},
+          "author": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
           "publisher": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
           "license": "https://creativecommons.org/licenses/by-nc/4.0/", "articleSection": tname(p['topic'], k)}
     cfg = json.dumps(dict(post=p['slug'], lang=k, url=url, title=a['title'], t={x: t[x] for x in

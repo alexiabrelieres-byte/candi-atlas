@@ -45,7 +45,7 @@ def seo(lang):
     ld = [{
         "@context": "https://schema.org", "@type": "WebSite", "name": "The Candi Atlas", "url": BASE + '/',
         "inLanguage": ["en", "id"], "description": desc,
-        "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"}
+        "author": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'}
     }, {
         "@context": "https://schema.org", "@type": "Dataset", "name": "The Candi Atlas" + ('' if en else ' (Bahasa Indonesia)'),
         "description": desc, "url": url, "inLanguage": lang,
@@ -53,9 +53,8 @@ def seo(lang):
                      else ["candi", "candi Hindu", "candi Buddha", "Indonesia", "Jawa", "Majapahit", "Borobudur", "Prambanan", "arkeologi"]),
         "spatialCoverage": {"@type": "Place", "name": "Indonesia"},
         "temporalCoverage": "0400/1527",
-        "creator": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"},
-        "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by-nc/4.0/", "creditText": "The Candi Atlas (thecandiatlas.org)",
-        "copyrightHolder": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"}, "dateModified": datetime.date.today().isoformat()
+        "creator": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
+        "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by-nc/4.0/", "creditText": "The Candi Atlas (thecandiatlas.org)", "dateModified": datetime.date.today().isoformat()
     }]
     return (f'<title>{title}</title>\n'
             f'<meta name="description" content="{desc}">\n'

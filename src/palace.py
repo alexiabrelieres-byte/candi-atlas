@@ -97,7 +97,7 @@ def page(M, k):
     srcs = ''.join(f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(n)}</a></li>' for n, u in M['src'])
     ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": t['title'], "headline": t['title'], "description": t['dek'], "inLanguage": k,
           "url": url, "learningResourceType": "interactive 3D model", "datePublished": "2026-12-26", "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-          "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"}, "publisher": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
+          "author": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'}, "publisher": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
           "about": [{"@type": "Organization", "name": M['kingdom']}]}
     cfg = json.dumps({'t': {}, 'spots': spots}, ensure_ascii=False)
     return head(k, t['seo'], t['dek'], here, PATH[ok], f"/3d/img/{M['key']}-share.jpg", ogt=t['title']).replace('<body>', '<body>', 1) + f'''
