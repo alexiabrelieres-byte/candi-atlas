@@ -122,6 +122,9 @@ T = {
    h2o='Posters', metaO='1 page · PDF to print · A2 or A3 (A2 is easier to read)', a2='A2',
    descRE='The family behind Singhasari and Majapahit on one wall chart: 16 rulers from Ken Arok to Ranawijaya, who married whom, and the temples linked to each reign. It also shows where the old texts disagree, and why tradition names Brawijaya V as the last king.',
    descYE='The kings the records name, from 682 to the 1300s, on a timeline drawn to scale. See which names come from Sumatra, China, India or Thailand, and where the records go silent for a hundred years or more.',
+   descJE='The jong, the giant sailing ship of Majapahit’s time, with its side cut open: layered planks, wooden pegs instead of nails, two rudders and a hold full of cargo. It also compares three ships people mix up, and shows how much a jong could carry.',
+   descLE='At home with a Majapahit family about 650 years ago: the house, the meal, the piggy bank and the coins they took to market. With notes on what we know and what is a guess.',
+   descWE='What did people wear in Majapahit? A nobleman, a noblewoman and a farmer, from the wrapped cloth and the kris to bare feet, because even the king went without shoes.',
    h2m='Maps', tagME='English and Indonesian labels', tagMI='Indonesian edition',
    descME='All 122 temples on one accurate map of Indonesia, with close-ups of Central Java, East Java and Bali, a legend and a numbered list of sites. Print it for a wall or a classroom.',
    descMI='The same map, with every label in Bahasa Indonesia.',
@@ -163,6 +166,12 @@ T = {
    descRI='Keluarga di balik Singhasari dan Majapahit dalam satu poster: 16 penguasa dari Ken Arok sampai Ranawijaya, siapa menikah dengan siapa, dan candi-candi yang terkait dengan masa pemerintahan mereka. Ada juga penjelasan kenapa naskah-naskah lama kadang berbeda, dan kenapa Brawijaya V dikenal sebagai raja terakhir.',
    descYE='Poster raja-raja Sriwijaya yang sama dalam bahasa Inggris.',
    descYI='Raja-raja yang namanya tercatat, dari tahun 682 sampai abad ke-14, dalam garis waktu yang digambar sesuai skala. Lihat nama mana yang berasal dari catatan di Sumatra, Tiongkok, India, atau Thailand, dan kapan catatannya kosong sampai seratus tahun atau lebih.',
+   descJE='Poster Jung Jawa yang sama dalam bahasa Inggris.',
+   descJI='Kapal layar raksasa zaman Majapahit, lengkap dengan isi lambungnya: papan berlapis, pasak kayu tanpa paku besi, dua kemudi, dan ruang muatan yang penuh barang. Ada juga perbandingan tiga kapal yang sering tertukar dan berapa ton yang bisa dimuat sebuah jung.',
+   descLE='Poster kehidupan sehari-hari yang sama dalam bahasa Inggris.',
+   descLI='Bertamu ke rumah keluarga Majapahit, sekitar 650 tahun lalu: rumahnya, makan bersama, celengan babi, dan uang kepeng untuk belanja di pasar. Ada catatan tentang mana yang kita tahu dan mana yang masih tebakan.',
+   descWE='Poster pakaian yang sama dalam bahasa Inggris.',
+   descWI='Seperti apa pakaian orang Majapahit? Kenalan dengan bangsawan dan petani, dari kain panjang dan keris sampai kaki tanpa alas. Raja pun tidak memakai alas kaki!',
    h2m='Peta', tagME='Label bahasa Inggris dan Indonesia', tagMI='Edisi bahasa Indonesia',
    descME='Peta yang sama, dengan label dalam bahasa Inggris dan Indonesia.',
    descMI='Semua 122 candi dalam satu peta Indonesia yang akurat, dengan peta kecil Jawa Tengah, Jawa Timur, dan Bali, keterangan, serta daftar situs bernomor. Cetak untuk dinding atau kelas.',
@@ -173,7 +182,7 @@ T = {
    desc='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
 # Indonesian editions are described in Indonesian on both pages
-ID_DESC = ('descI', 'desc2I', 'desc3I', 'descAI', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI', 'descRI', 'descYI')
+ID_DESC = ('descI', 'desc2I', 'desc3I', 'descAI', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI', 'descRI', 'descYI', 'descJI', 'descLI', 'descWI')
 T['en'].update({d: T['id'][d] for d in ID_DESC})
 FILTERJS = """<script>{const q=(s,e=document)=>[...e.querySelectorAll(s)],K=q("[data-k]"),L=q("[data-l]"),S=q(".dsec");let k="all",l="all";
 const go=()=>{K.forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));L.forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
@@ -232,12 +241,20 @@ def page(k):
     rI = ('Silsilah-Wangsa-Rajasa', '/downloads/rajasa-thumb-id.webp', 'Wangsa Rajasa', t['tagI'], t['descRI'], 'id')
     yE = ('Kings-of-Sriwijaya-Timeline', '/downloads/sriwijaya-thumb-en.webp', 'The Kings of Sriwijaya', t['tagE'], t['descYE'], 'en')
     yI = ('Raja-Raja-Sriwijaya', '/downloads/sriwijaya-thumb-id.webp', 'Raja-Raja Sriwijaya', t['tagI'], t['descYI'], 'id')
-    ocards = ''.join(
-        f'<article class="book"><img src="{cv}" alt="" width="900" height="1273" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
+    jE = ('Jung-Jawa-Ship-Poster', '/downloads/jung-jawa-thumb-en.webp', 'Jung Jawa: Java’s Giant Ship', t['tagE'], t['descJE'], 'en')
+    jI = ('Poster-Jung-Jawa', '/downloads/jung-jawa-thumb-id.webp', 'Jung Jawa: Kapal Raksasa Zaman Majapahit', t['tagI'], t['descJI'], 'id')
+    lE = ('Daily-Life-in-Majapahit', '/downloads/daily-life-thumb-en.webp', 'Daily Life in Majapahit', t['tagE'], t['descLE'], 'en')
+    lI = ('Kehidupan-Sehari-hari-di-Majapahit', '/downloads/daily-life-thumb-id.webp', 'Kehidupan Sehari-hari di Majapahit', t['tagI'], t['descLI'], 'id')
+    wE = ('What-People-Wore-in-Majapahit', '/downloads/clothes-thumb-en.webp', 'What People Wore in Majapahit', t['tagE'], t['descWE'], 'en')
+    wI = ('Pakaian-Orang-Majapahit', '/downloads/clothes-thumb-id.webp', 'Pakaian Orang Majapahit', t['tagI'], t['descWI'], 'id')
+    poster = lambda items, cls, h: ''.join(
+        f'<article class="{cls}"><img src="{cv}" alt="" width="900" height="{h}" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
         f'<span class="tag">{tg}</span><p{" lang=id" if bl == "id" else ""}>{ds}</p><p class="meta">{t["metaO"]}</p><div class="dls">'
         + ''.join(f'<a class="dl" href="/downloads/{base}-{sz}.pdf" download>{DLICON}{t["dl"]} · {sz} ({mb(base + "-" + sz + ".pdf")} MB)</a>' for sz in ('A2', 'A3'))
         + '</div></div></article>'
-        for base, cv, ttl, tg, ds, bl in ([rE, rI, yE, yI] if k == 'en' else [rI, rE, yI, yE]))
+        for base, cv, ttl, tg, ds, bl in items)
+    ocards = poster([rE, rI, yE, yI, jE, jI] if k == 'en' else [rI, rE, yI, yE, jI, jE], 'book', 1273)
+    owide = poster([lE, lI, wE, wI] if k == 'en' else [lI, lE, wI, wE], 'book map', 636)
     maps = [mE, mI, tE, tI] if k == 'en' else [mI, mE, tI, tE]
     mcards = ''.join(
         f'<article class="book map"><img src="{cv}" alt="" width="900" height="637" loading="lazy"><div><h3 lang="{bl}">{ttl}</h3>'
@@ -258,7 +275,7 @@ def page(k):
         i = (f'/downloads/{fi}.pdf', f'/downloads/mini-{cv}-id.webp', ti, t['tagI'], di, mb(fi + '.pdf'), 'id')
         mini += mk([e, i] if k == 'en' else [i, e], t['metaN'].replace('{n}', str(n)))
     # filter by type (and by language: every item comes in both)
-    kinds = [('ebooks', t['h2'], 3), ('mini', t['h2n'], len(MINI)), ('activity', t['h2a'], 1), ('colouring', t['h2c'], 2), ('cards', t['h2k'], 1), ('craft', t['h2p'], 2), ('posters', t['h2o'], 2), ('maps', t['h2m'], 2)]
+    kinds = [('ebooks', t['h2'], 3), ('mini', t['h2n'], len(MINI)), ('activity', t['h2a'], 1), ('colouring', t['h2c'], 2), ('cards', t['h2k'], 1), ('craft', t['h2p'], 2), ('posters', t['h2o'], 5), ('maps', t['h2m'], 2)]
     F = dict(en=('What are you looking for?', 'Everything', 'Language', 'Both', 'English', 'Indonesian'), id=('Cari unduhan apa?', 'Semua', 'Bahasa', 'Keduanya', 'Inggris', 'Indonesia'))[k]
     chip = lambda a, v, lab, on, n='': f'<button type="button" class="chip" data-{a}="{v}" aria-pressed="{"true" if on else "false"}">{lab}{f" <small>{n}</small>" if n else ""}</button>'
     filt = (f'<div class="filt" id="filter"><div role="group" aria-labelledby="ft"><b id="ft">{F[0]}</b><div class="chips">'
@@ -313,7 +330,8 @@ def page(k):
   <div class="books">{bmcards}</div>
   <div class="books">{pcards}</div></section>
   <section class="dsec" data-t="posters"><h2 id="posters">{t['h2o']}</h2>
-  <div class="books">{ocards}</div></section>
+  <div class="books">{ocards}</div>
+  <div class="books maps">{owide}</div></section>
   <section class="dsec" data-t="maps"><h2>{t['h2m']}</h2>
   <div class="books maps">{mcards}</div></section>
   <div class="note"><b>{t['noteH']}</b>{t['note']}</div>
