@@ -299,7 +299,7 @@ def article(p, k):
     reasons = ''.join(f'<option value="{v}">{esc(l)}</option>' for v, l in t['reasons'])
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": a['title'], "description": a['dek'], "inLanguage": k,
           "datePublished": p['date'], "dateModified": p.get('updated', p['date']), "image": ([BASE + f'/blog/img/{im["hero"]["file"]}-1536.webp', BASE + og] if im else BASE + og), "url": url, "mainEntityOfPage": url,
-          "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono", "url": BASE + ('/about/' if k == 'en' else '/id/about/')},
+          "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"},
           "publisher": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
           "license": "https://creativecommons.org/licenses/by-nc/4.0/", "articleSection": tname(p['topic'], k)}
     cfg = json.dumps(dict(post=p['slug'], lang=k, url=url, title=a['title'], t={x: t[x] for x in

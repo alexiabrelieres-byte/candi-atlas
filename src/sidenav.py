@@ -28,7 +28,7 @@ def add(path, lang):
     assert s.count('</body>') == 1, f
     open(f, 'w', encoding='utf-8').write(s.replace('</body>', block(lang) + '</body>'))
 
-PAGES = [('downloads/paper-models/index.html', 'en'), ('id/downloads/model-kertas/index.html', 'id'), ('palaces/majapahit/index.html', 'en'), ('id/istana/majapahit/index.html', 'id'), ('3d/index.html', 'en'), ('id/3d/index.html', 'id'), ('3d/muaro-jambi/index.html', 'en'), ('id/3d/muaro-jambi/index.html', 'id'), ('3d/majapahit-neighbourhood/index.html', 'en'), ('id/3d/permukiman-majapahit/index.html', 'id'), ('downloads/index.html', 'en'), ('id/downloads/index.html', 'id'), ('about/index.html', 'en'), ('id/about/index.html', 'id')]
+PAGES = [('downloads/paper-models/index.html', 'en'), ('id/downloads/model-kertas/index.html', 'id'), ('palaces/majapahit/index.html', 'en'), ('id/istana/majapahit/index.html', 'id'), ('3d/index.html', 'en'), ('id/3d/index.html', 'id'), ('3d/muaro-jambi/index.html', 'en'), ('id/3d/muaro-jambi/index.html', 'id'), ('3d/majapahit-neighbourhood/index.html', 'en'), ('id/3d/permukiman-majapahit/index.html', 'id'), ('downloads/index.html', 'en'), ('id/downloads/index.html', 'id')]
 for pre, k in (('', 'en'), ('id/', 'id')):
     d = os.path.join(DIST, pre + 'blog')
     if os.path.isdir(d):

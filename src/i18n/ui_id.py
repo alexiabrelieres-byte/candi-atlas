@@ -16,7 +16,6 @@ HTML_PAIRS = [
     ('<a class="mrel" href="/reliefs/">Reading temple reliefs</a>', '<a class="mrel" href="/id/relief/">Membaca relief candi</a>'),
     ('<a href="/3d/" class="fnpal">', '<a href="/id/3d/" class="fnpal">'), ('<span>Ancient Indonesia in 3D</span>', '<span>Indonesia kuno 3D</span>'),
     ('<a class="mgl" href="/glossary/">Glossary</a>', '<a class="mgl" href="/id/glossary/">Glosarium</a>'),
-    ('<a class="mab" href="/about/">About the creator</a>', '<a class="mab" href="/id/about/">Tentang pembuat</a>'),
     ('<span class="mgh">Explore</span>', '<span class="mgh">Jelajahi</span>'), ('<span class="mgh">Read and learn</span>', '<span class="mgh">Baca dan belajar</span>'), ('<span class="mgh">More</span>', '<span class="mgh">Lainnya</span>'),
     ('<a class="ebk eblog" href="/blog/"><span class="ebnew">New</span><span>Read the blog</span>', '<a class="ebk eblog" href="/id/blog/"><span class="ebnew">Baru</span><span>Baca blognya</span>'),
     ('<a href="/blog/" class="fnblog">', '<a href="/id/blog/" class="fnblog">'),
@@ -25,8 +24,7 @@ HTML_PAIRS = [
     ('<span>Free ebooks</span>', '<span>E-book gratis</span>'),
     ('<a class="mtrip" href="/trip/" id="tripnav">', '<a class="mtrip" href="/id/trip/" id="tripnav">'),
     ('<p class="fcreator"><a href="/temples/">All temple pages →</a></p>', '<p class="fcreator"><a href="/id/temples/">Semua halaman candi →</a></p>'),
-    ('<p class="fcreator"><a href="/about/">About the creator of this website →</a></p>', '<p class="fcreator"><a href="/id/about/">Tentang pembuat situs ini →</a></p>'),
-    ('<a href="/about/" class="fnabout">', '<a href="/id/about/" class="fnabout">'), ('<span>About the creator</span>', '<span>Tentang pembuat</span>'),
+    
     ('<a href="/trip/" class="fntrip">', '<a href="/id/trip/" class="fntrip">'),
     ('<a class="msub" href="/styles/" id="stylesnav">', '<a class="msub" href="/id/styles/" id="stylesnav">'),
     ('<a href="/styles/" class="fnsty">', '<a href="/id/styles/" class="fnsty">'),

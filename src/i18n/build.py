@@ -45,7 +45,7 @@ def seo(lang):
     ld = [{
         "@context": "https://schema.org", "@type": "WebSite", "name": "The Candi Atlas", "url": BASE + '/',
         "inLanguage": ["en", "id"], "description": desc,
-        "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono", "url": "https://alexiabrelieres.framer.website/"}
+        "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"}
     }, {
         "@context": "https://schema.org", "@type": "Dataset", "name": "The Candi Atlas" + ('' if en else ' (Bahasa Indonesia)'),
         "description": desc, "url": url, "inLanguage": lang,
@@ -135,8 +135,6 @@ open(DIST + '/sitemap.xml', 'w').write(
     f'<url><loc>{BASE}/id/styles/</loc><lastmod>{today}</lastmod></url>\n'
     f'<url><loc>{BASE}/glossary/</loc><lastmod>{today}</lastmod></url>\n'
     f'<url><loc>{BASE}/id/glossary/</loc><lastmod>{today}</lastmod></url>\n'
-    f'<url><loc>{BASE}/about/</loc><lastmod>{today}</lastmod></url>\n'
-    f'<url><loc>{BASE}/id/about/</loc><lastmod>{today}</lastmod></url>\n'
     f'<url><loc>{BASE}/sinauaksara/</loc><lastmod>{today}</lastmod></url>\n</urlset>\n')
 open(DIST + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
 print('built', len(en), len(idv), 'BASE', BASE)
@@ -144,7 +142,6 @@ print('built', len(en), len(idv), 'BASE', BASE)
 shutil.copytree(os.path.join(HERE, '..', 'sinauaksara'), os.path.join(DIST, 'sinauaksara'), dirs_exist_ok=True)
 exec(open(os.path.join(HERE, '..', 'downloads.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'downloads.py')})
 
-exec(open(os.path.join(HERE, '..', 'about.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'about.py')})
 exec(open(os.path.join(HERE, '..', 'blog.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'blog.py')})
 exec(open(os.path.join(HERE, '..', 'reliefs.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'reliefs.py')})
 exec(open(os.path.join(HERE, '..', 'palace.py'), encoding='utf-8').read(), {'__file__': os.path.join(HERE, '..', 'palace.py')})

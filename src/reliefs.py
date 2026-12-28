@@ -90,7 +90,7 @@ def page(S, k):
     og = f'/reliefs/img/{S["slug"]}-share.jpg'
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": t['title'], "description": t['dek'], "inLanguage": k, "url": url,
           "mainEntityOfPage": url, "datePublished": S.get("date", "2026-12-26"), "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-          "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono", "url": BASE + ('/about/' if k == 'en' else '/id/about/')},
+          "author": {"@type": "Person", "name": "Alexia Brelière-Sulistyono"},
           "publisher": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
           "about": [{"@type": "LandmarksOrHistoricalBuildings", "name": S['tname'], "url": BASE + tpath(S, k)}],
           "image": [{"@type": "ImageObject", "contentUrl": f"{BASE}/reliefs/img/{p['file']}-{p['big']}.webp", "name": p[k]['t'], "creator": {"@type": "Organization" if p.get('credit') else "Person", "name": p.get('credit', CR)['name']},
