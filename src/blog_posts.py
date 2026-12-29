@@ -14,6 +14,8 @@ LINKS = [('Candi Sambisari', 'candi-sambisari'), ('Candi Ijo', 'candi-ijo'), ('P
     ('Candi Kidal', 'candi-kidal'), ('Candi Brahu', 'candi-brahu'), ('Candi Singosari', 'candi-singosari'), ('Candi Sewu', 'candi-sewu'),
     ('Tirta Empul', 'pura-tirta-empul'), ('Gunung Kawi', 'gunung-kawi'), ('Goa Gajah', 'goa-gajah'), ('Yeh Pulu', 'yeh-pulu'),
     ('Bajang Ratu', 'candi-bajang-ratu'), ('Wringin Lawang', 'gapura-wringin-lawang'), ('Candi Gayatri', 'candi-gayatri-boyolangu'),
+    ('Arjuna complex', 'arjuna-complex-dieng'), ('Kompleks Arjuna', 'arjuna-complex-dieng'), ('Candi Bima', 'candi-bima'), ('Jolotundo', 'petirtaan-jolotundo'), ('Belahan', 'petirtaan-belahan'),
+    ('Mount Penanggungan', 'penanggungan-terraced-sanctuaries'), ('Gunung Penanggungan', 'penanggungan-terraced-sanctuaries'), ('Candi Tikus', 'candi-tikus'),
     ('Ratu Boko', 'ratu-boko'), ('Prambanan', 'prambanan'), ('Borobudur', 'borobudur')]
 
 POSTS = [
@@ -960,6 +962,401 @@ id=dict(
           ('Mapping Majapahit: Wardenaar’s Archaeological Survey at Trowulan in 1815 (Gomperts, Haag, dan Carey, Indonesia)', 'https://hdl.handle.net/1813/54575'),
           ('Nagarakertagama dan Trowulan (A.S. Wibowo, Berkala Arkeologi)', 'https://ejournal.brin.go.id/berkalaarkeologi/article/view/5466'),
           ('Trowulan (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Trowulan')])),
+
+# ---------------------------------------------------------------- 16. Myths
+dict(slug='how-java-got-its-volcanoes', idslug='asal-usul-gunung-di-jawa', topic='myths', date='2026-12-29', kancil='wow',
+en=dict(
+ seo='How Java Got Its Volcanoes: The Myth of Mount Penanggungan',
+ title='The day the gods nailed down Java (and dropped bits of mountain everywhere)',
+ dek='Java was wobbling, so the gods fetched a mountain from India. The removal did not go smoothly.',
+ body="""
+<p>Look at a map of Java and you’ll see volcanoes from one end to the other. A geologist will tell you about one plate of the Earth’s crust diving under another. Fair enough. But an old Javanese book has a different explanation, and it involves a turtle.</p>
+<h2>An island that wouldn’t sit still</h2>
+<p>The book is the <strong><em>Tantu Panggelaran</em></strong>, written in Old Javanese and usually dated to around the end of the Majapahit period. In the beginning, it says, Java had a problem: it was drifting about on the sea, rocking and trembling. There were no mountains to hold it down.</p>
+<p><strong>Batara Guru</strong>, who is Shiva, had plans for the place. He wanted people to live there, and people like their houses to stay where they put them. So he gave the other gods an order: go to India, pick up <strong>Mahameru</strong>, the great mountain at the centre of the world, and bring it here.</p>
+<h2>Removal company: Vishnu and Brahma</h2>
+<p>You can’t just tuck a cosmic mountain under your arm. So the gods broke off the top and got creative. <strong>Vishnu</strong> turned himself into an enormous snake and became the rope. <strong>Brahma</strong> became a giant turtle and carried the mountain on his back.</p>
+<p>(You’ll often hear it told the other way round, with Vishnu as the turtle, as in a famous Indian story about churning the ocean. The Old Javanese text itself gives Vishnu the snake and Brahma the turtle. Perhaps they tossed a coin.)</p>
+<h2>A small calculation error</h2>
+<p>The gods set the mountain down at the western end of Java. And the whole island tipped. The west sank, the east shot up into the air. Anyone who has ever sat down first on a bench with an empty other end knows the feeling.</p>
+<p>So up it went again, and off they marched to the east. But by now the mountain was crumbling, and lumps kept falling off along the way. The text counts them:</p>
+<ul>
+<li>the first became <strong>Mount Katong</strong>, usually taken to be Lawu;</li>
+<li>the second, <strong>Wilis</strong>;</li>
+<li>the third, <strong>Kampud</strong>, an old name for Kelud;</li>
+<li>the fourth, <strong>Kawi</strong>;</li>
+<li>the fifth, <strong>Arjuna</strong>;</li>
+<li>and the sixth, <strong>Kumukus</strong>, “the smoking one”, often identified with Welirang.</li>
+</ul>
+<p>Read that list from west to east and you’re more or less driving across East Java. Whoever told this story knew their landscape.</p>
+<aside class="ks"><b>Kancil says</b> They dropped six mountains on the way and still called it a success. I once dropped one cucumber and never heard the end of it.</aside>
+<h2>The smallest one is the holiest</h2>
+<p>What was left of the great mountain became <strong>Semeru</strong>, Java’s highest peak at 3,676 metres. You can still hear “Meru” in its name. But the very tip, the most sacred part of all, was set down separately. It was called <strong>Pawitra</strong>, “pure”, and today we know it as <strong>Mount Penanggungan</strong>.</p>
+<p>Penanggungan is only 1,653 metres high, and next to its neighbours it looks almost modest. But look at its shape: one main summit with lower peaks gathered around it, just as Mahameru is described in the old texts. You can see why people looked at it and thought: <em>that’s the one</em>.</p>
+<h2>A mountain full of sanctuaries</h2>
+<p>And they didn’t only tell stories about it. At the foot of the mountain lies the bathing place of <strong>Jolotundo</strong>, with the year 977 carved into its back wall, and on the other side the pools of <strong>Belahan</strong>. Higher up are dozens of small terraced sanctuaries, many from the last century or so of Majapahit. Hermits lived, prayed and wrote up there, close to the top of the world.</p>
+<h2>So why tell it?</h2>
+<p>It’s a funny story, but it also makes a rather bold claim. The centre of the world used to be in India. Now, says the book, it’s here. The gods moved it themselves, and they had good reasons.</p>
+<p>So the next time you see a row of volcanoes from a train window, remember: according to at least one very old book, you’re looking at the trail of the messiest house move in history.</p>
+""",
+ sources=[('Threads of the Unfolding Web: The Old Javanese Tantu Panggelaran (Stuart Robson and Hadi Sidomulyo, 2021)', 'https://muse.jhu.edu/book/85249'),
+          ('Kajian mitos dan nilai budaya dalam Tantu Panggelaran (Ministry of Culture library, in Indonesian)', 'https://pustaka.kemenbud.go.id/index.php?bid=2564&fid=1827&p=fstream-pdf'),
+          ('Gunung Penanggungan: Paku Dunia Majapahit (Tirto, in Indonesian)', 'https://tirto.id/gunung-penanggungan-paku-dunia-majapahit-dan-pengabaian-india-he45'),
+          ('Tantu Pagelaran (Wikipedia)', 'https://en.wikipedia.org/wiki/Tantu_Pagelaran')]),
+id=dict(
+ seo='Asal-Usul Gunung di Jawa: Kisah Mahameru dan Penanggungan',
+ title='Waktu para dewa memaku Pulau Jawa (dan gunungnya rontok di jalan)',
+ dek='Dulu Pulau Jawa goyang terus. Para dewa pun mengangkut gunung dari India, dan pindahannya agak berantakan.',
+ body="""
+<p>Coba lihat peta Jawa: gunung api berjajar dari ujung ke ujung. Ahli geologi akan bercerita tentang lempeng bumi yang menyusup ke bawah lempeng lain. Itu memang benar. Tapi ada kitab Jawa lama yang punya penjelasan sendiri, dan di dalamnya ada kura-kura.</p>
+<h2>Pulau yang tidak bisa diam</h2>
+<p>Kitab itu bernama <strong><em>Tantu Panggelaran</em></strong>, ditulis dalam bahasa Jawa Kuno dan biasanya diperkirakan berasal dari sekitar akhir masa Majapahit. Konon, pada mulanya Pulau Jawa terombang-ambing di laut, bergoyang ke sana kemari, karena belum ada gunung yang menahannya.</p>
+<p>Padahal <strong>Batara Guru</strong>, yaitu Siwa, sudah punya rencana. Ia ingin pulau ini dihuni manusia, dan manusia tentu ingin rumahnya tetap di tempat semula waktu bangun pagi. Maka para dewa diberi tugas: pergilah ke India, ambil <strong>Mahameru</strong>, gunung agung di pusat dunia, lalu bawa ke sini.</p>
+<h2>Jasa pindahan Wisnu dan Brahma</h2>
+<p>Gunung sebesar itu jelas tidak bisa dijinjing. Para dewa memotong puncaknya, lalu berbagi tugas. <strong>Wisnu</strong> menjelma menjadi ular raksasa dan berperan sebagai tali. <strong>Brahma</strong> menjadi kura-kura raksasa yang memanggul gunung itu di punggungnya.</p>
+<p>(Kamu mungkin pernah mendengar versi yang terbalik, dengan Wisnu sebagai kura-kura, seperti dalam kisah India tentang pengadukan samudra. Tapi dalam teks Jawa Kunonya, Wisnu jadi ular dan Brahma jadi kura-kura. Mungkin mereka suit dulu.)</p>
+<h2>Salah hitung sedikit</h2>
+<p>Gunung itu diletakkan di ujung barat Pulau Jawa. Akibatnya, pulaunya langsung njomplang. Sisi barat ambles, sisi timur terangkat tinggi-tinggi. Persis seperti bangku panjang yang cuma diduduki di satu ujung.</p>
+<p>Terpaksa gunungnya diangkat lagi dan dibawa ke timur. Masalahnya, gunung itu mulai rontok, dan bongkahannya berjatuhan sepanjang jalan. Kitabnya bahkan menghitung satu per satu:</p>
+<ul>
+<li>yang pertama menjadi <strong>Gunung Katong</strong>, yang biasanya disamakan dengan Lawu;</li>
+<li>yang kedua, <strong>Wilis</strong>;</li>
+<li>yang ketiga, <strong>Kampud</strong>, nama lama Gunung Kelud;</li>
+<li>yang keempat, <strong>Kawi</strong>;</li>
+<li>yang kelima, <strong>Arjuna</strong>;</li>
+<li>dan yang keenam, <strong>Kumukus</strong>, “yang berasap”, yang sering disamakan dengan Welirang.</li>
+</ul>
+<p>Kalau diurutkan dari barat ke timur, rasanya seperti sedang naik mobil melintasi Jawa Timur. Siapa pun yang pertama kali bercerita, ia hafal betul pemandangannya.</p>
+<aside class="ks"><b>Kata Kancil</b> Enam gunung jatuh di jalan, tapi tugasnya tetap dianggap sukses. Giliran aku mengambil satu mentimun, diceritakan sampai ratusan tahun.</aside>
+<h2>Yang paling kecil justru paling suci</h2>
+<p>Bagian besar yang tersisa menjadi <strong>Semeru</strong>, puncak tertinggi di Jawa, 3.676 meter. Kata “Meru” masih terdengar jelas di namanya. Tapi pucuknya, bagian yang paling suci, ditaruh di tempat tersendiri. Namanya <strong>Pawitra</strong>, artinya “suci”, dan sekarang kita mengenalnya sebagai <strong>Gunung Penanggungan</strong>.</p>
+<p>Tingginya cuma 1.653 meter. Di antara tetangga-tetangganya, gunung ini kelihatan biasa saja. Tapi perhatikan bentuknya: satu puncak utama yang dikelilingi puncak-puncak lebih rendah, persis seperti gambaran Mahameru dalam kitab-kitab lama. Pantas saja orang dulu memandangnya dan berpikir: <em>nah, ini dia</em>.</p>
+<h2>Gunung yang penuh tempat suci</h2>
+<p>Orang zaman dulu tidak cuma bercerita tentang gunung ini. Di kakinya ada petirtaan <strong>Jolotundo</strong>, dengan angka tahun yang setara dengan 977 Masehi terpahat di dinding belakangnya, dan di sisi lain ada kolam <strong>Belahan</strong>. Semakin ke atas, ada puluhan punden berundak kecil, banyak di antaranya dari seabad terakhir masa Majapahit. Di sanalah para pertapa tinggal, berdoa, dan menulis, sedekat mungkin dengan puncak dunia.</p>
+<h2>Kenapa diceritakan?</h2>
+<p>Ceritanya memang lucu, tapi pesannya berani juga. Dulu pusat dunia ada di India. Sekarang, kata kitab ini, pusatnya di sini. Para dewa sendiri yang memindahkannya, dan mereka punya alasan.</p>
+<p>Jadi, kalau nanti kamu melihat deretan gunung dari jendela kereta, ingatlah: menurut sebuah kitab tua, itu semua jejak pindahan paling berantakan sepanjang masa.</p>
+""",
+ sources=[('Threads of the Unfolding Web: The Old Javanese Tantu Panggelaran (Stuart Robson dan Hadi Sidomulyo, 2021, bahasa Inggris)', 'https://muse.jhu.edu/book/85249'),
+          ('Kajian mitos dan nilai budaya dalam Tantu Panggelaran (Pustaka Kementerian Kebudayaan)', 'https://pustaka.kemenbud.go.id/index.php?bid=2564&fid=1827&p=fstream-pdf'),
+          ('Gunung Penanggungan: Paku Dunia Majapahit dan Pengabaian India (Tirto)', 'https://tirto.id/gunung-penanggungan-paku-dunia-majapahit-dan-pengabaian-india-he45'),
+          ('Tantu Pagelaran (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Tantu_Pagelaran')])),
+
+# ---------------------------------------------------------------- 17. Daily life
+dict(slug='ancient-javanese-curses', idslug='kutukan-prasasti-jawa-kuno', topic='life', date='2026-12-29', kancil='curious',
+en=dict(
+ seo='Ancient Javanese Curses: What the Sangguran Stone Threatens',
+ title='Eaten by a tiger, snatched by a crocodile: the small print of an ancient Javanese contract',
+ dek='In 928, breaking an agreement didn’t get you a letter from a lawyer. It got you demons, giants and an egg.',
+ body="""
+<p>We all click “I agree” without reading the terms. In Java, about 1,100 years ago, that would have been a very bad idea. The small print could have you eaten.</p>
+<h2>A village with a special status</h2>
+<p>On <strong>2 August 928</strong>, a village called <strong>Sangguran</strong>, in the hills near today’s Malang, had a big day. King Wawa made it a <strong><em>sima</em></strong>: the royal tax collectors had to stay away, and the village’s income would go to a temple instead, to keep it in good repair and pay for the daily offerings.</p>
+<p>That’s a lot of money to protect, and kings don’t live forever. How do you make sure the next official with sticky fingers respects the deal? You carve it on a large stone. And at the end, you explain what will happen to him.</p>
+<h2>First, the egg</h2>
+<p>The ceremony was led by an official called the <strong>Makudur</strong>. Kneeling under a canopy, he cut the neck of a chicken, smashed an egg on the boundary stone, and called on the gods to listen: those of the sun, the moon, the earth, the water, the wind and the fire, and everyone who sees what people do by day and by night.</p>
+<p>The message was not subtle. Look at the egg. Now imagine it’s you.</p>
+<h2>Then, the list</h2>
+<p>The curse has thought of everything. Wherever the villain goes, something is waiting for him:</p>
+<ul>
+<li><strong>In the forest:</strong> a tiger eats him, or a snake bites him.</li>
+<li><strong>In the fields:</strong> lightning strikes him, demons tear at him, or giants have him for dinner.</li>
+<li><strong>In the water:</strong> a crocodile snatches him, sea monsters drag him along, and the water gods catch whatever is left.</li>
+<li><strong>From the gods themselves:</strong> his skull split, his belly opened, his insides removed. They are asked not to hesitate, and not even to look back.</li>
+<li><strong>After death:</strong> no rest there either. The servants of Yama, lord of the dead, cook him and hammer him in hell, and his next life isn’t promising.</li>
+</ul>
+<p>Try to find a loophole. You can’t go for a walk, you can’t farm, you can’t swim, and you can’t even die in peace.</p>
+<aside class="ks"><b>Kancil says</b> Tigers in the forest, crocodiles in the river. For them it’s a curse. For me it’s Tuesday.</aside>
+<h2>After the horror, the party</h2>
+<p>And then, with the chicken dealt with and the villain thoroughly cursed, everybody sat down to eat. The same inscription describes rice, plenty of dishes and several kinds of drink. There was dancing. Three jesters, <strong>Lulut</strong>, <strong>Sepat</strong> and <strong>Hireng</strong>, showed what they could do, and a puppeteer called <strong>Rahina</strong> was hired for the night.</p>
+<p>We know next to nothing about most people who lived in the year 928. But we know the names of three comedians from one evening in a village. I find that rather wonderful.</p>
+<h2>Did it work?</h2>
+<p>Here’s the uncomfortable part. In the early 1810s, when Java was under British rule, the stone was taken away. Raffles sent it to his superior, <strong>Lord Minto</strong>, and it ended up on the Minto family’s estate in Scotland, where it’s known as the <strong>Minto Stone</strong>.</p>
+<p>Lord Minto died in 1814, soon after returning to Britain. Raffles lost four of his children, and died in 1826, one day before his 45th birthday. Newspapers love this. Historians would point out that people died young all the time in those days, and that nobody carved a warning about it in their case.</p>
+<p>The stone is still in Scotland. Indonesia has been asking for it for years, and in December 2026 the Minister of Culture confirmed that the government is still working on its return. Whatever you think of curses, it was carved to stay in Sangguran.</p>
+<h2>Why curse at all?</h2>
+<p>Because it was practical. There weren’t many police, and a palace was days away. But everyone at that feast had seen the egg break, heard the list and shared the rice. The curse turned a tax rule into something you’d remember all your life.</p>
+<p>Which is more than you can say for the terms and conditions you accepted this morning.</p>
+""",
+ sources=[('The Sangguran charter: text and translation (DHARMA project)', 'https://dharmalekha.info/texts/INSIDENK00722'),
+          ('Restoring a Javanese Inscription to its Proper Place (Bijdragen tot de taal-, land- en volkenkunde, 2024)', 'https://brill.com/view/journals/bki/180/2-3/article-p133_1.xml?language=en'),
+          ('Minto Stone (Wikipedia)', 'https://en.wikipedia.org/wiki/Minto_Stone'),
+          ('The Curse of the Minto Stone (Tempo)', 'https://magz.tempo.co/read/30032/the-curse-of-the-minto-stone'),
+          ('How Did It Leave? (Illicit Cultural Property, December 2026)', 'http://illicitculturalproperty.com/how-did-it-leave-this-weeks-asian-returns-and-a-lesson-from-the-mona-lisa/')]),
+id=dict(
+ seo='Kutukan Prasasti Jawa Kuno: Isi Sumpah Prasasti Sangguran',
+ title='Dimakan harimau, disambar buaya: syarat dan ketentuan ala Jawa Kuno',
+ dek='Tahun 928, melanggar perjanjian tidak berujung surat dari pengacara. Yang datang harimau, raksasa, dan sebutir telur.',
+ body="""
+<p>Siapa di sini yang suka mengeklik “Saya setuju” tanpa membaca? Di Jawa 1.100 tahun lalu, kebiasaan itu berbahaya sekali. Salah-salah, kamu bisa dimakan.</p>
+<h2>Desa dengan status istimewa</h2>
+<p>Tanggal <strong>2 Agustus 928</strong> adalah hari besar bagi Desa <strong>Sangguran</strong>, di daerah yang sekarang dekat Malang. Raja Wawa menetapkannya sebagai <strong><em>sima</em></strong>. Artinya, para penarik pajak kerajaan dilarang masuk, dan penghasilan desa dipakai untuk merawat sebuah bangunan suci beserta sesaji hariannya.</p>
+<p>Uangnya tidak sedikit, sementara raja tidak hidup selamanya. Bagaimana kalau kelak ada pejabat yang tangannya usil? Gampang. Pahatkan perjanjiannya di batu besar, lalu di bagian akhir jelaskan apa yang akan menimpa si pelanggar.</p>
+<h2>Pertama-tama, telur</h2>
+<p>Upacaranya dipimpin seorang petugas yang disebut <strong>Makudur</strong>. Sambil berlutut di bawah tenda upacara, ia memotong leher seekor ayam, membanting telur ke batu sima, lalu memanggil para dewa agar menjadi saksi: dewa matahari, bulan, bumi, air, angin, api, dan semua yang melihat perbuatan manusia siang dan malam.</p>
+<p>Pesannya sama sekali tidak samar. Lihat telurnya. Sekarang bayangkan itu kamu.</p>
+<h2>Lalu daftarnya</h2>
+<p>Kutukannya benar-benar lengkap. Ke mana pun si pelanggar pergi, sudah ada yang menunggu:</p>
+<ul>
+<li><strong>Di hutan:</strong> dimakan harimau atau dipatuk ular.</li>
+<li><strong>Di ladang:</strong> disambar petir, dikoyak makhluk halus, atau jadi santapan raksasa.</li>
+<li><strong>Di air:</strong> disambar buaya, diseret makhluk laut, dan kalau masih ada sisanya, ditangkap dewa-dewa penunggu air.</li>
+<li><strong>Dari para dewa sendiri:</strong> kepalanya dibelah, perutnya dirobek, isinya dikeluarkan. Para dewa diminta tidak ragu-ragu, bahkan tidak usah menoleh.</li>
+<li><strong>Setelah mati:</strong> tetap tidak bisa istirahat. Anak buah Yama, penguasa alam kematian, merebus dan memukulinya di neraka. Kelahiran berikutnya pun tidak menjanjikan.</li>
+</ul>
+<p>Coba cari celahnya. Jalan-jalan tidak bisa, berladang tidak bisa, berenang tidak bisa, mati dengan tenang pun tidak bisa.</p>
+<aside class="ks"><b>Kata Kancil</b> Harimau di hutan, buaya di sungai. Buat mereka itu kutukan. Buatku itu hari Selasa.</aside>
+<h2>Habis seram, makan-makan</h2>
+<p>Urusan ayam beres, si pelanggar sudah dikutuk habis-habisan, lalu semua orang duduk dan makan. Prasasti yang sama menyebut nasi, aneka lauk, dan beberapa jenis minuman. Ada tarian. Ada tiga pelawak, <strong>Lulut</strong>, <strong>Sepat</strong>, dan <strong>Hireng</strong>, yang unjuk kebolehan. Malamnya, seorang dalang bernama <strong>Rahina</strong> diundang tampil.</p>
+<p>Kebanyakan orang yang hidup pada tahun 928 sudah tidak kita kenal lagi. Tapi nama tiga pelawak yang manggung semalam di sebuah desa masih kita tahu sampai sekarang. Buat saya, itu indah sekali.</p>
+<h2>Ampuh tidak?</h2>
+<p>Nah, ini bagian yang agak bikin merinding. Pada awal 1810-an, waktu Jawa dikuasai Inggris, batu itu diangkut pergi. Raffles menghadiahkannya kepada atasannya, <strong>Lord Minto</strong>, dan akhirnya batu itu berdiri di tanah keluarga Minto di Skotlandia. Di sana orang menyebutnya <strong>Minto Stone</strong>.</p>
+<p>Lord Minto meninggal pada 1814, tak lama setelah pulang ke Britania. Raffles kehilangan empat anaknya, dan meninggal pada 1826, sehari sebelum ulang tahunnya yang ke-45. Koran-koran suka sekali cerita ini. Sejarawan akan mengingatkan bahwa pada zaman itu banyak orang meninggal muda, padahal mereka tidak pernah memindahkan prasasti siapa pun.</p>
+<p>Sampai sekarang batunya masih di Skotlandia. Indonesia sudah bertahun-tahun memintanya, dan pada Desember 2026 Menteri Kebudayaan menegaskan bahwa pemerintah masih mengupayakan kepulangannya. Percaya kutukan atau tidak, batu itu memang dipahat untuk tetap di Sangguran.</p>
+<h2>Kenapa harus pakai kutukan?</h2>
+<p>Karena praktis. Belum ada kantor polisi di setiap kecamatan, dan istana jaraknya berhari-hari perjalanan. Tapi semua yang hadir melihat telur itu pecah, mendengar daftarnya, lalu makan nasi bersama. Aturan pajak yang membosankan pun berubah menjadi sesuatu yang diingat seumur hidup.</p>
+<p>Bandingkan dengan syarat dan ketentuan yang kamu setujui tadi pagi. Masih ingat isinya?</p>
+""",
+ sources=[('Prasasti Sangguran: teks dan terjemahan (proyek DHARMA, bahasa Inggris)', 'https://dharmalekha.info/texts/INSIDENK00722'),
+          ('Restoring a Javanese Inscription to its Proper Place (Bijdragen tot de taal-, land- en volkenkunde, 2024, bahasa Inggris)', 'https://brill.com/view/journals/bki/180/2-3/article-p133_1.xml?language=en'),
+          ('Prasasti Sangguran (Wikipedia)', 'https://id.wikipedia.org/wiki/Prasasti_Minto'),
+          ('The Curse of the Minto Stone (Tempo, bahasa Inggris)', 'https://magz.tempo.co/read/30032/the-curse-of-the-minto-stone'),
+          ('How Did It Leave? (Illicit Cultural Property, Desember 2026, bahasa Inggris)', 'http://illicitculturalproperty.com/how-did-it-leave-this-weeks-asian-returns-and-a-lesson-from-the-mona-lisa/')])),
+
+# ---------------------------------------------------------------- 18. Travel
+dict(slug='dieng-plateau-temples', idslug='candi-dieng', topic='travel', date='2026-12-29', kancil='point',
+en=dict(
+ seo='Dieng Plateau Temples: A Guide to Java’s Oldest Candi',
+ title='Dieng: Java’s oldest temples, frost on the grass and a lake that changes its mind',
+ dek='At about 2,000 metres you’ll need a jacket, a hot drink and an open mind about smells.',
+ body="""
+<p>Nobody packs a woolly hat for Java. Then they go to <strong>Dieng</strong>, wake up at four in the morning at about 2,000 metres above the sea, and buy one from the first stall they see.</p>
+<p>The plateau lies in the mountains of Central Java, in the bowl of an old volcano that hasn’t entirely retired. The name is usually explained as “home of the <em>hyang</em>”, the gods and ancestral spirits. Between potato fields and steaming craters stand some of the oldest temples in Java.</p>
+<h2>Small, old and named after someone else</h2>
+<p>Start with the <strong>Arjuna complex</strong>: five little stone temples on a flat green field. They’re generally dated between the middle of the 7th century and the end of the 8th, so the oldest of them were probably here before Borobudur was begun. An inscription from the year 809 was found close by.</p>
+<p>The temples are called Arjuna, Srikandi, Puntadewa, Sembadra and Semar. Those aren’t their real names. Nobody knows their real names. Local people later called them after heroes from the <em>Mahabharata</em>, known to everyone from the shadow puppets. It’s rather like finding a row of nameless old chapels and calling them after the cast of your favourite series.</p>
+<p>Look at <strong>Semar</strong>, the low, wide one facing Arjuna. In the wayang, Semar is the round servant who is wiser than his masters. Someone with a good eye chose that name.</p>
+<h2>The one with the faces</h2>
+<p>About 900 metres to the south, on its own little hill, stands <strong>Candi Bima</strong>, the tallest and the strangest. Its roof rises in layers, and out of its small arched niches <strong>stone heads look down at you</strong>. The shape is closer to temples in eastern India than to anything else in Central Java. If you feel watched, that’s because you are.</p>
+<h2>The temples in the lake</h2>
+<p>When a British soldier came across the ruins in <strong>1814</strong>, they were standing in water. The plain had turned into a shallow lake. It was drained later in the 19th century, and photographers were hauling their heavy cameras up here by the 1860s. There may once have been many more buildings. Some accounts say hundreds, though that number is hard to prove, and farmers helped themselves to the stones. Eight are left.</p>
+<p>The <strong>Kailasa Museum</strong> nearby looks after many of the statues.</p>
+<aside class="ks"><b>Kancil says</b> The gods could have lived anywhere in Java. They chose the place with no mosquitoes. Think about it.</aside>
+<h2>And now for something smelly</h2>
+<ul>
+<li><strong>Sikidang crater:</strong> grey mud that bubbles and hisses, with a boardwalk around it. Sulphur smells of bad eggs, so bring a mask if you’re sensitive, and stay on the path. The ground is hotter and thinner than it looks.</li>
+<li><strong>Telaga Warna:</strong> the “lake of colours” shifts between green, blue and yellow, depending on the light and the minerals in the water. It never seems to be the colour in the photo you saw.</li>
+<li><strong>Sikunir hill:</strong> the famous sunrise, after a climb of 20 to 30 minutes in the dark. On a clear day, volcanoes stand on the horizon like islands. On a cloudy day you’ll see the inside of a cloud, for the same price.</li>
+</ul>
+<h2>Children with a wish</h2>
+<p>Some children in Dieng grow matted locks, called <strong><em>rambut gimbal</em></strong>. People here believe the hair is entrusted to them by an ancestor, Kyai Kolodete, and it can’t simply be cut off. First the child makes a wish, and the family has to grant it. Then the locks are cut in a ceremony.</p>
+<p>At the <strong>Dieng Culture Festival</strong> in August 2026, thirteen children took part beside the Arjuna temples. Their wishes included mobile phones, fried chicken, young goats and a pink electric bicycle with a basket. It’s a real ritual and not a show, so watch quietly, and ask the parents before you photograph a child.</p>
+<h2>Before you go</h2>
+<ul>
+<li><strong>When:</strong> June to August for the clearest skies. Those are also the coldest nights: it can freeze before dawn, and frost, which locals call <em>bun upas</em>, whitens the grass around the temples. Lovely for photos, terrible for potatoes.</li>
+<li><strong>Getting there:</strong> three to four hours by road from Yogyakarta. It can be done in a day, but if you stay the night, you’ll have the temples nearly to yourself in the early morning.</li>
+<li><strong>Tickets:</strong> guides from November 2026 mention one ticket for the Arjuna complex and Sikidang together, about Rp 50,000–60,000 for foreign visitors and Rp 30,000–35,000 for Indonesians. Telaga Warna and Sikunir are separate. Prices change, so check at the gate.</li>
+<li><strong>Wear:</strong> layers, closed shoes and something waterproof. The weather up here has moods.</li>
+<li><strong>At the temples:</strong> don’t climb on them. They’ve stood there for some 1,300 years, and they don’t need your knees.</li>
+</ul>
+<h2>Is it worth the drive?</h2>
+<p>If you’re expecting another Borobudur, no. These temples are small. You could walk around Arjuna in a minute. But come early, when the mist lies on the grass and it’s just you and five little buildings, and you’ll understand why somebody, long ago, climbed all the way up here to talk to the gods.</p>
+""",
+ sources=[('Dieng temples (Wikipedia)', 'https://en.wikipedia.org/wiki/Dieng_temples'),
+          ('Dieng Plateau day trip: tickets and seasons (Java Tour by Locals, November 2026)', 'https://javatourbylocals.com/dieng-plateau-day-trip'),
+          ('Dieng Culture Fest 2026: hair-cutting ceremony (RRI)', 'https://rri.co.id/en/art-and-culture/2688184/dieng-culture-fest-2026-holds-sacred-hair-dreadlock-cutting-ceremony'),
+          ('Haircutting ritual in Dieng Plateau (The Jakarta Post)', 'https://www.thejakartapost.com/multimedia/2018/10/04/haircutting-ritual-in-dieng-plateau.html')]),
+id=dict(
+ seo='Candi Dieng: Panduan ke Candi-Candi Tertua di Jawa',
+ title='Dieng: candi tertua di Jawa, embun beku, dan telaga yang suka ganti warna',
+ dek='Di ketinggian sekitar 2.000 meter, kamu butuh jaket, minuman hangat, dan hidung yang tidak gampang tersinggung.',
+ body="""
+<p>Jarang ada yang membawa kupluk waktu liburan di Jawa. Lalu mereka ke <strong>Dieng</strong>, bangun pukul empat pagi di ketinggian sekitar 2.000 meter, dan langsung membeli satu di warung pertama yang buka.</p>
+<p>Dataran tinggi ini berada di pegunungan Jawa Tengah, di cekungan gunung api tua yang belum sepenuhnya pensiun. Namanya biasa diartikan sebagai “tempat para <em>hyang</em>”, yaitu para dewa dan leluhur. Di antara ladang kentang dan kawah yang mengepul, berdiri beberapa candi tertua di Jawa.</p>
+<h2>Kecil, tua, dan namanya pinjaman</h2>
+<p>Mulailah dari <strong>Kompleks Arjuna</strong>: lima candi batu mungil di tengah lapangan hijau. Umurnya diperkirakan dari pertengahan abad ke-7 sampai akhir abad ke-8. Artinya, yang tertua kemungkinan sudah ada sebelum Borobudur mulai dibangun. Di dekatnya juga ditemukan prasasti dari tahun 809.</p>
+<p>Namanya Arjuna, Srikandi, Puntadewa, Sembadra, dan Semar. Itu bukan nama aslinya. Nama aslinya tidak ada yang tahu. Warga sekitarlah yang kemudian menamainya dengan tokoh-tokoh pewayangan. Kira-kira seperti menemukan deretan bangunan tua tanpa nama, lalu menamainya dengan pemeran serial favoritmu.</p>
+<p>Perhatikan <strong>Candi Semar</strong>, yang pendek dan lebar di depan Candi Arjuna. Dalam wayang, Semar adalah abdi bertubuh bulat yang lebih bijak daripada tuannya. Yang memberi nama itu matanya jeli.</p>
+<h2>Candi yang balas menatap</h2>
+<p>Sekitar 900 meter ke selatan, di atas bukit kecil, berdiri <strong>Candi Bima</strong>, yang paling tinggi dan paling lain dari yang lain. Atapnya bersusun, dan dari relung-relung kecilnya <strong>kepala-kepala batu menatap ke arahmu</strong>. Bentuknya lebih mirip candi di India timur daripada candi mana pun di Jawa Tengah. Kalau kamu merasa sedang diawasi, ya memang begitu.</p>
+<h2>Candi di tengah genangan</h2>
+<p>Ketika seorang tentara Inggris menemukan reruntuhannya pada <strong>1814</strong>, candi-candi itu sedang terendam. Dataran di sekelilingnya sudah menjadi telaga dangkal. Airnya baru dikeringkan kemudian, masih di abad ke-19, dan pada 1860-an sudah ada fotografer yang memanggul kameranya sampai ke sini. Dulu bangunannya mungkin jauh lebih banyak. Ada yang menyebut ratusan, walau angka itu sulit dibuktikan, dan batunya sempat diambil petani untuk keperluan lain. Sekarang tinggal delapan.</p>
+<p>Banyak arcanya kini dirawat di <strong>Museum Kailasa</strong>, tidak jauh dari situ.</p>
+<aside class="ks"><b>Kata Kancil</b> Dari seluruh Pulau Jawa, para dewa memilih tempat yang tidak ada nyamuknya. Coba renungkan.</aside>
+<h2>Sekarang bagian yang bau</h2>
+<ul>
+<li><strong>Kawah Sikidang:</strong> lumpur abu-abu yang meletup dan mendesis, dengan jalur papan di sekelilingnya. Belerangnya berbau telur busuk, jadi bawa masker kalau kamu peka, dan jangan keluar jalur. Tanahnya lebih panas dan lebih tipis daripada kelihatannya.</li>
+<li><strong>Telaga Warna:</strong> airnya berganti dari hijau ke biru ke kuning, tergantung cahaya dan mineral di dalamnya. Entah kenapa, warnanya tidak pernah sama dengan foto yang kamu lihat di internet.</li>
+<li><strong>Bukit Sikunir:</strong> tempat berburu matahari terbit, setelah mendaki 20 sampai 30 menit dalam gelap. Kalau cerah, gunung-gunung muncul di cakrawala seperti pulau. Kalau mendung, kamu dapat pemandangan bagian dalam awan, harganya sama.</li>
+</ul>
+<h2>Anak-anak yang boleh minta apa saja</h2>
+<p>Sebagian anak di Dieng tumbuh dengan <strong>rambut gimbal</strong>. Warga percaya rambut itu titipan leluhur, Kyai Kolodete, sehingga tidak boleh dipotong sembarangan. Si anak harus mengajukan permintaan dulu, dan permintaan itu wajib dipenuhi. Barulah rambutnya dipotong dalam upacara <em>ruwatan</em>.</p>
+<p>Dalam <strong>Dieng Culture Festival</strong> pada Agustus 2026, ada tiga belas anak yang diruwat di dekat Candi Arjuna. Permintaannya antara lain ponsel, ayam goreng kalasan, anak kambing, dan sepeda listrik merah muda yang ada keranjangnya. Ini upacara sungguhan, bukan tontonan, jadi saksikan dengan tenang dan minta izin orang tuanya sebelum memotret.</p>
+<h2>Sebelum berangkat</h2>
+<ul>
+<li><strong>Waktu terbaik:</strong> Juni sampai Agustus, saat langit paling cerah. Malamnya juga paling dingin. Menjelang subuh suhunya bisa di bawah nol, dan rumput di sekitar candi memutih oleh <em>bun upas</em>, embun beku. Cantik di foto, musibah buat petani kentang.</li>
+<li><strong>Perjalanan:</strong> tiga sampai empat jam lewat darat dari Yogyakarta. Bisa pulang-pergi sehari, tapi kalau menginap, pagi-pagi sekali candinya nyaris jadi milikmu sendiri.</li>
+<li><strong>Tiket:</strong> panduan dari November 2026 menyebut satu tiket untuk Kompleks Arjuna sekaligus Kawah Sikidang, sekitar Rp30.000–35.000 untuk wisatawan Indonesia. Telaga Warna dan Sikunir bayar sendiri-sendiri. Harga bisa berubah, jadi cek lagi di loket.</li>
+<li><strong>Pakaian:</strong> berlapis-lapis, sepatu tertutup, dan sesuatu yang tahan air. Cuaca di atas sini suka ngambek.</li>
+<li><strong>Di candi:</strong> jangan dipanjat. Candinya sudah berdiri sekitar 1.300 tahun tanpa bantuan lututmu.</li>
+</ul>
+<h2>Jadi, layak didatangi?</h2>
+<p>Kalau kamu berharap melihat Borobudur kedua, tidak. Candi-candi ini kecil. Mengelilingi Candi Arjuna cukup semenit. Tapi datanglah pagi-pagi, waktu kabut masih menempel di rumput dan yang ada hanya kamu dan lima bangunan mungil. Kamu akan mengerti kenapa dulu ada orang yang mau mendaki sejauh ini demi berbicara dengan para dewa.</p>
+""",
+ sources=[('Dieng temples (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Dieng_temples'),
+          ('Dieng Plateau: tiket dan musim (Java Tour by Locals, November 2026, bahasa Inggris)', 'https://javatourbylocals.com/dieng-plateau-day-trip'),
+          ('Dieng Culture Fest 2026: ruwatan rambut gimbal (RRI, bahasa Inggris)', 'https://rri.co.id/en/art-and-culture/2688184/dieng-culture-fest-2026-holds-sacred-hair-dreadlock-cutting-ceremony'),
+          ('Haircutting ritual in Dieng Plateau (The Jakarta Post, bahasa Inggris)', 'https://www.thejakartapost.com/multimedia/2018/10/04/haircutting-ritual-in-dieng-plateau.html')])),
+
+# ---------------------------------------------------------------- 19. Big questions
+dict(slug='borobudur-ancient-lake', idslug='danau-purba-borobudur', topic='questions', date='2026-12-29', kancil='curious',
+en=dict(
+ seo='Was Borobudur Built on a Lake? The Evidence, For and Against',
+ title='Did Borobudur once float on a lake like a lotus?',
+ dek='It’s one of the loveliest ideas in Indonesian archaeology. For almost a century, people have been trying to find out if it’s wet.',
+ body="""
+<p>You may have seen the picture: Borobudur at dawn, rising out of a mirror-smooth lake, a giant stone lotus on the water. It’s gorgeous. It’s also made by a computer.</p>
+<p>But the idea is much older than the software, and serious people have argued about it for almost a hundred years. So was there really a lake?</p>
+<h2>An artist has an idea</h2>
+<p>In <strong>1931</strong>, the Dutch artist <strong>W.O.J. Nieuwenkamp</strong> looked at the plain around Borobudur and saw something nobody else did: water. He proposed that the whole area had once been a lake, and that the monument was designed as a lotus flower floating on it.</p>
+<p>It fits beautifully. The lotus is the great Buddhist symbol of purity, a flower that grows out of the mud and stays clean. Buddhas sit on lotuses all over Borobudur. Why not put the whole building on one?</p>
+<p>There was just one problem. A beautiful idea isn’t evidence.</p>
+<h2>Round one: no lake</h2>
+<p>In the 1970s, during the great restoration, researchers took soil from the hill and the plain and searched it for ancient pollen. Pollen is wonderfully tough, and it tells you what used to grow in a place. They found no water plants. What they found suggested fields and palm trees, much like today.</p>
+<p>Field studies in 1985 and 1986 came to the same answer: no lake while Borobudur was being built and used.</p>
+<h2>Round two: lake!</h2>
+<p>Then came the geologist <strong>Helmy Murwanto</strong> of UPN Veteran in Yogyakarta. From 1996 he studied the banks of the rivers near the temple, and there he found layers of black clay with pollen from water lilies and marsh plants. In a study published in 2004, he and his colleagues concluded that there <em>had</em> been a lake, which came and went over thousands of years. By the time of Borobudur, it was already shrinking. In the 13th or 14th century, volcanic material filled what was left.</p>
+<p>But please notice where it was. In their version, the temple stood <strong>beside</strong> a lake that touched parts of the hill. It wasn’t an island in the middle of one.</p>
+<aside class="ks"><b>Kancil says</b> No lake, then a lake, then half a lake. This is why I always test the river with one hoof first.</aside>
+<h2>Round three: it’s sand</h2>
+<p>And just when the guidebooks had been rewritten, the argument started again. In <strong>2026</strong>, <strong>Eko Yulianto</strong> of Indonesia’s research agency BRIN presented work done with the national Geological Agency. The team had gone back to the famous black clay and cleaned it up for a closer look.</p>
+<p>About 70 per cent of it, they said, wasn’t clay at all. It was sand, with bits of pumice, rich in iron and strongly magnetic. That sounds like a volcano, not a lake bed. They found no pollen in it, and none of the tiny shelled creatures and algae that lakes usually leave behind. Their conclusion: no evidence that a lake ever surrounded Borobudur.</p>
+<h2>How can they disagree about mud?</h2>
+<p>More easily than you’d think. A river bank isn’t a tidy cake with labelled layers. Volcanoes bury things, rivers dig them up and move them, and two samples taken a short walk apart can tell different stories. One team sees a marsh. The other sees an eruption. The way to settle it is the usual one: more samples, more dates, and other scientists checking both.</p>
+<h2>So, was there a lake?</h2>
+<ul>
+<li><strong>A lotus floating in the middle of a great lake?</strong> Almost certainly not. Not even the scientists who argue for a lake say that.</li>
+<li><strong>Some water nearby, at some point?</strong> That’s the real debate, and it’s still open.</li>
+<li><strong>A lotus as an idea?</strong> That needs no water at all. Seen from above, with its circles inside squares, Borobudur can look like a flower opening. Whether its builders meant it that way, they didn’t say.</li>
+</ul>
+<h2>What to look for when you visit</h2>
+<p>Stand on the upper terraces early in the morning. Mist often fills the valley, the palm trees disappear, and for a few minutes the monument really does seem to float.</p>
+<p>Maybe that’s all Nieuwenkamp needed. He was an artist, after all. And I suspect he’d be delighted that we’re still digging in the mud because of him.</p>
+""",
+ sources=[('Borobudur Ancient Lake Site (Helmy Murwanto and Ananta Purwoarminta, LIPI)', 'http://lipi.go.id/publikasi/borobudur-ancient-lake-site/378'),
+          ('Borobudur Monument Stood by a Natural Lake (Murwanto et al., 2004)', 'https://www.researchgate.net/publication/249869249_Borobudur_Monument_Java_Indonesia_Stood_by_a_Natural_Lake_Chronostratigraphic_Evidence_and_Historical_Implications'),
+          ('Controversy Over Ancient Lake Theory at Borobudur Temple (Tempo, March 2026)', 'https://en.tempo.co/read/2092885/controversy-over-ancient-lake-theory-at-borobudur-temple'),
+          ('Jejak kawasan Candi Borobudur (detikEdu, 2026, in Indonesian)', 'https://www.detik.com/edu/detikpedia/d-8410378/jejak-kawasan-candi-borobudur-benarkah-pernah-jadi-danau-raksasa'),
+          ('Lake Borobudur (Wikipedia)', 'https://en.wikipedia.org/wiki/Lake_Borobudur')]),
+id=dict(
+ seo='Danau Purba Borobudur: Benarkah Candinya Dulu di Tengah Danau?',
+ title='Benarkah Borobudur dulu mengapung di danau seperti bunga teratai?',
+ dek='Gagasannya indah sekali. Sudah hampir seabad para ahli mencari tahu: ada airnya atau tidak?',
+ body="""
+<p>Mungkin kamu pernah melihat gambarnya: Borobudur saat fajar, muncul dari danau yang tenang seperti cermin, bagaikan teratai batu raksasa. Cantik sekali. Dan buatan komputer.</p>
+<p>Tapi gagasannya jauh lebih tua daripada aplikasinya, dan para ahli sudah memperdebatkannya selama hampir seratus tahun. Jadi, benarkah dulu ada danau?</p>
+<h2>Berawal dari seorang seniman</h2>
+<p>Pada <strong>1931</strong>, seniman Belanda <strong>W.O.J. Nieuwenkamp</strong> memandang dataran di sekitar Borobudur dan membayangkan sesuatu yang tidak dilihat orang lain: air. Menurutnya, seluruh kawasan itu dulu danau, dan Borobudur dirancang sebagai bunga teratai yang mengapung di atasnya.</p>
+<p>Pas sekali, bukan? Teratai adalah lambang kesucian dalam agama Buddha, bunga yang tumbuh dari lumpur tapi tetap bersih. Di Borobudur, arca-arca Buddha duduk di atas teratai. Kenapa tidak sekalian saja candinya?</p>
+<p>Masalahnya cuma satu. Gagasan yang indah belum tentu ada buktinya.</p>
+<h2>Babak pertama: tidak ada danau</h2>
+<p>Pada 1970-an, di tengah pemugaran besar, para peneliti mengambil contoh tanah dari bukit dan dataran di sekitarnya, lalu mencari serbuk sari purba. Serbuk sari itu awet sekali, jadi kita bisa tahu dulu di situ tumbuh apa. Hasilnya: tidak ada tumbuhan air. Yang terlihat justru lahan pertanian dan pohon palem, kurang lebih seperti sekarang.</p>
+<p>Penelitian lapangan pada 1985 dan 1986 sampai pada jawaban yang sama: tidak ada danau ketika Borobudur dibangun dan digunakan.</p>
+<h2>Babak kedua: ada!</h2>
+<p>Lalu datanglah <strong>Helmy Murwanto</strong>, ahli geologi dari UPN Veteran Yogyakarta. Sejak 1996 ia meneliti tebing-tebing sungai di dekat candi, dan menemukan lapisan lempung hitam yang mengandung serbuk sari teratai dan tumbuhan rawa. Dalam penelitian yang terbit pada 2004, ia dan rekan-rekannya menyimpulkan bahwa danau itu <em>memang</em> pernah ada, timbul tenggelam selama ribuan tahun. Ketika Borobudur dibangun, danaunya sudah mulai menyusut. Sisanya tertimbun material gunung api sekitar abad ke-13 atau ke-14.</p>
+<p>Tapi perhatikan letaknya. Menurut mereka, candi itu berdiri <strong>di tepi</strong> danau yang menyentuh sebagian kaki bukitnya. Bukan seperti pulau di tengah-tengah.</p>
+<aside class="ks"><b>Kata Kancil</b> Tidak ada danau, lalu ada, lalu cuma sebelah. Makanya, sebelum menyeberang, aku selalu mencelupkan satu kaki dulu.</aside>
+<h2>Babak ketiga: ternyata pasir</h2>
+<p>Baru saja buku panduan selesai direvisi, perdebatannya mulai lagi. Pada <strong>2026</strong>, <strong>Eko Yulianto</strong> dari BRIN memaparkan penelitian yang dikerjakan bersama Badan Geologi. Timnya mendatangi lagi lapisan lempung hitam yang terkenal itu, membersihkannya, dan memeriksanya dari dekat.</p>
+<p>Menurut mereka, sekitar 70 persennya sama sekali bukan lempung, melainkan pasir bercampur batu apung, kaya zat besi, dan kuat reaksinya terhadap magnet. Itu ciri material gunung api, bukan dasar danau. Serbuk sarinya kosong. Cangkang hewan renik dan ganggang yang biasanya tertinggal di dasar danau pun tidak ada. Kesimpulannya: tidak ada bukti bahwa danau pernah mengelilingi Borobudur.</p>
+<h2>Kok bisa beda pendapat soal lumpur?</h2>
+<p>Ternyata gampang sekali. Tebing sungai bukan kue lapis yang rapi. Gunung api menimbun, sungai menggali dan memindahkan, dan dua contoh tanah yang diambil berdekatan bisa bercerita lain. Tim yang satu melihat rawa. Tim yang lain melihat letusan. Penyelesaiannya seperti biasa: lebih banyak contoh, lebih banyak penanggalan, dan ilmuwan lain yang memeriksa keduanya.</p>
+<h2>Jadi, ada danaunya atau tidak?</h2>
+<ul>
+<li><strong>Teratai yang mengapung di tengah danau luas?</strong> Hampir pasti tidak. Ilmuwan yang mendukung adanya danau pun tidak bilang begitu.</li>
+<li><strong>Pernah ada air di dekatnya, entah kapan?</strong> Nah, ini yang sebenarnya diperdebatkan, dan belum selesai.</li>
+<li><strong>Teratai sebagai gagasan?</strong> Untuk itu tidak perlu air. Dilihat dari atas, dengan lingkaran di dalam bujur sangkar, Borobudur memang bisa tampak seperti bunga yang mekar. Apakah pembangunnya bermaksud begitu, mereka tidak meninggalkan catatan.</li>
+</ul>
+<h2>Kalau kamu ke sana</h2>
+<p>Berdirilah di teras atas pagi-pagi. Kabut sering memenuhi lembah, pohon-pohon kelapa menghilang, dan selama beberapa menit Borobudur benar-benar terasa mengapung.</p>
+<p>Mungkin bagi Nieuwenkamp itu sudah cukup. Namanya juga seniman. Dan rasanya ia akan senang sekali kalau tahu bahwa sampai sekarang kita masih mengorek-ngorek lumpur gara-gara dia.</p>
+""",
+ sources=[('Borobudur Ancient Lake Site (Helmy Murwanto dan Ananta Purwoarminta, LIPI, bahasa Inggris)', 'http://lipi.go.id/publikasi/borobudur-ancient-lake-site/378'),
+          ('Borobudur Monument Stood by a Natural Lake (Murwanto dkk., 2004, bahasa Inggris)', 'https://www.researchgate.net/publication/249869249_Borobudur_Monument_Java_Indonesia_Stood_by_a_Natural_Lake_Chronostratigraphic_Evidence_and_Historical_Implications'),
+          ('Benarkah Candi Borobudur Dibangun di Atas Danau Purba? (Tempo, Maret 2026)', 'https://www.tempo.co/sains/benarkah-candi-borobudur-dibangun-di-atas-danau-purba--2122422'),
+          ('Jejak Kawasan Candi Borobudur, Benarkah Pernah Jadi Danau Raksasa? (detikEdu, 2026)', 'https://www.detik.com/edu/detikpedia/d-8410378/jejak-kawasan-candi-borobudur-benarkah-pernah-jadi-danau-raksasa'),
+          ('Lake Borobudur (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Lake_Borobudur')])),
+
+# ---------------------------------------------------------------- 20. Behind the scenes
+dict(slug='one-atlas-two-languages', idslug='satu-atlas-dua-bahasa', topic='behind', date='2026-12-29', kancil='hello',
+en=dict(
+ seo='Candi or Temple? Writing The Candi Atlas in Two Languages',
+ title='One atlas, two languages, and a word that refuses to be translated',
+ dek='Why it’s called The Candi Atlas, why Vishnu loses his “sh” in Indonesian, and what happens to the jokes.',
+ body="""
+<p>Everything on this site exists twice: once in English and once in Indonesian. You might imagine that means writing it once and pressing a button. If only.</p>
+<p>Here are some of the small decisions behind the EN and ID buttons at the top of the page, starting with the biggest word of all.</p>
+<h2>What on earth is a candi?</h2>
+<p>First, how to say it: <strong>chan-dee</strong>. No sugar involved.</p>
+<p>English doesn’t have a word for it. “Temple” is the usual translation, and it works well for <strong>Prambanan</strong>. But Indonesians use <em>candi</em> for almost any old building from the Hindu-Buddhist past. <strong>Candi Tikus</strong> in Trowulan is a bathing place. <strong>Bajang Ratu</strong>, also known as Candi Bajang Ratu, is a gate. Call that one a temple and visitors will walk through it looking for the rest of it.</p>
+<p>Even the origin of the word is a puzzle. It’s often traced to <strong>Candika</strong>, a name of the goddess Durga in her deadly form. That helped the old idea that candi were royal tombs. The archaeologist <strong>Soekmono</strong>, who led the restoration of Borobudur, argued against it in his doctoral thesis: they were places of worship, not graves.</p>
+<p>So the atlas keeps the word. That’s why it isn’t called The Temple Atlas. And it’s why we try not to write “Candi Borobudur temple”, which means “temple Borobudur temple”.</p>
+<h2>The case of the missing “sh”</h2>
+<p>In English he’s <strong>Vishnu</strong>. In Indonesian he’s <strong>Wisnu</strong>. Shiva becomes <strong>Siwa</strong>, Krishna becomes <strong>Kresna</strong>, and Sita, who was carried off in the <em>Ramayana</em>, becomes <strong>Sinta</strong>.</p>
+<p>These aren’t spelling mistakes. The names have lived in Java for more than a thousand years, and they’ve picked up the local accent. Writing “Vishnu” in an Indonesian text would be like insisting that an old neighbour show his passport.</p>
+<aside class="ks"><b>Kancil says</b> In English I’m a “mouse-deer”. I’m not a mouse. I’m not a deer. In Indonesian I’m just <em>Kancil</em>, and everybody knows exactly who’s in trouble.</aside>
+<h2>Jokes don’t travel</h2>
+<p>You can translate a fact. You usually can’t translate a joke. So in the two versions, Si Kancil often says something completely different.</p>
+<ul>
+<li>In our story about <strong>ancient Bali</strong>, he looks back at 300 steps. In English, going up is “cardio”. In Indonesian, it’s the moment you regret all that <em>gorengan</em>, the fried snacks nobody can say no to.</li>
+<li>The story of <strong>Ken Arok</strong> and his cursed kris is “ancient Java’s greatest soap opera” in English. In Indonesian it’s a <em>sinetron</em>, which is the same thing with more slapping and longer stares.</li>
+</ul>
+<h2>The trouble with “you”</h2>
+<p>English has one word for “you”. Indonesian makes you choose, and the choice says a lot. <em>Anda</em> is polite and a little like a bank letter. <em>Kamu</em> is what you’d say to a friend. The atlas says <em>kamu</em>, because it’s meant to feel like walking around a temple with someone you know, not like opening an account.</p>
+<p>But it stops before slang. Slang gets old faster than sandstone.</p>
+<h2>Why bother?</h2>
+<p>It would be much quicker to write in English and translate. You can always tell, though. The sentences are correct, and they don’t sound like anybody.</p>
+<p>These temples are in Indonesia. The people who live next to them, look after them and take their children there on Sundays shouldn’t have to read about their own heritage in a translation. So neither version is the “real” one. They’re siblings: same parents, same facts, different sense of humour.</p>
+<h2>Your turn</h2>
+<p>If you read both languages, switch between them on any page and compare. And if something sounds stiff, odd or just plain wrong, tell us in the comments. In either language. Or in both, with a joke that works in each. We’d be very impressed.</p>
+""",
+ sources=[('Soekmono (Wikipedia)', 'https://en.wikipedia.org/wiki/Soekmono'),
+          ('Apa itu candi? (Heritage office for Jambi, in Indonesian)', 'https://kebudayaan.kemdikbud.go.id/bpcbjambi/apa-itu-candi/'),
+          ('Candi as a building for worship, after Soekmono (Universitas Negeri Yogyakarta, in Indonesian)', 'https://eprints.uny.ac.id/23898/4/4.BAB%20II.pdf')]),
+id=dict(
+ seo='Kenapa Namanya The Candi Atlas? Menulis dalam Dua Bahasa',
+ title='Satu atlas, dua bahasa, dan satu kata yang tidak mau diterjemahkan',
+ dek='Kenapa namanya The Candi Atlas, ke mana perginya huruf “h” pada Vishnu, dan bagaimana nasib leluconnya.',
+ body="""
+<p>Semua yang ada di situs ini dibuat dua kali: sekali dalam bahasa Inggris, sekali dalam bahasa Indonesia. Kedengarannya gampang, ya? Tulis sekali, tekan tombol, selesai. Andai saja begitu.</p>
+<p>Ini beberapa keputusan kecil di balik tombol EN dan ID di atas halaman, dimulai dari kata yang paling penting.</p>
+<h2>Bagaimana menjelaskan “candi” kepada orang asing?</h2>
+<p>Kita tidak pernah pusing dengan kata ini. Semua orang tahu candi itu apa. Sampai ada teman dari luar negeri yang bertanya, “<em>So, candi means temple?</em>”</p>
+<p>Ya… untuk <strong>Prambanan</strong> memang cocok. Tapi <strong>Candi Tikus</strong> di Trowulan itu petirtaan. <strong>Bajang Ratu</strong>, yang juga disebut Candi Bajang Ratu, itu gapura. Kalau disebut <em>temple</em>, turis akan masuk lewat depan, keluar lewat belakang, lalu bingung mencari candinya di mana.</p>
+<p>Asal katanya pun masih jadi bahan obrolan. Banyak yang menghubungkannya dengan <strong>Candika</strong>, salah satu nama Dewi Durga dalam wujudnya sebagai dewi maut. Ini cocok dengan anggapan lama bahwa candi adalah makam raja. Arkeolog <strong>Soekmono</strong>, yang memimpin pemugaran Borobudur, membantahnya dalam disertasinya: candi itu tempat pemujaan, bukan kuburan.</p>
+<p>Jadi, kata “candi” kami biarkan apa adanya, termasuk di nama situs ini. Orang asing belajar satu kata baru, dan mereka baik-baik saja. (Bacanya “chan-dee”, begitu kami jelaskan. Bukan “candy”.)</p>
+<h2>Vishnu, Wisnu, dan huruf yang hilang</h2>
+<p>Dalam versi Inggris namanya <strong>Vishnu</strong>. Dalam versi Indonesia, tentu saja <strong>Wisnu</strong>. Shiva menjadi <strong>Siwa</strong>, Krishna menjadi <strong>Kresna</strong>, dan Sita yang diculik dalam <em>Ramayana</em> kita kenal sebagai <strong>Sinta</strong>.</p>
+<p>Itu bukan salah ketik. Nama-nama itu sudah tinggal di Jawa lebih dari seribu tahun, jadi wajar kalau logatnya ikut berubah. Menulis “Vishnu” dalam bahasa Indonesia rasanya seperti menanyakan paspor kepada tetangga lama.</p>
+<aside class="ks"><b>Kata Kancil</b> Dalam bahasa Inggris aku disebut <em>mouse-deer</em>, “tikus-rusa”. Tikus bukan, rusa juga bukan. Untung di sini semua orang langsung tahu siapa yang mencuri mentimun.</aside>
+<h2>Lelucon susah diajak merantau</h2>
+<p>Fakta bisa diterjemahkan. Lelucon biasanya tidak. Karena itu, ucapan Si Kancil di kedua versi sering berbeda sama sekali.</p>
+<ul>
+<li>Dalam cerita tentang <strong>Bali kuno</strong>, ia menengok 300 anak tangga yang harus dinaiki lagi. Versi Indonesianya: saatnya menyesali gorengan. Versi Inggrisnya cuma satu kata, <em>cardio</em>, karena orang di sana mungkin belum pernah merasakan godaan bakwan yang baru diangkat.</li>
+<li>Kisah <strong>Ken Arok</strong> dan keris terkutuknya kami sebut sinetron. Dalam bahasa Inggris jadinya <em>soap opera</em>. Kurang lebih sama, hanya lebih sedikit adegan melotot sambil kameranya mendekat.</li>
+</ul>
+<h2>“Anda” atau “kamu”?</h2>
+<p>Bahasa Inggris enak, semuanya <em>you</em>. Kita harus memilih. “Anda” sopan, tapi rasanya seperti surat dari bank. “Kamu” lebih akrab. Atlas ini memakai “kamu”, karena kami ingin rasanya seperti jalan-jalan keliling candi bersama teman, bukan seperti membuka rekening.</p>
+<p>Tapi bahasa gaulnya kami rem. Bahasa gaul lebih cepat lapuk daripada batu.</p>
+<h2>Kenapa repot-repot?</h2>
+<p>Memang lebih cepat menulis dalam bahasa Inggris lalu menerjemahkannya. Tapi biasanya langsung ketahuan. Kalimatnya benar semua, hanya saja tidak ada orang yang bicara seperti itu.</p>
+<p>Candi-candi ini ada di Indonesia. Orang yang tinggal di sebelahnya, yang merawatnya, yang mengajak anak-anaknya ke sana di hari Minggu, tidak seharusnya membaca warisannya sendiri dalam bahasa terjemahan. Jadi, tidak ada versi yang “asli” di sini. Keduanya bersaudara: orang tuanya sama, faktanya sama, selera humornya beda.</p>
+<h2>Giliranmu</h2>
+<p>Kalau kamu bisa dua-duanya, coba pindah bahasa di halaman mana saja dan bandingkan. Kalau ada yang terdengar kaku, janggal, atau keliru, tulis di kolom komentar, ya. Bahasanya bebas. Kalau kamu punya lelucon yang tetap lucu dalam dua bahasa, kami angkat topi.</p>
+""",
+ sources=[('Soekmono (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Soekmono'),
+          ('Apa Itu Candi? (BPCB Jambi)', 'https://kebudayaan.kemdikbud.go.id/bpcbjambi/apa-itu-candi/'),
+          ('Kajian teori tentang candi, menurut Soekmono (Universitas Negeri Yogyakarta)', 'https://eprints.uny.ac.id/23898/4/4.BAB%20II.pdf')])),
 ]
 
 # ---------- pictures (originals in src/blog_img/, web copies written to site/blog/img/) ----------
@@ -1097,6 +1494,51 @@ IMAGES = {
     id='Model 3D istana Majapahit di The Candi Atlas, dengan tembok bata merah, halaman-halaman, dan balai beratap genteng.',
     cen='The 3D palace: the order of the courtyards follows the poem, the sizes are guesses.',
     cid='Istana 3D: urutan halamannya mengikuti kakawin, ukurannya perkiraan.')]},
+ 'how-java-got-its-volcanoes': {
+  'hero': dict(file='java-volcanoes-1',
+    en='Illustration of a giant turtle wading through the sea with a huge mountain on its back, a great snake coiled around the mountain like a rope, and pieces of rock falling behind them towards a green island.',
+    id='Ilustrasi kura-kura raksasa mengarungi laut sambil memanggul gunung besar yang dililit ular raksasa seperti tali, dengan bongkahan batu berjatuhan di belakangnya ke arah pulau hijau.'),
+  'inside': [dict(file='java-volcanoes-2', before=4,
+    en='Illustration of Mount Penanggungan at dawn, one cone-shaped summit with lower peaks around it, seen above rice fields.',
+    id='Ilustrasi Gunung Penanggungan saat fajar, satu puncak kerucut yang dikelilingi puncak-puncak lebih rendah, dilihat dari persawahan.',
+    cen='Mount Penanggungan, the old Pawitra: one summit, with lower peaks around it.',
+    cid='Gunung Penanggungan, dulu Pawitra: satu puncak utama dengan puncak-puncak lebih rendah di sekelilingnya.')]},
+ 'ancient-javanese-curses': {
+  'hero': dict(file='curses-1',
+    en='Illustration of a 10th-century Javanese ceremony: an official kneels under a canopy beside a tall inscribed stone, holding up an egg, while villagers watch and the faint shapes of a tiger, a snake and a crocodile appear in the smoke.',
+    id='Ilustrasi upacara Jawa abad ke-10: seorang petugas berlutut di bawah tenda di samping batu prasasti yang tinggi sambil mengangkat telur, warga menyaksikan, dan bayangan samar harimau, ular, dan buaya muncul dari asap.'),
+  'inside': [dict(file='curses-2', before=3,
+    en='Illustration of three jesters performing by torchlight at a village feast in ancient Java, with laughing villagers around them.',
+    id='Ilustrasi tiga pelawak tampil di bawah cahaya obor dalam pesta desa Jawa kuno, dikelilingi warga yang tertawa.',
+    cen='Lulut, Sepat and Hireng: three comedians whose names have lasted 1,100 years.',
+    cid='Lulut, Sepat, dan Hireng: tiga pelawak yang namanya bertahan 1.100 tahun.')]},
+ 'dieng-plateau-temples': {
+  'hero': dict(file='dieng-1',
+    en='Illustration of the small grey stone temples of the Arjuna complex at Dieng on a frosty morning, with mist, green hills and two travellers in jackets.',
+    id='Ilustrasi candi-candi batu mungil Kompleks Arjuna di Dieng pada pagi berembun beku, dengan kabut, perbukitan hijau, dan dua pelancong berjaket.'),
+  'inside': [dict(file='dieng-2', before=2,
+    en='Illustration of Candi Bima at Dieng, with small stone heads looking out from the arched niches of its layered roof.',
+    id='Ilustrasi Candi Bima di Dieng, dengan kepala-kepala batu kecil yang mengintip dari relung di atapnya yang bersusun.',
+    cen='Candi Bima: the temple that looks back.',
+    cid='Candi Bima: candi yang balas menatap.')]},
+ 'borobudur-ancient-lake': {
+  'hero': dict(file='borobudur-lake-1',
+    en='Illustration of a Dutch artist of the 1930s sketching Borobudur from a hill; on his paper the monument floats on a lake like a lotus, while in front of him it stands on a green hill among palm trees.',
+    id='Ilustrasi seorang seniman Belanda tahun 1930-an menggambar Borobudur dari atas bukit; di kertasnya candi itu mengapung di danau seperti teratai, sedangkan di hadapannya candi berdiri di bukit hijau di antara pohon kelapa.'),
+  'inside': [dict(file='borobudur-lake-2', before=3,
+    en='Illustration of two geologists examining a dark layer of earth in a river bank, one with a magnifying glass and one with a magnet.',
+    id='Ilustrasi dua ahli geologi memeriksa lapisan tanah gelap di tebing sungai, yang satu memegang kaca pembesar dan yang lain memegang magnet.',
+    cen='Lake mud or volcanic sand? A dark layer in a river bank is at the heart of the argument.',
+    cid='Lumpur danau atau pasir gunung api? Lapisan gelap di tebing sungai inilah pangkal perdebatannya.')]},
+ 'one-atlas-two-languages': {
+  'hero': dict(file='two-languages-1',
+    en='Illustration of Si Kancil the mouse-deer standing between two open books, writing in both at once, with small drawings of temples floating above the pages.',
+    id='Ilustrasi Si Kancil berdiri di antara dua buku yang terbuka, menulis di keduanya sekaligus, dengan gambar-gambar kecil candi melayang di atas halamannya.'),
+  'inside': [dict(file='two-languages-2', before=1,
+    en='Illustration of three ancient buildings side by side: a tall stone temple, a sunken brick bathing place and a tall red-brick gate.',
+    id='Ilustrasi tiga bangunan kuno berjajar: candi batu yang tinggi, petirtaan bata di bawah permukaan tanah, dan gapura bata merah yang menjulang.',
+    cen='A temple, a bathing place and a gate. In Indonesian, all three are called candi.',
+    cid='Bangunan pemujaan, petirtaan, dan gapura. Ketiganya sama-sama disebut candi.')]},
 }
 
 # Pictures still to come: leave them out until the file is in src/blog_img/, so the page builds either way.

@@ -14,5 +14,10 @@ export const POSTS: Record<string, string> = {
  "majapahit-piggy-banks": "The people of Majapahit had piggy banks too (and also had to smash them)",
  "ancient-bali-in-a-day": "Ancient Bali in a day: holy water, royal cliffs, a demon’s mouth and a very long wall",
  "prajnaparamita-whose-face": "Whose face is this? The mystery of Java’s most beautiful statue",
- "rebuilding-a-lost-palace": "How do you rebuild a palace nobody has seen for 500 years?"
+ "rebuilding-a-lost-palace": "How do you rebuild a palace nobody has seen for 500 years?",
+ "how-java-got-its-volcanoes": "The day the gods nailed down Java (and dropped bits of mountain everywhere)",
+ "ancient-javanese-curses": "Eaten by a tiger, snatched by a crocodile: the small print of an ancient Javanese contract",
+ "dieng-plateau-temples": "Dieng: Java’s oldest temples, frost on the grass and a lake that changes its mind",
+ "borobudur-ancient-lake": "Did Borobudur once float on a lake like a lotus?",
+ "one-atlas-two-languages": "One atlas, two languages, and a word that refuses to be translated"
 };
