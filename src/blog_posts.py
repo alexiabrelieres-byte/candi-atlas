@@ -1218,7 +1218,7 @@ en=dict(
 <p>You may have seen the picture: Borobudur at dawn, rising out of a mirror-smooth lake, a giant stone lotus on the water. It’s gorgeous. It’s also made by a computer.</p>
 <p>But the idea is much older than the software, and serious people have argued about it for almost a hundred years. So was there really a lake?</p>
 <h2>An artist has an idea</h2>
-<p>In <strong>1931</strong>, the Dutch artist <strong>W.O.J. Nieuwenkamp</strong> looked at the plain around Borobudur and saw something nobody else did: water. He proposed that the whole area had once been a lake, and that the monument was designed as a lotus flower floating on it.</p>
+<p>In the early <strong>1930s</strong>, the Dutch artist <strong>W.O.J. Nieuwenkamp</strong> looked at the plain around Borobudur and saw something nobody else did: water. He proposed that the whole area had once been a lake, and that the monument was designed as a lotus flower floating on it.</p>
 <p>It fits beautifully. The lotus is the great Buddhist symbol of purity, a flower that grows out of the mud and stays clean. Buddhas sit on lotuses all over Borobudur. Why not put the whole building on one?</p>
 <p>There was just one problem. A beautiful idea isn’t evidence.</p>
 <h2>Round one: no lake</h2>
@@ -1256,7 +1256,7 @@ id=dict(
 <p>Mungkin kamu pernah melihat gambarnya: Borobudur saat fajar, muncul dari danau yang tenang seperti cermin, bagaikan teratai batu raksasa. Cantik sekali. Dan buatan komputer.</p>
 <p>Tapi gagasannya jauh lebih tua daripada aplikasinya, dan para ahli sudah memperdebatkannya selama hampir seratus tahun. Jadi, benarkah dulu ada danau?</p>
 <h2>Berawal dari seorang seniman</h2>
-<p>Pada <strong>1931</strong>, seniman Belanda <strong>W.O.J. Nieuwenkamp</strong> memandang dataran di sekitar Borobudur dan membayangkan sesuatu yang tidak dilihat orang lain: air. Menurutnya, seluruh kawasan itu dulu danau, dan Borobudur dirancang sebagai bunga teratai yang mengapung di atasnya.</p>
+<p>Pada awal <strong>1930-an</strong>, seniman Belanda <strong>W.O.J. Nieuwenkamp</strong> memandang dataran di sekitar Borobudur dan membayangkan sesuatu yang tidak dilihat orang lain: air. Menurutnya, seluruh kawasan itu dulu danau, dan Borobudur dirancang sebagai bunga teratai yang mengapung di atasnya.</p>
 <p>Pas sekali, bukan? Teratai adalah lambang kesucian dalam agama Buddha, bunga yang tumbuh dari lumpur tapi tetap bersih. Di Borobudur, arca-arca Buddha duduk di atas teratai. Kenapa tidak sekalian saja candinya?</p>
 <p>Masalahnya cuma satu. Gagasan yang indah belum tentu ada buktinya.</p>
 <h2>Babak pertama: tidak ada danau</h2>
