@@ -964,7 +964,7 @@ id=dict(
           ('Trowulan (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Trowulan')])),
 
 # ---------------------------------------------------------------- 16. Myths
-dict(slug='how-java-got-its-volcanoes', idslug='asal-usul-gunung-di-jawa', topic='myths', date='2026-12-29', kancil='wow',
+dict(slug='how-java-got-its-volcanoes', idslug='asal-usul-gunung-di-jawa', topic='myths', date='2026-12-30', kancil='wow',
 en=dict(
  seo='How Java Got Its Volcanoes: The Myth of Mount Penanggungan',
  title='The day the gods nailed down Java (and dropped bits of mountain everywhere)',
@@ -1043,7 +1043,7 @@ id=dict(
           ('Tantu Pagelaran (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Tantu_Pagelaran')])),
 
 # ---------------------------------------------------------------- 17. Daily life
-dict(slug='ancient-javanese-curses', idslug='kutukan-prasasti-jawa-kuno', topic='life', date='2026-12-29', kancil='curious',
+dict(slug='ancient-javanese-curses', idslug='kutukan-prasasti-jawa-kuno', topic='life', date='2026-12-30', kancil='curious',
 en=dict(
  seo='Ancient Javanese Curses: What the Sangguran Stone Threatens',
  title='Eaten by a tiger, snatched by a crocodile: the small print of an ancient Javanese contract',
@@ -1124,7 +1124,7 @@ id=dict(
           ('How Did It Leave? (Illicit Cultural Property, Desember 2026, bahasa Inggris)', 'http://illicitculturalproperty.com/how-did-it-leave-this-weeks-asian-returns-and-a-lesson-from-the-mona-lisa/')])),
 
 # ---------------------------------------------------------------- 18. Travel
-dict(slug='dieng-plateau-temples', idslug='candi-dieng', topic='travel', date='2026-12-29', kancil='point',
+dict(slug='dieng-plateau-temples', idslug='candi-dieng', topic='travel', date='2026-12-30', kancil='point',
 en=dict(
  seo='Dieng Plateau Temples: A Guide to Java’s Oldest Candi',
  title='Dieng: Java’s oldest temples, frost on the grass and a lake that changes its mind',
@@ -1209,7 +1209,7 @@ id=dict(
           ('Haircutting ritual in Dieng Plateau (The Jakarta Post, bahasa Inggris)', 'https://www.thejakartapost.com/multimedia/2018/10/04/haircutting-ritual-in-dieng-plateau.html')])),
 
 # ---------------------------------------------------------------- 19. Big questions
-dict(slug='borobudur-ancient-lake', idslug='danau-purba-borobudur', topic='questions', date='2026-12-29', kancil='curious',
+dict(slug='borobudur-ancient-lake', idslug='danau-purba-borobudur', topic='questions', date='2026-12-30', kancil='curious',
 en=dict(
  seo='Was Borobudur Built on a Lake? The Evidence, For and Against',
  title='Did Borobudur once float on a lake like a lotus?',
@@ -1288,7 +1288,7 @@ id=dict(
           ('Lake Borobudur (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Lake_Borobudur')])),
 
 # ---------------------------------------------------------------- 20. Behind the scenes
-dict(slug='one-atlas-two-languages', idslug='satu-atlas-dua-bahasa', topic='behind', date='2026-12-29', kancil='hello',
+dict(slug='one-atlas-two-languages', idslug='satu-atlas-dua-bahasa', topic='behind', date='2026-12-30', kancil='hello',
 en=dict(
  seo='Candi or Temple? Writing The Candi Atlas in Two Languages',
  title='One atlas, two languages, and a word that refuses to be translated',
@@ -1523,8 +1523,8 @@ IMAGES = {
     cid='Candi Bima: candi yang balas menatap.')]},
  'borobudur-ancient-lake': {
   'hero': dict(file='borobudur-lake-1',
-    en='Illustration of a Dutch artist of the 1930s sketching Borobudur from a hill; on his paper the monument floats on a lake like a lotus, while in front of him it stands on a green hill among palm trees.',
-    id='Ilustrasi seorang seniman Belanda tahun 1930-an menggambar Borobudur dari atas bukit; di kertasnya candi itu mengapung di danau seperti teratai, sedangkan di hadapannya candi berdiri di bukit hijau di antara pohon kelapa.'),
+    en='Illustration of an artist in a 1930s linen suit and hat painting Borobudur floating on a lake among pink lotus flowers, while the real monument in front of him stands above green trees and rice fields.',
+    id='Ilustrasi seorang seniman bersetelan linen dan bertopi ala 1930-an yang melukis Borobudur mengapung di danau di antara bunga teratai merah muda, padahal candi yang asli di hadapannya berdiri di antara pepohonan hijau dan sawah.'),
   'inside': [dict(file='borobudur-lake-2', before=3,
     en='Illustration of two geologists examining a dark layer of earth in a river bank, one with a magnifying glass and one with a magnet.',
     id='Ilustrasi dua ahli geologi memeriksa lapisan tanah gelap di tebing sungai, yang satu memegang kaca pembesar dan yang lain memegang magnet.',
