@@ -1496,8 +1496,8 @@ IMAGES = {
     cid='Istana 3D: urutan halamannya mengikuti kakawin, ukurannya perkiraan.')]},
  'how-java-got-its-volcanoes': {
   'hero': dict(file='java-volcanoes-1',
-    en='Illustration of a giant turtle wading through the sea with a huge mountain on its back, a great snake coiled around the mountain like a rope, and pieces of rock falling behind them towards a green island.',
-    id='Ilustrasi kura-kura raksasa mengarungi laut sambil memanggul gunung besar yang dililit ular raksasa seperti tali, dengan bongkahan batu berjatuhan di belakangnya ke arah pulau hijau.'),
+    en='Illustration of a giant turtle striding through the sea with a smoking volcano on its back, covered in trees and small temples, and a great green snake wound around the mountain like a rope.',
+    id='Ilustrasi kura-kura raksasa berjalan di laut sambil memanggul gunung berapi yang berasap, penuh pepohonan dan candi kecil, dengan ular hijau raksasa melilit gunung itu seperti tali.'),
   'inside': [dict(file='java-volcanoes-2', before=4,
     en='Illustration of Mount Penanggungan at dawn, one cone-shaped summit with lower peaks around it, seen above rice fields.',
     id='Ilustrasi Gunung Penanggungan saat fajar, satu puncak kerucut yang dikelilingi puncak-puncak lebih rendah, dilihat dari persawahan.',
@@ -1505,8 +1505,8 @@ IMAGES = {
     cid='Gunung Penanggungan, dulu Pawitra: satu puncak utama dengan puncak-puncak lebih rendah di sekelilingnya.')]},
  'ancient-javanese-curses': {
   'hero': dict(file='curses-1',
-    en='Illustration of a 10th-century Javanese ceremony: an official kneels under a canopy beside a tall inscribed stone, holding up an egg, while villagers watch and the faint shapes of a tiger, a snake and a crocodile appear in the smoke.',
-    id='Ilustrasi upacara Jawa abad ke-10: seorang petugas berlutut di bawah tenda di samping batu prasasti yang tinggi sambil mengangkat telur, warga menyaksikan, dan bayangan samar harimau, ular, dan buaya muncul dari asap.'),
+    en='Illustration of a Javanese dignitary with gold jewellery kneeling beside a large stone with an egg raised in his hand, about to smash it, while two attendants with a golden parasol look on.',
+    id='Ilustrasi seorang pembesar Jawa berperhiasan emas berlutut di samping batu besar sambil mengangkat telur yang siap dibanting, disaksikan dua pengiring yang membawa payung kuning.'),
   'inside': [dict(file='curses-2', before=3,
     en='Illustration of three jesters performing by torchlight at a village feast in ancient Java, with laughing villagers around them.',
     id='Ilustrasi tiga pelawak tampil di bawah cahaya obor dalam pesta desa Jawa kuno, dikelilingi warga yang tertawa.',
@@ -1514,8 +1514,8 @@ IMAGES = {
     cid='Lulut, Sepat, dan Hireng: tiga pelawak yang namanya bertahan 1.100 tahun.')]},
  'dieng-plateau-temples': {
   'hero': dict(file='dieng-1',
-    en='Illustration of the small grey stone temples of the Arjuna complex at Dieng on a frosty morning, with mist, green hills and two travellers in jackets.',
-    id='Ilustrasi candi-candi batu mungil Kompleks Arjuna di Dieng pada pagi berembun beku, dengan kabut, perbukitan hijau, dan dua pelancong berjaket.'),
+    en='Illustration of three small stone temples at Dieng at sunrise, with white frost on the grass, mist among the trees and hills behind.',
+    id='Ilustrasi tiga candi batu mungil di Dieng saat matahari terbit, dengan embun beku memutih di rumput, kabut di sela pepohonan, dan perbukitan di belakangnya.'),
   'inside': [dict(file='dieng-2', before=2,
     en='Illustration of Candi Bima at Dieng, with small stone heads looking out from the arched niches of its layered roof.',
     id='Ilustrasi Candi Bima di Dieng, dengan kepala-kepala batu kecil yang mengintip dari relung di atapnya yang bersusun.',
@@ -1532,8 +1532,8 @@ IMAGES = {
     cid='Lumpur danau atau pasir gunung api? Lapisan gelap di tebing sungai inilah pangkal perdebatannya.')]},
  'one-atlas-two-languages': {
   'hero': dict(file='two-languages-1',
-    en='Illustration of Si Kancil the mouse-deer standing between two open books, writing in both at once, with small drawings of temples floating above the pages.',
-    id='Ilustrasi Si Kancil berdiri di antara dua buku yang terbuka, menulis di keduanya sekaligus, dengan gambar-gambar kecil candi melayang di atas halamannya.'),
+    en='Illustration of Si Kancil the mouse-deer in a batik headcloth, writing in two open books at once, with a temple and a volcano behind him.',
+    id='Ilustrasi Si Kancil memakai ikat kepala batik, menulis di dua buku yang terbuka sekaligus, dengan candi dan gunung di belakangnya.'),
   'inside': [dict(file='two-languages-2', before=1,
     en='Illustration of three ancient buildings side by side: a tall stone temple, a sunken brick bathing place and a tall red-brick gate.',
     id='Ilustrasi tiga bangunan kuno berjajar: candi batu yang tinggi, petirtaan bata di bawah permukaan tanah, dan gapura bata merah yang menjulang.',
