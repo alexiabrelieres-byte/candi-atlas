@@ -93,7 +93,7 @@ MINI = [
 ]
 T = {
  'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Home',
-   lead='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts, posters and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
+   lead='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts, posters, maps and desktop wallpapers from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
    free='Free for everyone', bubble='Knowledge should be free for all!',
    h2='Ebooks', tagE='English edition', tagI='Indonesian edition',
    descE='An illustrated guide to the temples of Majapahit, with Si Kancil: kings and queens, the brick city of Trowulan, stories on the walls, mountain shrines, a timeline and eight detective tasks.',
@@ -134,9 +134,9 @@ T = {
    descTI='The same map of Trowulan in Bahasa Indonesia.', metaM='1 page · PDF to print · A3 or A4 (A3 is easier to read)', a3='A3', a4='A4',
    noteH='Free, and free to share', note='You may copy, print and share everything on this page, with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC 4.0. Please do not sell them, in print or as files. Picture credits are inside each file.',
    foot='The Candi Atlas · <a href="/">thecandiatlas.org</a>',
-   desc='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts, posters and maps from The Candi Atlas to download, in English and Indonesian.'),
+   desc='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts, posters, maps and desktop wallpapers from The Candi Atlas to download, in English and Indonesian.'),
  'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Beranda',
-   lead='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
+   lead='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, peta, dan wallpaper desktop gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
    free='Gratis untuk semua', bubble='Pengetahuan harus gratis untuk semua!',
    h2n='Buku mini', leadN='Singkat dan pas di layar ponsel. Bisa dibaca di jalan menuju candi.', metaN='{n} halaman · PDF A5 · {mb} MB',
    h2='E-book', tagE='Edisi bahasa Inggris', tagI='Edisi bahasa Indonesia',
@@ -183,18 +183,37 @@ T = {
    descTI='Ibu kota Majapahit di masa kejayaannya, sekitar 1350–1389: kanal, kolam, perkiraan kawasan istana, dan 13 situs yang bisa dikunjungi sekarang, lengkap dengan garis waktu. Letak situs hanya perkiraan.', metaM='1 halaman · PDF untuk dicetak · A3 atau A4 (A3 lebih mudah dibaca)', a3='A3', a4='A4',
    noteH='Gratis, dan boleh dibagikan', note='Kamu boleh menyalin, mencetak, dan membagikan semua yang ada di halaman ini dengan menyebut The Candi Atlas, di bawah lisensi Creative Commons CC BY-NC 4.0. Mohon jangan dijual, baik cetak maupun berkas. Kredit gambar ada di dalam setiap berkas.',
    foot='The Candi Atlas · <a href="/id/">thecandiatlas.org</a>',
-   desc='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, dan peta gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
+   desc='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, peta, dan wallpaper desktop gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
 # Indonesian editions are described in Indonesian on both pages
 ID_DESC = ('descI', 'desc2I', 'desc3I', 'desc4I', 'descAI', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI', 'descRI', 'descYI', 'descJI', 'descLI', 'descWI')
 T['en'].update({d: T['id'][d] for d in ID_DESC})
 FILTERJS = """<script>{const q=(s,e=document)=>[...e.querySelectorAll(s)],K=q("[data-k]"),L=q("[data-l]"),S=q(".dsec");let k="all",l="all";
 const go=()=>{K.forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));L.forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
-S.forEach(s=>s.hidden=k!=="all"&&s.dataset.t!==k);q(".dsec .book").forEach(c=>c.hidden=l!=="all"&&c.querySelector("h3").lang!==l);
+S.forEach(s=>s.hidden=k!=="all"&&s.dataset.t!==k);q(".dsec .book").forEach(c=>c.hidden=l!=="all"&&!("both" in c.dataset)&&c.querySelector("h3").lang!==l);
 const v=S.filter(s=>!s.hidden);S.forEach(s=>s.style.marginTop=s===v[0]?"0":"")};
 const fromHash=()=>{const h=location.hash.slice(1);if(S.some(s=>s.dataset.t===h)){k=h;go();document.getElementById("filter").scrollIntoView()}};
 K.forEach(b=>b.onclick=()=>{k=b.dataset.k;history.replaceState(null,"",k==="all"?location.pathname+location.search:"#"+k);go()});
 L.forEach(b=>b.onclick=()=>{l=b.dataset.l;go()});addEventListener("hashchange",fromHash);fromHash()}</script>"""
+# desktop wallpapers, the same pictures for both languages: (file name, title, text EN, text ID). Files in site/downloads/wallpapers: light = png, dark = jpg
+WPCSS = '''.books.wps{grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr))}.book.wp{grid-template-columns:minmax(0,1fr);gap:14px;align-content:start}.book .wpi{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.book.wp img{max-width:100%;aspect-ratio:16/9;object-fit:cover}
+.wpi b{display:block;margin:12px 0 8px;font-size:16px}.wpi .dl{display:flex;margin-top:8px;padding:8px 12px;font-size:14.5px;line-height:1.25;justify-content:flex-start}.wpi .dl small{font-weight:600;font-size:12.5px;display:block}.wpi .dl.alt{background:#F4F1BB}@media(max-width:420px){.book .wpi{grid-template-columns:minmax(0,1fr)}}'''
+WALL = [
+ ('Trowulan', 'Trowulan', 'The brick city of Majapahit, with canals, rice fields and twelve places to spot. An artist’s impression: the sites are about where they belong, the houses and fields are imagined.',
+  'Kota bata Majapahit dengan kanal, sawah, dan dua belas tempat yang bisa kamu cari. Ini gambaran seniman: letak situsnya kira-kira benar, sedangkan rumah dan sawahnya hasil imajinasi.'),
+ ('Bali', 'Bali', 'The island of the gods with its thirteen ancient sites. Most of them lie close together near Ubud, so dotted lines lead from each picture to its real spot.',
+  'Pulau Dewata dengan tiga belas situs kunonya. Kebanyakan berdekatan di sekitar Ubud, jadi garis titik-titik menghubungkan setiap gambar dengan letak aslinya.'),
+ ('Lembah-Pakerisan', 'Lembah Pakerisan', 'The temple valley of the Pakerisan river in Bali, from Tirta Empul and the cliff temples of Gunung Kawi to the demon mouth of Goa Gajah. Distances are squeezed to fit.',
+  'Lembah Sungai Pakerisan di Bali, dari Tirta Empul dan candi tebing Gunung Kawi sampai mulut raksasa Goa Gajah. Jaraknya dipersingkat supaya semuanya muat.'),
+ ('Muara-Takus', 'Muara Takus', 'The walled Buddhist compound in the forests of Riau, with the slender Mahligai stupa. The temples follow published measurements but are drawn taller; the village and forest are imagined.',
+  'Kompleks candi Buddha berpagar tembok di tengah hutan Riau, dengan stupa Mahligai yang ramping. Ukuran candinya mengikuti data terbitan tetapi digambar lebih tinggi; kampung dan hutannya hasil imajinasi.'),
+ ('Kalimantan', 'Kalimantan', 'The whole island with seven ancient sites, from the yupa stones of Muara Kaman to Candi Agung, plus hornbills, longhouses and one orangutan.',
+  'Seluruh pulau dengan tujuh situs kuno, dari yupa Muara Kaman sampai Candi Agung, ditambah burung enggang, rumah panjang, dan seekor orangutan.'),
+ ('Nusantara', 'Candi Nusantara', 'Indonesia as a little illustrated world, with a tiny candi for each of the 122 sites in the atlas. In the dark version, they all light up.',
+  'Indonesia sebagai dunia kecil bergambar, dengan candi mungil untuk setiap situs di atlas ini, 122 semuanya. Di versi gelap, semuanya menyala.'),
+ ('Batik-Map', 'Candi Nusantara: Batik', 'The quiet one: islands filled with kawung batik and a dot for each of the 122 sites. Easy on the eyes behind your folders.',
+  'Yang paling kalem: pulau-pulau bermotif batik kawung, dengan satu titik untuk tiap situs, 122 semuanya. Nyaman dilihat di balik ikon-ikon di layar.'),
+]
 def mb(f): return f'{os.path.getsize(os.path.join(DIST, "downloads", f))/1e6:.0f}'
 def page(k):
     t = T[k]
@@ -282,8 +301,14 @@ def page(k):
         e = (f'/downloads/{fe}.pdf', f'/downloads/mini-{cv}-en.webp', te, t['tagE'], de if k == 'en' else 'Buku mini yang sama dalam bahasa Inggris.', mb(fe + '.pdf'), 'en')
         i = (f'/downloads/{fi}.pdf', f'/downloads/mini-{cv}-id.webp', ti, t['tagI'], di, mb(fi + '.pdf'), 'id')
         mini += mk([e, i] if k == 'en' else [i, e], t['metaN'].replace('{n}', str(n)))
+    W = dict(en=('Desktop Wallpapers', 'Dress up your computer with ancient Indonesia. Every wallpaper comes in a light and a dark version, for normal and for ultra-wide screens.', 'Light', 'Dark', 'Normal screen', 'Ultra-wide', 'light version', 'dark version'),
+             id=('Wallpaper Desktop', 'Hiasi layar komputermu dengan Indonesia kuno. Setiap wallpaper tersedia dalam versi terang dan gelap, untuk layar biasa dan layar ultra-wide.', 'Terang', 'Gelap', 'Layar biasa', 'Layar ultra-wide', 'versi terang', 'versi gelap'))[k]
+    wl = lambda f, v, w, lab, px, alt: (lambda n: f'<a class="dl{alt}" href="/downloads/{n}" download>{DLICON}<span>{lab}<small>{px} · {os.path.getsize(os.path.join(DIST, "downloads", n))/1e6:.1f} MB</small></span></a>')(f'wallpapers/Candi-Atlas-{f}-{v}{w}.{"png" if v == "light" else "jpg"}')
+    wcards = ''.join(f'<article class="book wp" data-both><div><h3 lang="id">{ttl}</h3><p>{e if k == "en" else i}</p></div><div class="wpi">'
+        + ''.join(f'<div><img src="/downloads/wallpapers/thumb-{f.lower()}-{v}.webp" alt="{ttl}, {W[a + 4]}" width="800" height="450" loading="lazy"><b>{W[a]}</b>{wl(f, v, "", W[4], "3840 × 2160", "")}{wl(f, v, "-ultra-wide", W[5], "5120 × 2160", " alt")}</div>' for v, a in (('light', 2), ('dark', 3)))
+        + '</div></article>' for f, ttl, e, i in WALL)
     # filter by type (and by language: every item comes in both)
-    kinds = [('ebooks', t['h2'], 4), ('mini', t['h2n'], len(MINI)), ('activity', t['h2a'], 1), ('colouring', t['h2c'], 2), ('cards', t['h2k'], 1), ('craft', t['h2p'], 2), ('posters', t['h2o'], 5), ('maps', t['h2m'], 2)]
+    kinds = [('ebooks', t['h2'], 4), ('mini', t['h2n'], len(MINI)), ('activity', t['h2a'], 1), ('colouring', t['h2c'], 2), ('cards', t['h2k'], 1), ('craft', t['h2p'], 2), ('posters', t['h2o'], 5), ('maps', t['h2m'], 2), ('wallpapers', W[0], len(WALL))]
     F = dict(en=('What are you looking for?', 'Everything', 'Language', 'Both', 'English', 'Indonesian'), id=('Cari unduhan apa?', 'Semua', 'Bahasa', 'Keduanya', 'Inggris', 'Indonesia'))[k]
     chip = lambda a, v, lab, on, n='': f'<button type="button" class="chip" data-{a}="{v}" aria-pressed="{"true" if on else "false"}">{lab}{f" <small>{n}</small>" if n else ""}</button>'
     filt = (f'<div class="filt" id="filter"><div role="group" aria-labelledby="ft"><b id="ft">{F[0]}</b><div class="chips">'
@@ -306,7 +331,8 @@ def page(k):
 <meta property="og:title" content="{t['title']} · The Candi Atlas"><meta property="og:description" content="{html.escape(t['desc'])}">
 <meta property="og:image" content="{BASE}/downloads/cover-{k}.webp"><meta property="og:url" content="{BASE}{t['here']}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>{CSS}</style>
+<style>{CSS}
+{WPCSS}</style>
 </head>
 <body>
 <div class="band" aria-hidden="true"></div>
@@ -343,6 +369,9 @@ def page(k):
   <div class="books maps">{owide}</div></section>
   <section class="dsec" data-t="maps"><h2>{t['h2m']}</h2>
   <div class="books maps">{mcards}</div></section>
+  <section class="dsec" data-t="wallpapers"><h2 id="wallpapers">{W[0]}</h2>
+  <p style="margin:-10px 0 18px;font-size:16px">{W[1]}</p>
+  <div class="books wps">{wcards}</div></section>
   <div class="note"><b>{t['noteH']}</b>{t['note']}</div>
 </main>
 {FILTERJS}
