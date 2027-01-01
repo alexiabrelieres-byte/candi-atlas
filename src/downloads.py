@@ -105,6 +105,8 @@ T = {
    desc3I='The same book in Bahasa Indonesia.', meta3='35 pages · PDF · {mb} MB',
    desc4E='Everybody knows Gajah Mada. Now meet the women he worked for: Gayatri, Tribhuwana, Rajadewi, Suhita and Dyah Pitaloka, with Si Kancil, a family tree, detective tasks and labels that tell you what we know and what is only a story.',
    desc4I='The same book in Bahasa Indonesia.', meta4='40 pages · PDF · {mb} MB',
+   desc5E='How did people dance in Java 1,100 years ago? Ask the walls of Prambanan and Borobudur, a village show from the year 904 and a king who went on stage. With Si Kancil, three dance poses to try and labels that tell you how sure we are.',
+   desc5I='The same book in Bahasa Indonesia.', meta5='36 pages · PDF · {mb} MB',
    h2n='Mini books', leadN='Short and phone-sized: read one on the way to the temple.', metaN='{n} pages · A5 PDF · {mb} MB',
    h2a='Activity book', tagAE='English edition', tagAI='Indonesian edition',
    descAE='An exercise for your imagination, for children aged 8 to 12. Invent your own kingdom, draw it, write its legends and join four pages into one big map. True stories from Indonesia’s past, from Kutai to Majapahit, help the ideas along.',
@@ -148,6 +150,8 @@ T = {
    desc3I='Jadilah detektif waktu bersama Si Kancil: bagaimana caranya arkeolog menemukan, menggali, meneliti, membangun kembali, dan menjaga tempat-tempat yang hilang di Indonesia, dengan penemuan nyata dari Liyangan, Candi Kedulan, Leang Karampuang, dan Wonoboyo, serta halaman kegiatan untuk dicoba di rumah.', meta3='35 halaman · PDF · {mb} MB',
    desc4E='Buku yang sama dalam bahasa Inggris.',
    desc4I='Semua orang kenal Gajah Mada. Sekarang, kenalan dengan para perempuan yang ia layani: Gayatri, Tribhuwana, Rajadewi, Suhita, dan Dyah Pitaloka. Bersama Si Kancil, lengkap dengan silsilah, tugas detektif, dan label yang membedakan mana yang kita tahu dan mana yang baru konon.', meta4='40 halaman · PDF · {mb} MB',
+   desc5E='Buku yang sama dalam bahasa Inggris.',
+   desc5I='Bagaimana orang Jawa menari 1.100 tahun yang lalu? Tanyakan kepada dinding Prambanan dan Borobudur, pertunjukan desa dari tahun 904, dan seorang raja yang naik panggung. Bersama Si Kancil, lengkap dengan tiga pose tari untuk dicoba dan label yang menunjukkan seberapa yakin kita.', meta5='36 halaman · PDF · {mb} MB',
    desc2I='Bagaimana candi dibangun? Batu gunung berapi, bata merah, sambungan batu tanpa perekat, dan orang-orang di baliknya, bersama Si Kancil, lengkap dengan mitos atau fakta dan tiga belas kegiatan seru.', meta2='52 halaman · PDF · {mb} MB',
    h2a='Buku aktivitas', tagAE='Edisi bahasa Inggris', tagAI='Edisi bahasa Indonesia',
    descAE='Buku aktivitas yang sama dalam bahasa Inggris.',
@@ -186,7 +190,7 @@ T = {
    desc='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, peta, dan wallpaper desktop gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
 # Indonesian editions are described in Indonesian on both pages
-ID_DESC = ('descI', 'desc2I', 'desc3I', 'desc4I', 'descAI', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI', 'descRI', 'descYI', 'descJI', 'descLI', 'descWI')
+ID_DESC = ('descI', 'desc2I', 'desc3I', 'desc4I', 'desc5I', 'descAI', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI', 'descRI', 'descYI', 'descJI', 'descLI', 'descWI')
 T['en'].update({d: T['id'][d] for d in ID_DESC})
 FILTERJS = """<script>{const q=(s,e=document)=>[...e.querySelectorAll(s)],K=q("[data-k]"),L=q("[data-l]"),S=q(".dsec");let k="all",l="all";
 const go=()=>{K.forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));L.forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
@@ -229,6 +233,9 @@ def page(k):
     b4E = ('/downloads/Queens-of-Majapahit.pdf', '/downloads/cover4-en.webp', 'Queens of Majapahit', t['tagE'], t['desc4E'], mb('Queens-of-Majapahit.pdf'), 'en')
     b4I = ('/downloads/Para-Ratu-Majapahit.pdf', '/downloads/cover4-id.webp', 'Para Ratu Majapahit', t['tagI'], t['desc4I'], mb('Para-Ratu-Majapahit.pdf'), 'id')
     books4 = [b4E, b4I] if k == 'en' else [b4I, b4E]
+    b5E = ('/downloads/Dancing-in-Stone.pdf', '/downloads/cover5-en.webp', 'Dancing in Stone', t['tagE'], t['desc5E'], mb('Dancing-in-Stone.pdf'), 'en')
+    b5I = ('/downloads/Tarian-di-Dinding-Candi.pdf', '/downloads/cover5-id.webp', 'Tarian di Dinding Candi', t['tagI'], t['desc5I'], mb('Tarian-di-Dinding-Candi.pdf'), 'id')
+    books5 = [b5E, b5I] if k == 'en' else [b5I, b5E]
     cE = ('/downloads/Colour-the-Temples-of-Indonesia.pdf', '/downloads/colouring-cover-en.webp', 'Colour the Temples of Indonesia', t['tagCE'], t['descCE'], mb('Colour-the-Temples-of-Indonesia.pdf'), 'en')
     cI = ('/downloads/Mewarnai-Candi-Candi-Indonesia.pdf', '/downloads/colouring-cover-id.webp', 'Mewarnai Candi-Candi Indonesia', t['tagCI'], t['descCI'], mb('Mewarnai-Candi-Candi-Indonesia.pdf'), 'id')
     cbooks = [cE, cI] if k == 'en' else [cI, cE]
@@ -296,6 +303,7 @@ def page(k):
     cards2 = mk(books2, t['meta2'])
     cards3 = mk(books3, t['meta3'])
     cards4 = mk(books4, t['meta4'])
+    cards5 = mk(books5, t['meta5'])
     mini = ''
     for fe, te, de, fi, ti, di, cv, n in MINI:
         e = (f'/downloads/{fe}.pdf', f'/downloads/mini-{cv}-en.webp', te, t['tagE'], de if k == 'en' else 'Buku mini yang sama dalam bahasa Inggris.', mb(fe + '.pdf'), 'en')
@@ -308,7 +316,7 @@ def page(k):
         + ''.join(f'<div><img src="/downloads/wallpapers/thumb-{f.lower()}-{v}.webp" alt="{ttl}, {W[a + 4]}" width="800" height="450" loading="lazy"><b>{W[a]}</b>{wl(f, v, "", W[4], "3840 × 2160", "")}{wl(f, v, "-ultra-wide", W[5], "5120 × 2160", " alt")}</div>' for v, a in (('light', 2), ('dark', 3)))
         + '</div></article>' for f, ttl, e, i in WALL)
     # filter by type (and by language: every item comes in both)
-    kinds = [('ebooks', t['h2'], 4), ('mini', t['h2n'], len(MINI)), ('activity', t['h2a'], 1), ('colouring', t['h2c'], 2), ('cards', t['h2k'], 1), ('craft', t['h2p'], 2), ('posters', t['h2o'], 5), ('maps', t['h2m'], 2), ('wallpapers', W[0], len(WALL))]
+    kinds = [('ebooks', t['h2'], 5), ('mini', t['h2n'], len(MINI)), ('activity', t['h2a'], 1), ('colouring', t['h2c'], 2), ('cards', t['h2k'], 1), ('craft', t['h2p'], 2), ('posters', t['h2o'], 5), ('maps', t['h2m'], 2), ('wallpapers', W[0], len(WALL))]
     F = dict(en=('What are you looking for?', 'Everything', 'Language', 'Both', 'English', 'Indonesian'), id=('Cari unduhan apa?', 'Semua', 'Bahasa', 'Keduanya', 'Inggris', 'Indonesia'))[k]
     chip = lambda a, v, lab, on, n='': f'<button type="button" class="chip" data-{a}="{v}" aria-pressed="{"true" if on else "false"}">{lab}{f" <small>{n}</small>" if n else ""}</button>'
     filt = (f'<div class="filt" id="filter"><div role="group" aria-labelledby="ft"><b id="ft">{F[0]}</b><div class="chips">'
@@ -351,7 +359,7 @@ def page(k):
   <div class="books">{cards}</div>
   <div class="books">{cards2}</div>
   <div class="books">{cards3}</div>
-  <div class="books">{cards4}</div></section>
+  <div class="books">{cards4}{cards5}</div></section>
   <section class="dsec" data-t="mini"><h2 id="mini">{t['h2n']}</h2>
   <p style="margin:-10px 0 18px;font-size:16px">{t['leadN']}</p>
   <div class="books">{mini}</div></section>
