@@ -16,6 +16,8 @@ LINKS = [('Candi Sambisari', 'candi-sambisari'), ('Candi Ijo', 'candi-ijo'), ('P
     ('Bajang Ratu', 'candi-bajang-ratu'), ('Wringin Lawang', 'gapura-wringin-lawang'), ('Candi Gayatri', 'candi-gayatri-boyolangu'),
     ('Arjuna complex', 'arjuna-complex-dieng'), ('Kompleks Arjuna', 'arjuna-complex-dieng'), ('Candi Bima', 'candi-bima'), ('Jolotundo', 'petirtaan-jolotundo'), ('Belahan', 'petirtaan-belahan'),
     ('Mount Penanggungan', 'penanggungan-terraced-sanctuaries'), ('Gunung Penanggungan', 'penanggungan-terraced-sanctuaries'), ('Candi Tikus', 'candi-tikus'),
+    ('Candi Jago', 'candi-jago'), ('Candi Sumberawan', 'candi-sumberawan'), ('Candi Badut', 'candi-badut'),
+    ('Bukit Siguntang', 'bukit-siguntang'), ('Kota Kapur', 'situs-kota-kapur'),
     ('Ratu Boko', 'ratu-boko'), ('Prambanan', 'prambanan'), ('Borobudur', 'borobudur')]
 
 POSTS = [
@@ -454,7 +456,7 @@ en=dict(
  body="""
 <p>Borobudur and Prambanan are famous for a reason. But some of the most memorable candi are the ones where you might be the only visitor, apart from a sleepy cat and a man selling cold tea. Here are five favourites from the atlas.</p>
 <h2>1. Candi Sambisari, Sleman: the temple in a hole</h2>
-<p>In <strong>July 1966</strong>, a farmer working his field near Yogyakarta hit a carved stone with his hoe. It turned out to be the top of a temple. <strong>Candi Sambisari</strong> had been buried about <strong>5 metres</strong> deep by volcanic deposits from Merapi, and its base now sits 6.5 metres below today’s ground. You walk down steps into a sunken courtyard, and the temple rises from the hole like a secret. It’s a powerful reminder of how many more may still be hidden under the rice fields.</p>
+<p>In <strong>July 1966</strong>, a farmer working his field near Yogyakarta hit a carved stone while digging. It turned out to be the top of a temple. <strong>Candi Sambisari</strong> had been buried about <strong>5 metres</strong> deep by volcanic deposits from Merapi, and its base now sits 6.5 metres below today’s ground. You walk down steps into a sunken courtyard, and the temple rises from the hole like a secret. It’s a powerful reminder of how many more may still be hidden under the rice fields.</p>
 <h2>2. Candi Ijo, Sleman: sunset with a view</h2>
 <p>Set high on Ijo hill, at about <strong>410 metres</strong>, Candi Ijo looks down over the whole Prambanan plain. Come in the late afternoon, find a step to sit on, and watch the sun go down behind the hills. It’s one of the most peaceful places in the whole region.</p>
 <h2>3. Candi Plaosan, Klaten: the couple’s temple</h2>
@@ -1357,6 +1359,412 @@ id=dict(
  sources=[('Soekmono (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Soekmono'),
           ('Apa Itu Candi? (BPCB Jambi)', 'https://kebudayaan.kemdikbud.go.id/bpcbjambi/apa-itu-candi/'),
           ('Kajian teori tentang candi, menurut Soekmono (Universitas Negeri Yogyakarta)', 'https://eprints.uny.ac.id/23898/4/4.BAB%20II.pdf')])),
+
+# ---------------------------------------------------------------- 21. Myths
+dict(slug='calon-arang-widow-of-girah', idslug='kisah-calon-arang', topic='myths', date='2027-01-01', kancil='wow',
+en=dict(
+ seo='Calon Arang: The Widow of Girah Who Fought King Airlangga',
+ title='Calon Arang, the scariest mother-in-law in Java',
+ dek='Nobody dared to marry her daughter, so she declared war on a kingdom. Then a son-in-law turned up, and he was very interested in her book.',
+ body="""
+<p>Every village has one house that people walk past a little faster. In <strong>Girah</strong>, in the days of King <strong>Airlangga</strong>, it belonged to a widow called <strong>Calon Arang</strong>. She had a book of powerful magic, a group of devoted pupils and a beautiful daughter. Only one of these was causing trouble, and it wasn’t the book.</p>
+<h2>A mother with a grievance</h2>
+<p>The daughter was called <strong>Ratna Manggali</strong>, and nobody had asked for her hand. Not one young man in Girah, and nobody from the capital either. Everyone knew why. Nobody said so to her mother’s face. They said it behind her back, which turned out to be just as dangerous.</p>
+<p>Calon Arang was hurt, and then she was furious. She took her book, went to the cemetery with her pupils and danced for the goddess <strong>Durga</strong>. She had one request: permission to make the whole kingdom ill. Durga agreed, on one condition. Not the centre. Leave the heart of the kingdom alone.</p>
+<p>So they danced again at midnight, one pupil to the south, one to the north, one to the east, one to the west, and Calon Arang in the middle. One danced like a tiger. Another hopped on one leg with their tongue out. It sounds almost funny, until the fever starts. The cemeteries filled up, and village after village stood empty.</p>
+<h2>Plan A: soldiers</h2>
+<p>Airlangga sent men to kill her in her sleep. They crept in, and one of them already had her by the hair when his hand grew heavy and began to shake. She woke up. Fire shot out of her eyes, her nose, her ears and her mouth. Two soldiers died on the spot. The others may still be running.</p>
+<h2>Plan B: a wedding</h2>
+<p>The king’s priests lit a sacred fire, asked for help and were given a name: <strong>Mpu Bharada</strong>, a holy man from Lemah Tulis. He looked at the problem and did something no general had thought of. He sent someone to propose.</p>
+<p>His pupil <strong>Bahula</strong> arrived in Girah with betel, silver, silk and jewels, and asked for Ratna Manggali’s hand. Calon Arang was delighted. And here’s the surprise: the young couple were happy. Bahula was a spy, but he seems to have been a rather nice one.</p>
+<p>After a while he wondered, as casually as he could, why his mother-in-law went out every night. His wife told him. And one evening, while her mother was at the cemetery, she gave him the book. (In many versions told today, Bahula steals it. In the old text, Manggali hands it over herself.) He took it straight to his teacher.</p>
+<aside class="ks"><b>Kancil says</b> A borrowed book that never came back, and a row between the in-laws. The magic is the least strange part of this story.</aside>
+<h2>A family argument</h2>
+<p>Bharada studied the book and set off for Girah, healing the sick and even waking a few of the dead on his way. When he stood in front of Calon Arang, she asked for something unexpected. She wanted to be cleansed of her sins. He said no. Too many people had died.</p>
+<p>So she showed him what she could do. She stared at a great banyan tree until it fell apart and burned. Bharada wasn’t impressed. She turned the fire on him, and nothing happened. He spoke, and she died where she stood. In the old text he still calls her <em>besan</em>, the word for your child’s mother-in-law or father-in-law. You can be fighting to the death and still have manners.</p>
+<p>Most versions stop here. The old text doesn’t. Bharada <strong>brings her back to life</strong>, because she died before she could be freed from her sins. He teaches her the way to heaven, and only then does she die again, this time in peace. It’s an unusual ending for a witch hunt. They save the witch.</p>
+<h2>How much of it is real?</h2>
+<ul>
+<li><strong>Airlangga</strong> certainly is. He ruled in East Java in the first half of the 11th century, and the bathing place of <strong>Belahan</strong> is traditionally linked to him.</li>
+<li><strong>Mpu Bharada</strong> was remembered for centuries. An inscription from 1289 says he divided Java into two kingdoms with water from his jar, to stop two princes fighting over the throne. A court poem from 1365 adds that he did it from the air, until he got caught in a tamarind tree and crossly cursed it to stay short for ever.</li>
+<li><strong>Calon Arang</strong> is harder to pin down. An inscription from Airlangga’s own time mentions a woman he defeated, as strong as a demoness, and some scholars have wondered about her. But it gives no name. The oldest dated manuscript of our story is from 1540, some five hundred years later.</li>
+</ul>
+<h2>Witch, or just a widow?</h2>
+<p>Try looking at it from her side of the fence. A woman lives alone, with a book, some pupils and no husband. People are afraid of her, they gossip, and her daughter pays for it.</p>
+<p>Modern writers have noticed. <strong>Pramoedya Ananta Toer</strong> retold the story in the 1950s. In 2000 the poet and philosopher <strong>Toeti Heraty</strong> turned it inside out, as the tale of a woman crushed by a world that men had arranged for themselves. And in Bali she’s still on stage: the <em>Calonarang</em> drama is performed at night, and nobody treats it as a joke.</p>
+<p>So was she evil, or only inconvenient? The text says evil. Then again, it was written by the side that won.</p>
+<p>Either way, the moral has aged well. Be careful what you whisper about other people’s children. You never know what their mother is reading.</p>
+""",
+ sources=[('The Calon Arang manuscript, text and Indonesian translation after Soewito Santoso (Budaya Bali)', 'https://cakepane.blogspot.com/2015/06/lontar-calonarang.html'),
+          ('Calonarang dalam Kebudayaan Bali (I Ketut Ardhana et al., Universitas Warmadewa, in Indonesian)', 'https://repository.warmadewa.ac.id/id/eprint/737/1/E-Book_Calonarang%20%20Dalam%20Kebudayaan%20Bali.pdf'),
+          ('The King’s Witch (Goenawan Mohamad, Manoa, 2000)', 'https://muse.jhu.edu/article/20504/summary'),
+          ('Calon Arang and the raising of the dead (Good News From Indonesia, in Indonesian)', 'https://www.goodnewsfromindonesia.id/2022/03/17/kisah-membangkitkan-mayat-dari-kematian-dalam-lontar-calon-arang'),
+          ('Wurare inscription, 1289 (Wikipedia)', 'https://en.wikipedia.org/wiki/Wurare_inscription')]),
+id=dict(
+ seo='Kisah Calon Arang: Janda dari Girah yang Melawan Airlangga',
+ title='Calon Arang, ibu mertua paling menakutkan di tanah Jawa',
+ dek='Putrinya tidak ada yang berani melamar, jadi satu kerajaan kena getahnya. Lalu datanglah seorang menantu yang terlalu tertarik pada kitabnya.',
+ body="""
+<p>Di setiap kampung ada saja satu rumah yang membuat orang mempercepat langkah. Di <strong>Girah</strong>, pada zaman Raja <strong>Airlangga</strong>, rumah itu milik seorang janda bernama <strong>Calon Arang</strong>. Ia punya kitab sakti, murid-murid yang setia, dan seorang putri yang cantik. Yang jadi pangkal masalah justru bukan kitabnya.</p>
+<h2>Kenapa belum ada yang melamar?</h2>
+<p>Putrinya bernama <strong>Ratna Manggali</strong>, dan tidak ada yang melamarnya. Satu pun tidak, baik dari Girah maupun dari ibu kota. Semua orang tahu sebabnya, tapi siapa yang berani bilang di depan ibunya? Jadi mereka membicarakannya di belakang, sambil berbisik. Dan namanya juga bisik-bisik, akhirnya sampai juga.</p>
+<p>Calon Arang sakit hati, lalu murka. Ia mengambil kitabnya, pergi ke kuburan bersama murid-muridnya, dan menari untuk <strong>Dewi Durga</strong>. Permintaannya satu: izin menyebar penyakit ke seluruh negeri. Durga mengabulkan, dengan syarat. Jangan sampai ke tengah. Pusat kerajaan tidak boleh disentuh.</p>
+<p>Tengah malam, mereka menari lagi. Satu murid di selatan, satu di utara, satu di timur, satu di barat, dan Calon Arang di tengah. Ada yang menari seperti harimau. Ada yang melompat-lompat dengan satu kaki sambil menjulurkan lidah. Kedengarannya hampir lucu, sampai orang-orang mulai demam. Kuburan penuh, dan desa demi desa ditinggalkan penghuninya.</p>
+<h2>Cara pertama: kirim tentara</h2>
+<p>Airlangga mengutus prajurit untuk membunuh Calon Arang selagi tidur. Mereka mengendap-endap masuk, dan rambutnya sudah sempat dicengkeram. Tiba-tiba tangan si prajurit terasa berat dan gemetar. Calon Arang terbangun. Api menyembur dari mata, hidung, telinga, dan mulutnya. Dua prajurit tewas di tempat. Yang lain mungkin masih berlari sampai sekarang.</p>
+<h2>Cara kedua: kirim lamaran</h2>
+<p>Para pendeta istana lalu mengadakan upacara api suci dan mendapat satu nama: <strong>Mpu Bharada</strong>, pendeta sakti dari Lemah Tulis. Mpu Bharada menimbang-nimbang sebentar, lalu melakukan hal yang tidak terpikir oleh satu pun panglima. Ia menyuruh orang melamar.</p>
+<p>Muridnya, <strong>Bahula</strong>, datang ke Girah membawa sirih, perak, selendang sutra, dan permata. Calon Arang senang bukan main. Yang tidak disangka-sangka, kedua pengantin ternyata benar-benar bahagia. Bahula memang mata-mata, tapi rupanya ia suami yang baik.</p>
+<p>Selang beberapa waktu, Bahula bertanya dengan nada sesantai mungkin: kenapa Ibu pergi setiap malam? Istrinya bercerita apa adanya. Suatu malam, waktu ibunya sedang di kuburan, Manggali bahkan menyerahkan kitab itu kepada suaminya. (Dalam banyak versi sekarang, Bahula yang mencurinya. Dalam naskah lama, Manggali sendiri yang memberikannya.) Kitab itu langsung dibawa kepada sang guru.</p>
+<aside class="ks"><b>Kata Kancil</b> Kitab dipinjam, tidak dikembalikan, lalu besan bertengkar. Bagian sihirnya malah yang paling masuk akal.</aside>
+<h2>Pertengkaran antarbesan</h2>
+<p>Setelah mempelajari kitab itu, Mpu Bharada berangkat ke Girah. Sepanjang jalan ia mengobati orang sakit, bahkan menghidupkan kembali beberapa orang yang sudah meninggal. Di hadapannya, Calon Arang meminta sesuatu yang mengejutkan: ia ingin diruwat, dibersihkan dari dosa-dosanya. Mpu Bharada menolak. Korbannya sudah terlalu banyak.</p>
+<p>Calon Arang pun memamerkan kesaktiannya. Ditatapnya sebatang beringin besar sampai hancur dan terbakar. Mpu Bharada biasa-biasa saja. Api itu lalu diarahkan kepadanya, dan tidak terjadi apa-apa. Ia berucap, dan Calon Arang mati dalam keadaan berdiri. Dalam naskah lamanya, Mpu Bharada tetap menyapanya “besan”. Boleh saja bertarung sampai mati, tapi sopan santun jalan terus.</p>
+<p>Kebanyakan versi berhenti di sini. Naskah lamanya tidak. Mpu Bharada <strong>menghidupkannya kembali</strong>, karena Calon Arang mati sebelum sempat diruwat. Ia diajari jalan menuju moksa, dan barulah setelah itu ia pergi untuk selamanya, kali ini dengan tenang. Jarang ada cerita pemburuan tukang sihir yang berakhir dengan si tukang sihir diselamatkan.</p>
+<h2>Mana yang sungguh terjadi?</h2>
+<ul>
+<li><strong>Airlangga</strong> jelas ada. Ia memerintah di Jawa Timur pada paruh pertama abad ke-11, dan petirtaan <strong>Belahan</strong> menurut tradisi dikaitkan dengannya.</li>
+<li><strong>Mpu Bharada</strong> dikenang sampai berabad-abad. Sebuah prasasti dari 1289 menyebut ia membelah Jawa menjadi dua kerajaan dengan air dari kendinya, supaya dua pangeran tidak berebut takhta. Kakawin dari 1365 menambahkan bahwa ia melakukannya sambil terbang, sampai tersangkut di pohon asam. Saking kesalnya, pohon itu dikutuk supaya pendek selamanya.</li>
+<li><strong>Calon Arang</strong> lebih sulit dipastikan. Prasasti dari masa Airlangga memang menyebut seorang perempuan sekuat raksasa yang dikalahkannya, dan sebagian ahli bertanya-tanya apakah itu dia. Tapi namanya tidak disebut. Naskah tertua yang bertanggal berasal dari 1540, sekitar lima ratus tahun kemudian.</li>
+</ul>
+<h2>Tukang sihir, atau cuma janda?</h2>
+<p>Sekarang coba lihat dari balik pagar rumahnya. Seorang perempuan hidup sendiri, punya kitab, punya murid, dan tidak punya suami. Orang-orang takut, lalu bergunjing, dan anaknya yang menanggung akibatnya.</p>
+<p>Para penulis zaman sekarang juga melihatnya. <strong>Pramoedya Ananta Toer</strong> menceritakannya kembali pada 1950-an. Pada tahun 2000, penyair dan filsuf <strong>Toeti Heraty</strong> membalik ceritanya: ini kisah perempuan yang dilindas dunia yang diatur oleh dan untuk laki-laki. Di Bali, Calon Arang masih naik panggung. Drama tari <em>Calonarang</em> dipentaskan malam-malam, dan tidak ada yang berani main-main dengannya.</p>
+<p>Jadi, ia jahat, atau hanya dianggap merepotkan? Kata naskahnya, jahat. Tapi jangan lupa, yang menulis naskah itu pihak yang menang.</p>
+<p>Apa pun jawabanmu, pesannya masih berlaku, terutama waktu Lebaran: jangan suka bertanya “kapan nikah?” kepada anak orang. Kamu tidak pernah tahu ibunya punya kitab apa.</p>
+""",
+ sources=[('Lontar Calonarang, teks dan terjemahan menurut Soewito Santoso (Budaya Bali)', 'https://cakepane.blogspot.com/2015/06/lontar-calonarang.html'),
+          ('Calonarang dalam Kebudayaan Bali (I Ketut Ardhana dkk., Universitas Warmadewa)', 'https://repository.warmadewa.ac.id/id/eprint/737/1/E-Book_Calonarang%20%20Dalam%20Kebudayaan%20Bali.pdf'),
+          ('Kisah Membangkitkan Mayat dari Kematian dalam Lontar Calon Arang (Good News From Indonesia)', 'https://www.goodnewsfromindonesia.id/2022/03/17/kisah-membangkitkan-mayat-dari-kematian-dalam-lontar-calon-arang'),
+          ('The King’s Witch (Goenawan Mohamad, Manoa, 2000, bahasa Inggris)', 'https://muse.jhu.edu/article/20504/summary'),
+          ('Wurare inscription, 1289 (Wikipedia, bahasa Inggris)', 'https://en.wikipedia.org/wiki/Wurare_inscription')])),
+
+# ---------------------------------------------------------------- 22. Daily life
+dict(slug='first-wayang-show', idslug='pertunjukan-wayang-tertua', topic='life', date='2027-01-01', kancil='point',
+en=dict(
+ seo='The Oldest Wayang Show: Galigi’s Performance in 904',
+ title='Live in Wukajana, one night only: a wayang show from the year 904',
+ dek='We know the date, the story, the name of the puppeteer and even the name of the clown. The only thing missing is a review.',
+ body="""
+<p>Imagine the poster. Singing! Dancing! Two epics told out loud! Comedy with <strong>Mukmuk</strong>! And at the top of the bill, <strong>Galigi</strong> and his wayang. Free for villagers. Gods especially welcome.</p>
+<p>There never was a poster, of course. There’s something better: an inscription, with the whole programme in it.</p>
+<h2>The line-up</h2>
+<p>On <strong>5 March 904</strong>, in the reign of King Balitung of Mataram, the villages of Wukajana, Tumpak and Wuru Telu were set aside to support a monastery at a place called Dalinan. A ceremony like that called for entertainment, and somebody carefully wrote down who did what:</p>
+<ul>
+<li><strong>Tangkil Hyang</strong> sang.</li>
+<li><strong>Nalu</strong> told the story of young Bima, and danced as Kicaka.</li>
+<li><strong>Jaluk</strong> recited the <em>Ramayana</em>.</li>
+<li><strong>Mukmuk</strong> acted and played the fool.</li>
+<li><strong>Galigi</strong> performed wayang “for the gods”, with a story about young Bima.</li>
+</ul>
+<p>It’s often called the oldest description of a wayang show. Slightly older inscriptions seem to mention puppeteers too, but this one gives us a performer, a story and a date. (Many books say 903 or 907. A recent edition of the text works it out as 5 March 904.)</p>
+<h2>The plot: never trust a dark room</h2>
+<p>What was the story? The text only says “Bima Kumara”. But scholars have a good idea which episode it was, because <strong>Kicaka</strong> gives it away. In the <em>Mahabharata</em> he’s a powerful general who won’t leave the beautiful <strong>Draupadi</strong> alone. At last she agrees to meet him, at night, in an unlit hall. Kicaka creeps in, reaches out in the dark and touches somebody’s arm.</p>
+<p>It’s a very large arm. It belongs to <strong>Bima</strong>, and Bima has been waiting for him.</p>
+<p>Kicaka doesn’t survive the evening. You can almost hear the village cheering.</p>
+<aside class="ks"><b>Kancil says</b> There’s a wayang about me too, you know. It’s called <em>wayang kancil</em>. I do all my own stunts.</aside>
+<h2>What did it look like?</h2>
+<p>Honest answer: we don’t know. The word <em>wayang</em> is usually linked to <em>bayang</em>, “shadow”. But the inscription doesn’t say whether Galigi used leather puppets, wooden ones or something else entirely.</p>
+<p>For leather we have to wait about a century. In the <em>Arjunawiwaha</em>, a poem from the court of King Airlangga, the poet <strong>Mpu Kanwa</strong> describes people who weep at a wayang show, although they know perfectly well that it’s only carved leather that somebody is moving and giving a voice. He uses them as an example of how easily we’re fooled by illusions.</p>
+<p>That was almost a thousand years ago. Since then we’ve learnt nothing, and some of us still cry at cartoons about fish.</p>
+<h2>How to book a puppeteer</h2>
+<p>Another inscription, from 939, names a puppeteer called <strong>Kapulungan</strong> and tells us what he was given: two small weights of precious metal and a piece of cloth. In 928 a man called Rahina was hired for the evening after <a href="/blog/ancient-javanese-curses/">a ceremony full of spectacular curses</a>.</p>
+<p>The best part is the verb. In 939, hiring Kapulungan was called <em>mananggap</em>. Ask someone in Java today what you do when you want a wayang show for a wedding, and they’ll say <em>nanggap wayang</em>. The prices have changed. The word hasn’t.</p>
+<h2>From the screen to the stone</h2>
+<p>Around the 13th and 14th centuries, something curious happens on temple walls in East Java. The figures turn flat. Their faces are in profile, their shoulders face you, and curls fill every empty space. At <strong>Candi Jago</strong> and <strong>Penataran</strong>, many people look at the reliefs and think of wayang at once. Jago even has round, funny servants, much like the <em>punakawan</em>, the clowns who still get the biggest laughs.</p>
+<p>So did the sculptors copy the puppets, or did the puppets learn from the stone? Nobody can say for certain. Take a look and decide for yourself: you can <a href="/reliefs/hanuman-penataran/">follow Hanuman across the wall of Penataran</a>, panel by panel, rather like a show.</p>
+<h2>Still running</h2>
+<p>In 2003 UNESCO declared wayang a masterpiece of the world’s heritage. Galigi’s profession is now more than 1,100 years old, and it still involves working nights.</p>
+<p>Somewhere in Java this week, a puppeteer will sit down in front of a white screen. The lamp goes on. Bima strides in, a villain gets what’s coming to him, and a clown makes a joke about the local mayor. Galigi would know exactly where he was. He’d only need someone to explain the microphone.</p>
+""",
+ sources=[('The Wukajana charter, Old Javanese text, no. 391 (DHARMA project)', 'https://dharmalekha.info/texts/INSIDENK00391'),
+          ('“Temples of Language” in Ancient Java (ANU Press)', 'https://press-files.anu.edu.au/downloads/press/p69411/html/ch15s06.html'),
+          ('Kesenian Wayang pada Masa Klasik di Jawa (Rita Istari, Berkala Arkeologi, 2003, in Indonesian)', 'https://ejournal.brin.go.id/berkalaarkeologi/article/download/4742/3505/13391'),
+          ('Wayang kulit in the Arjunawiwaha (Institut Seni Indonesia Denpasar, in Indonesian)', 'https://blog.isi-dps.ac.id/analisis-perkembangan-wayang-kulit-yang-tertera-dalam-kekawin-arjuna-wiwaha-sargah-v-bait-9/')]),
+id=dict(
+ seo='Pertunjukan Wayang Tertua: Ki Dalang Galigi Tahun 904',
+ title='Hanya semalam di Wukajana: pertunjukan wayang dari tahun 904',
+ dek='Tanggalnya tercatat, lakonnya tercatat, nama dalangnya tercatat, sampai nama pelawaknya pun tercatat. Yang tidak ada cuma ulasan penontonnya.',
+ body="""
+<p>Bayangkan spanduknya. Nyanyi! Tari! Pembacaan <em>Ramayana</em>! Lawak bersama <strong>Mukmuk</strong>! Dan sebagai puncak acara: pergelaran wayang oleh Ki Dalang <strong>Galigi</strong>. Gratis untuk warga. Para dewa dipersilakan duduk di depan.</p>
+<p>Spanduknya tentu tidak pernah ada. Yang ada malah lebih bagus: sebuah prasasti, lengkap dengan susunan acaranya.</p>
+<h2>Susunan acara</h2>
+<p>Pada <strong>5 Maret 904</strong>, di masa Raja Balitung dari Mataram, Desa Wukajana, Tumpak, dan Wuru Telu ditetapkan untuk menopang sebuah biara di Dalinan. Peresmian seperti itu tentu ada hiburannya, dan untungnya ada yang rajin mencatat siapa tampil sebagai apa:</p>
+<ul>
+<li><strong>Tangkil Hyang</strong> menyanyi.</li>
+<li><strong>Nalu</strong> menceritakan kisah Bima muda, lalu menari sebagai Kicaka.</li>
+<li><strong>Jaluk</strong> membawakan <em>Ramayana</em>.</li>
+<li><strong>Mukmuk</strong> berlakon dan melawak.</li>
+<li><strong>Galigi</strong> memainkan wayang “untuk hyang”, dengan lakon Bima muda.</li>
+</ul>
+<p>Catatan ini sering disebut sebagai gambaran pertunjukan wayang yang paling tua. Ada prasasti yang sedikit lebih tua dan tampaknya menyebut wayang juga, tapi yang satu ini memberi kita nama dalang, lakon, dan tanggal. (Banyak buku menulis tahun 903 atau 907. Edisi terbaru teksnya menghitung tanggalnya sebagai 5 Maret 904.)</p>
+<h2>Lakonnya: jangan asal masuk ruangan gelap</h2>
+<p>Ceritanya tentang apa? Prasastinya hanya menulis “Bima Kumara”. Tapi para ahli bisa menebak adegannya, karena ada nama <strong>Kicaka</strong>. Dalam <em>Mahabharata</em>, Kicaka adalah panglima sakti yang terus-menerus mengganggu <strong>Drupadi</strong>. Akhirnya Drupadi mau ditemui, malam-malam, di balai yang gelap gulita. Kicaka masuk, meraba-raba, lalu menyentuh lengan seseorang.</p>
+<p>Lengannya besar sekali. Itu lengan <strong>Bima</strong>, yang memang sudah menunggu dari tadi.</p>
+<p>Riwayat Kicaka tamat malam itu juga. Sorak-sorai orang sekampung rasanya masih terdengar sampai sekarang.</p>
+<aside class="ks"><b>Kata Kancil</b> Aku juga punya wayang sendiri, namanya <em>wayang kancil</em>. Honornya? Masih dibayar pakai mentimun.</aside>
+<h2>Bentuk wayangnya seperti apa?</h2>
+<p>Jujur saja, kita tidak tahu. Kata <em>wayang</em> biasa dihubungkan dengan <em>bayang</em>. Tapi prasastinya tidak menjelaskan apakah Galigi memakai wayang kulit, wayang kayu, atau sesuatu yang lain sama sekali.</p>
+<p>Kulit baru disebut kira-kira seabad kemudian. Dalam <em>Arjunawiwaha</em>, kakawin dari istana Raja Airlangga, <strong>Mpu Kanwa</strong> bercerita tentang orang yang menangis menonton wayang, padahal mereka tahu betul itu cuma kulit yang diukir, digerakkan, dan dibuat seolah-olah bicara. Baginya, itu contoh betapa mudahnya manusia terbuai bayangan.</p>
+<p>Itu hampir seribu tahun lalu. Sekarang kita sudah jauh lebih maju: menangisnya sambil menonton drama Korea.</p>
+<h2>Cara nanggap dalang</h2>
+<p>Prasasti lain, dari tahun 939, menyebut dalang bernama <strong>Kapulungan</strong> beserta imbalannya: sedikit logam mulia dan selembar kain. Tahun 928, dalang bernama Rahina diundang tampil setelah <a href="/id/blog/kutukan-prasasti-jawa-kuno/">upacara yang penuh kutukan mengerikan</a>.</p>
+<p>Yang paling menarik justru kata kerjanya. Dalam prasasti tahun 939 itu, mengundang Kapulungan disebut <em>mananggap</em>. Ya, sama dengan <em>nanggap wayang</em> yang masih kita pakai kalau ada hajatan. Tarifnya sudah berubah. Katanya belum.</p>
+<h2>Dari kelir ke batu</h2>
+<p>Sekitar abad ke-13 dan ke-14, ada yang berubah di dinding candi-candi Jawa Timur. Tokohnya menjadi pipih. Wajahnya menghadap ke samping, bahunya ke depan, dan setiap celah kosong diisi sulur. Di <strong>Candi Jago</strong> dan <strong>Penataran</strong>, banyak orang langsung teringat wayang begitu melihat reliefnya. Di Jago malah ada abdi-abdi bertubuh lucu yang mirip punakawan.</p>
+<p>Jadi, pemahatnya yang meniru wayang, atau wayangnya yang belajar dari batu? Belum ada yang bisa memastikan. Coba lihat sendiri: kamu bisa <a href="/id/relief/hanoman-candi-penataran/">mengikuti Hanoman di dinding Penataran</a>, panel demi panel, rasanya memang seperti menonton pergelaran.</p>
+<h2>Masih tayang</h2>
+<p>Pada 2003, UNESCO mengakui wayang sebagai mahakarya warisan dunia. Profesi Galigi kini sudah berumur lebih dari 1.100 tahun, dan jam kerjanya tetap sama: semalam suntuk.</p>
+<p>Minggu ini, di suatu tempat di Jawa, seorang dalang akan duduk bersila di depan kelir. Lampu dinyalakan. Bima melangkah masuk, penjahatnya kena batunya, lalu punakawan menyindir Pak Lurah yang duduk di baris depan. Kalau Galigi ada di sana, ia pasti langsung paham. Paling-paling ia cuma bertanya, kenapa suaranya bisa sekeras itu.</p>
+""",
+ sources=[('Prasasti Wukajana, teks Jawa Kuno, no. 391 (proyek DHARMA, bahasa Inggris)', 'https://dharmalekha.info/texts/INSIDENK00391'),
+          ('Kesenian Wayang pada Masa Klasik di Jawa (Rita Istari, Berkala Arkeologi, 2003)', 'https://ejournal.brin.go.id/berkalaarkeologi/article/download/4742/3505/13391'),
+          ('Wayang kulit dalam Kakawin Arjunawiwaha (Institut Seni Indonesia Denpasar)', 'https://blog.isi-dps.ac.id/analisis-perkembangan-wayang-kulit-yang-tertera-dalam-kekawin-arjuna-wiwaha-sargah-v-bait-9/'),
+          ('“Temples of Language” in Ancient Java (ANU Press, bahasa Inggris)', 'https://press-files.anu.edu.au/downloads/press/p69411/html/ch15s06.html')])),
+
+# ---------------------------------------------------------------- 23. Travel
+dict(slug='malang-temples-in-a-day', idslug='wisata-candi-malang-sehari', topic='travel', date='2027-01-01', kancil='point',
+en=dict(
+ seo='Malang Temples in a Day: Singosari, Jago, Kidal and More',
+ title='Malang in a day: five temples, two giants and a guided tour of hell',
+ dek='Most visitors sleep here for three hours and leave for Bromo in the dark. Stay one day longer and you get a whole lost kingdom.',
+ body="""
+<p>For many travellers, Malang is a bed. They arrive late, set an alarm for midnight and disappear in a jeep to watch the sun rise over Bromo. It’s a pity, because all around the city stand the temples of <strong>Singhasari</strong>, the kingdom that <a href="/blog/ken-arok-cursed-kris/">Ken Arok</a> founded in 1222 and his descendants lost again seventy years later.</p>
+<p>You can see five temples in one day: north in the morning, east after lunch, west if there’s any light left.</p>
+<h2>1. Candi Singosari: the temple nobody finished</h2>
+<p>Half an hour north of the centre, <strong>Candi Singosari</strong> was built in memory of <strong>Kertanegara</strong>, the last king of Singhasari, who was killed in 1292. Start by looking up. Near the top, the carving is crisp and complete. Now let your eyes travel down. The details fade out, and the big kala face above the entrance is smooth and simple, as if someone had only sketched it.</p>
+<p>Someone had. Builders stacked the blocks first and carved them afterwards, from the top down. Here they stopped halfway, and nobody knows why. It’s like seeing the pencil lines under a painting.</p>
+<p>The niches are nearly empty. In the early 19th century the best statues were shipped to the Netherlands. Four of them, <strong>Durga, Ganesha, Mahakala and Nandiswara</strong>, came home in August 2023 and now live in the National Museum in Jakarta. One old sage, Agastya, never left. He was too damaged to be worth the freight.</p>
+<p>Then walk about 200 metres down the road to meet the <strong>two giants</strong>: stone guardians some three and a half metres tall, dressed in snakes and skulls. One of them holds up two fingers. Nobody is sure what he means. Everybody does it back.</p>
+<h2>2. Candi Sumberawan: the quiet one</h2>
+<p>A little further up, at the edge of the trees, <strong>Candi Sumberawan</strong> is the only shrine in East Java built as a <strong>stupa</strong>. It has no stories on its walls and no stairs, and the top is missing. It was found in 1904 and repaired in 1937. What it does have is clear spring water, birds and a short walk from the car park. After two giants, that’s exactly right.</p>
+<h2>3. Lunch</h2>
+<p>You’re in Malang, so it’s <strong>bakso</strong>: meatballs, noodles, fried wontons and hot broth. This isn’t a temple, but it has worshippers.</p>
+<h2>4. Candi Jago: the tour of hell</h2>
+<p>East of the city, in Tumpang, <strong>Candi Jago</strong> was built in the late 13th century in memory of King <strong>Wisnuwardhana</strong>. The roof is gone, and what remains climbs in steps like a broad stone staircase, with strips of pictures wrapped around it. Read them like a comic.</p>
+<p>There are animal fables, there’s Krishna, there’s Arjuna. And there’s <strong>Kunjarakarna</strong>, a demon who wants to become a better person. He’s sent to see what happens to sinners, and in hell he finds the staff polishing a huge cauldron for a very important guest. Who’s it for? His best friend. He has never run home so fast in his life. You can <a href="/reliefs/kunjarakarna-jago/">follow him through the carvings</a> before you go.</p>
+<p>At the end of December 2026, part of the temple was being restored, so expect some scaffolding.</p>
+<h2>5. Candi Kidal: the good son</h2>
+<p>Also near Tumpang, <strong>Candi Kidal</strong> is the most elegant of the five: slim, tall and built for King <strong>Anusapati</strong>, who died in 1248. Look for the three large Garudas around the base. Begin on the south side and walk anticlockwise, and you’ll see him carry a family of snakes, then a pot of immortality and finally his own mother. We’ve told <a href="/blog/garuda-who-freed-his-mother/">the whole story here</a>, and you can <a href="/reliefs/garudeya-kidal/">tap through the carvings</a> on the way.</p>
+<aside class="ks"><b>Kancil says</b> Five temples in one day and not a single queue. The only one who’ll hurry you is your driver, and he can be calmed with meatballs.</aside>
+<h2>If there’s still light: Candi Badut</h2>
+<p>On the western edge of the city, among the houses, waits the oldest of them all. Candi Badut is usually dated to around <strong>760</strong>, so it was already about 500 years old when the others were built. It was found in 1921 and put back together in the 1920s.</p>
+<p>And yes, <em>badut</em> means “clown” in Indonesian. Some people trace the name to a nickname of the king, others to a tree. The temple keeps a straight face.</p>
+<h2>Before you go</h2>
+<ul>
+<li><strong>Hours:</strong> plan for about 8:00 to 16:00. Some sites open a little earlier or close later.</li>
+<li><strong>Tickets:</strong> a local guide from 28 December 2026 lists Singosari and Kidal as free or by donation, Sumberawan at about Rp 5,000–7,000 and Jago at Rp 10,000, or Rp 15,000 at weekends. Badut has been free too. Bring small notes, and sign the guest book.</li>
+<li><strong>Getting around:</strong> hire a car with a driver, or a scooter if you’re used to Javanese traffic. None of the temples is more than about 18 km from the centre, but they’re in different directions.</li>
+<li><strong>Manners:</strong> cover your shoulders and knees, and don’t climb on the carvings. If someone is praying, the photo can wait.</li>
+<li><strong>Only half a day?</strong> Do Jago and Kidal. They’re both in Tumpang, and they have the best stories.</li>
+</ul>
+<h2>And Bromo?</h2>
+<p>Go tomorrow. It isn’t going anywhere. Tonight, tell your fellow travellers about the demon and the cauldron, and watch them change their alarm.</p>
+""",
+ sources=[('Temples of the Singhasari kingdom: hours and tickets (Malang Terkini, 28 December 2026, in Indonesian)', 'https://www.malangterkini.id/2026/12/pilihan-wisata-candi-sejarah-kerajaan-singasari-terawat-bersih-kabupaten-malang.html'),
+          ('Candi Singosari and its unfinished carving (Amerta: Berkala Arkeologi 2, in Indonesian)', 'https://id.wikisource.org/wiki/Halaman:Amerta_-_Berkala_Arkeologi_2.pdf/23'),
+          ('The return of the Singosari statues (ANTARA, in Indonesian)', 'https://www.antaranews.com/mata-indonesia/6/pulangnya-para-pendamping-prajnaparamita'),
+          ('The giant guardians of Singosari (Good News From Indonesia, in Indonesian)', 'https://www.goodnewsfromindonesia.id/2023/05/10/arca-dwarapala-patung-raksasa-yang-menjaga-kedaton-singosarai'),
+          ('Candi Jago and its reliefs (photodharma.net)', 'https://photodharma.net/Indonesia/36-Candi-Jago/index.htm')]),
+id=dict(
+ seo='Wisata Candi Malang Sehari: Singosari, Jago, Kidal, Badut',
+ title='Keliling candi Malang sehari: lima candi, dua raksasa, dan tur ke neraka',
+ dek='Banyak orang ke Malang cuma numpang tidur sebelum ke Bromo. Tambah satu hari saja, dan kamu dapat bonus satu kerajaan.',
+ body="""
+<p>Bagi banyak pelancong, Malang itu tempat numpang tidur. Datang malam, pasang alarm tengah malam, lalu naik jip mengejar matahari terbit di Bromo. Sayang sekali. Padahal di sekeliling kota ini berdiri candi-candi <strong>Singhasari</strong>, kerajaan yang didirikan <a href="/id/blog/ken-arok-keris-mpu-gandring/">Ken Arok</a> pada 1222 dan runtuh di tangan keturunannya tujuh puluh tahun kemudian.</p>
+<p>Lima candi bisa kamu datangi dalam sehari: pagi ke utara, habis makan siang ke timur, dan kalau masih terang, ke barat.</p>
+<h2>1. Candi Singosari: candi yang tidak selesai</h2>
+<p>Sekitar setengah jam ke utara dari pusat kota, ada <strong>Candi Singosari</strong>, yang dibangun untuk mengenang <strong>Kertanegara</strong>, raja terakhir Singhasari yang terbunuh pada 1292. Mulailah dengan mendongak. Di dekat puncak, ukirannya halus dan lengkap. Lalu turunkan pandanganmu pelan-pelan. Makin ke bawah makin polos, dan wajah kala besar di atas pintunya licin sekali, seperti baru dibuat sketsanya.</p>
+<p>Memang begitu kenyataannya. Dulu batunya disusun dulu, baru diukir dari atas ke bawah. Di sini pekerjaannya berhenti di tengah jalan, dan tidak ada yang tahu kenapa. Jadi, proyek mangkrak itu sudah ada sejak zaman Singhasari.</p>
+<p>Relung-relungnya hampir semua kosong. Pada awal abad ke-19, arca-arca terbaiknya diangkut ke Belanda. Empat di antaranya, <strong>Durga, Ganesha, Mahakala, dan Nandiswara</strong>, pulang pada Agustus 2023 dan kini tinggal di Museum Nasional, Jakarta. Hanya Agastya yang tidak pernah pergi. Arcanya sudah terlalu rusak, jadi dianggap tidak sepadan dengan ongkos kirimnya.</p>
+<p>Setelah itu, jalanlah sekitar 200 meter untuk menemui <strong>dua raksasa</strong>: arca dwarapala setinggi kira-kira tiga setengah meter, berhias ular dan tengkorak. Salah satunya mengacungkan dua jari. Maksudnya apa, tidak ada yang yakin. Yang pasti, semua orang ikut bergaya dua jari di sebelahnya.</p>
+<h2>2. Candi Sumberawan: yang paling tenang</h2>
+<p>Naik sedikit lagi, di tepi pepohonan, ada <strong>Candi Sumberawan</strong>, satu-satunya candi di Jawa Timur yang berbentuk <strong>stupa</strong>. Tidak ada relief, tidak ada tangga, dan puncaknya sudah hilang. Candi ini ditemukan pada 1904 dan diperbaiki pada 1937. Sebagai gantinya ada mata air yang jernih, suara burung, dan jalan kaki singkat dari tempat parkir. Setelah bertemu dua raksasa, ini pas sekali.</p>
+<h2>3. Makan siang</h2>
+<p>Karena kamu di Malang, jawabannya <strong>bakso</strong>. Lengkap dengan gorengan dan kuahnya yang panas. Ini memang bukan candi, tapi jemaahnya banyak.</p>
+<h2>4. Candi Jago: tur ke neraka</h2>
+<p>Di sebelah timur kota, di Tumpang, berdiri <strong>Candi Jago</strong> dari akhir abad ke-13, yang dibangun untuk mengenang Raja <strong>Wisnuwardhana</strong>. Atapnya sudah tidak ada. Yang tersisa berundak-undak seperti tangga batu raksasa, dengan pita-pita gambar melingkarinya. Bacalah seperti komik.</p>
+<p>Ada dongeng binatang, ada Kresna, ada Arjuna. Ada juga <strong>Kunjarakarna</strong>, raksasa yang ingin menjadi orang baik. Ia disuruh melihat sendiri nasib para pendosa, dan di neraka ia mendapati para petugas sedang menggosok sebuah kuali besar untuk menyambut tamu penting. Tamunya siapa? Ternyata sahabatnya sendiri. Belum pernah ada raksasa yang lari pulang secepat itu. Sebelum berangkat, kamu bisa <a href="/id/relief/kunjarakarna-candi-jago/">mengikuti perjalanannya lewat reliefnya</a>.</p>
+<p>Pada akhir Desember 2026 sebagian candinya sedang dipugar, jadi jangan heran kalau ada perancah.</p>
+<h2>5. Candi Kidal: anak yang berbakti</h2>
+<p>Masih di daerah Tumpang, <strong>Candi Kidal</strong> adalah yang paling anggun dari kelimanya: ramping, tinggi, dan dibangun untuk Raja <strong>Anusapati</strong> yang wafat pada 1248. Cari tiga Garuda besar di kaki candinya. Mulailah dari sisi selatan dan berjalanlah berlawanan arah jarum jam. Kamu akan melihatnya menggendong para ular, lalu kendi amerta, dan akhirnya ibunya sendiri. <a href="/id/blog/kisah-garudeya-candi-kidal/">Kisah lengkapnya ada di sini</a>, dan <a href="/id/relief/garudeya-candi-kidal/">reliefnya bisa kamu jelajahi</a> selama di perjalanan.</p>
+<aside class="ks"><b>Kata Kancil</b> Lima candi dalam sehari, tanpa antre sama sekali. Antrean terpanjangnya ada di warung bakso.</aside>
+<h2>Kalau masih terang: Candi Badut</h2>
+<p>Di pinggir barat kota, di antara rumah-rumah warga, menunggu yang paling tua. Candi Badut biasanya diperkirakan dari sekitar tahun <strong>760</strong>. Artinya, waktu candi-candi yang lain dibangun, umurnya sudah kira-kira 500 tahun. Reruntuhannya ditemukan pada 1921 dan disusun kembali pada 1920-an.</p>
+<p>Kenapa namanya Badut? Ada yang menghubungkannya dengan nama julukan sang raja, ada pula yang bilang dari nama pohon. Yang jelas, candinya sendiri serius.</p>
+<h2>Sebelum berangkat</h2>
+<ul>
+<li><strong>Jam buka:</strong> amannya pukul 08.00 sampai 16.00. Ada yang buka lebih pagi atau tutup lebih sore.</li>
+<li><strong>Tiket:</strong> panduan setempat tertanggal 28 Desember 2026 menulis Singosari dan Kidal gratis atau seikhlasnya, Sumberawan sekitar Rp5.000–7.000, dan Jago Rp10.000, atau Rp15.000 di akhir pekan. Candi Badut juga gratis. Siapkan uang kecil, dan jangan lupa mengisi buku tamu.</li>
+<li><strong>Transportasi:</strong> paling enak bawa motor atau mobil sendiri, atau sewa mobil dengan sopirnya. Jaraknya tidak ada yang lebih dari kira-kira 18 km dari pusat kota, hanya saja arahnya berlainan.</li>
+<li><strong>Sopan santun:</strong> berpakaianlah yang pantas dan jangan memanjat relief. Kalau ada yang sedang berdoa, fotonya nanti saja.</li>
+<li><strong>Cuma punya setengah hari?</strong> Pilih Jago dan Kidal. Dua-duanya di daerah Tumpang, dan ceritanya paling seru.</li>
+</ul>
+<h2>Lalu Bromo?</h2>
+<p>Besok saja. Gunungnya tidak ke mana-mana. Malam ini, ceritakan dulu soal raksasa dan kuali itu kepada teman sekamarmu, lalu lihat siapa yang mengganti alarmnya.</p>
+""",
+ sources=[('Pilihan Wisata Candi Sejarah Kerajaan Singasari: jam buka dan tiket (Malang Terkini, 28 Desember 2026)', 'https://www.malangterkini.id/2026/12/pilihan-wisata-candi-sejarah-kerajaan-singasari-terawat-bersih-kabupaten-malang.html'),
+          ('Candi Singosari dan hiasannya yang belum selesai (Amerta: Berkala Arkeologi 2)', 'https://id.wikisource.org/wiki/Halaman:Amerta_-_Berkala_Arkeologi_2.pdf/23'),
+          ('Pulangnya Para Pendamping Prajnaparamita (ANTARA)', 'https://www.antaranews.com/mata-indonesia/6/pulangnya-para-pendamping-prajnaparamita'),
+          ('Arca Dwarapala, Patung Raksasa yang Menjaga Kedaton Singosari (Good News From Indonesia)', 'https://www.goodnewsfromindonesia.id/2023/05/10/arca-dwarapala-patung-raksasa-yang-menjaga-kedaton-singosarai'),
+          ('Candi Jago dan relief-reliefnya (photodharma.net, bahasa Inggris)', 'https://photodharma.net/Indonesia/36-Candi-Jago/index.htm')])),
+
+# ---------------------------------------------------------------- 24. Big questions
+dict(slug='how-to-lose-a-kingdom-sriwijaya', idslug='sriwijaya-kerajaan-yang-terlupakan', topic='questions', date='2027-01-01', kancil='curious',
+en=dict(
+ seo='Sriwijaya: How the World Forgot a Kingdom and Found It Again',
+ title='How do you lose a whole kingdom? The strange case of Sriwijaya',
+ dek='It ruled one of the busiest sea routes in the world. Then it vanished so completely that an expert mistook it for a person.',
+ body="""
+<p>You can lose your keys. You can lose an umbrella, or one sock. But losing a kingdom that sat on one of the busiest sea routes on Earth takes real talent. And yet, a little over a century ago, if you’d asked a historian about <strong>Sriwijaya</strong>, you’d have been met with a polite silence.</p>
+<h2>Once, everybody knew it</h2>
+<p>In <strong>671</strong> the Chinese monk <strong>Yijing</strong> was on his way to India, and he broke his journey for about six months in a harbour city on Sumatra. More than a thousand Buddhist monks were studying there, he wrote, as seriously as any in India.</p>
+<p>He wasn’t the only one who noticed. China kept notes on the kingdom’s ambassadors. In the 9th century a ruler from Sumatra had a monastery built at Nalanda, in India. And in 1025 the Chola king sent a fleet from southern India to attack it, which is a kind of compliment too. You don’t cross an ocean to rob somebody unimportant.</p>
+<h2>Then, silence</h2>
+<p>After the 11th century the name drops out of the inscriptions, and slowly out of memory too. Malay tradition kept a special place for a sacred hill near Palembang, <strong>Bukit Siguntang</strong>. But the name of the kingdom was gone. No statue in a square, no proverb, not even a rude song.</p>
+<h2>His Majesty, King Mistake</h2>
+<p>In 1892 an old inscription turned up at <strong>Kota Kapur</strong>, on the island of Bangka. It was from the year 686, and it contained the word <em>Sriwijaya</em>. In 1913 the great Dutch scholar <strong>Hendrik Kern</strong> published a translation. <em>Sri</em> is a title of respect, so he took it for a king: His Majesty Wijaya.</p>
+<p>Five years later a Frenchman in his early thirties, <strong>George Coedès</strong>, read the same lines and frowned. The name comes up three times, and never with a royal title. What sort of king forgets to mention that he’s a king? And in one sentence, the speaker would have to call himself both “I” and “he”.</p>
+<p>So Coedès put the stone next to other evidence: an inscription from 775 in what is now southern Thailand, records from southern India and the Chinese name that Yijing had used. Everything clicked. Sriwijaya wasn’t a man. It was a <strong>country</strong>, and its heart must have been at <strong>Palembang</strong>.</p>
+<p>It took him thirty-six pages. Few articles can claim to have put a kingdom back on the map.</p>
+<aside class="ks"><b>Kancil says</b> Imagine ruling the seas for centuries and being remembered as “some man called Wijaya”. This is why I put my face on everything.</aside>
+<h2>The lucky stone</h2>
+<p>Two years after that, in November 1920, a Dutch official was shown a stone at <strong>Kedukan Bukit</strong>, beside a river in Palembang. The story goes that local people already had a use for it. Before a boat race, they tied their boat to the stone, because it brought good luck.</p>
+<p>They’d been mooring to the oldest dated text we have from Sriwijaya. It’s from <strong>682</strong>, and it tells how a ruler set out by boat with an army of twenty thousand, and succeeded. So perhaps they were right about the stone and the boats.</p>
+<h2>Found! And then lost again</h2>
+<p>Case closed? Not quite. In 1973 a team of American and Indonesian archaeologists dug at Palembang to look for the ancient city. They found nothing old enough. One of them, Bennet Bronson, gave his report a wonderful title: <em>A Lost Kingdom Mislaid</em>.</p>
+<p>The trouble was the crockery. Pieces of Chinese pottery had been wrongly identified. When Indonesian and French archaeologists dug again between <strong>1989 and 1996</strong>, they found traces of a busy settlement going back to the 7th century. The kingdom had been exactly where Coedès had put it, under everybody’s feet.</p>
+<h2>Why was it so hard to find?</h2>
+<ul>
+<li><strong>It was made of wood.</strong> Harbour cities like this one were mostly timber and were often rebuilt. Borobudur leaves you a mountain of stone. Palembang left you some holes where the posts had been.</li>
+<li><strong>It never stopped being a city.</strong> Palembang is still there, with roads, markets and more than a million people on top of the evidence. You can’t dig up someone’s kitchen because you have a feeling.</li>
+<li><strong>It may not have been the kind of kingdom we were looking for.</strong> Its inscriptions talk about a <em>kadatuan</em>, the seat of a ruler. Many scholars now picture a web of harbours held together by alliances, rather than a country with a line around it. It’s hard to dig up a web.</li>
+</ul>
+<h2>What we still don’t know</h2>
+<p>Quite a lot. In about 350 years, only around nine rulers have left us a personal name. Nobody can say who the last one was. Scholars still argue about whether the centre moved to Jambi at some point. When we made our free poster, <a href="/downloads/#posters">The Kings of Sriwijaya</a>, we left the gaps as gaps. They’re part of the story.</p>
+<p>So perhaps kingdoms don’t really vanish. They wait: under a city, in a box of misread pottery, beside a river where the racing boats tie up. Until one day somebody reads an old sentence again and thinks, hang on. That’s not a person.</p>
+""",
+ sources=[('George Cœdès and Śrīvijaya: From Epigraphy to Archeology (Pierre-Yves Manguin, Journal of the Siam Society, 2025)', 'https://cdn.angkordatabase.asia/libs/docs/manguin-jp-srivijaya-coedes-jss113-2025.pdf'),
+          ('Le Royaume de Çrīvijaya (George Coedès, 1918, in French)', 'https://fr.wikisource.org/wiki/Le_Royaume_de_%C3%87r%C4%ABvijaya'),
+          ('Śrīwijaya: A Centre of Learning? (ANU Press)', 'https://press-files.anu.edu.au/downloads/press/p69411/mobile/ch15s05.html'),
+          ('Palembang as Srivijaya (Bennet Bronson and Jan Wisseman, Asian Perspectives, 1976)', 'https://core.ac.uk/download/5107265.pdf'),
+          ('Kedukan Bukit inscription (Wikipedia)', 'https://en.wikipedia.org/wiki/Kedukan_Bukit_inscription'),
+          ('The boat-race story (Rizacky, in Indonesian and English)', 'https://rizacky-wisatabahari.blogspot.com/2009/06/kedukan-bukit-inscription.html')]),
+id=dict(
+ seo='Sriwijaya: Kerajaan yang Terlupakan dan Ditemukan Kembali',
+ title='Bagaimana caranya satu kerajaan bisa hilang? Kisah aneh Sriwijaya',
+ dek='Dulu menguasai salah satu jalur laut tersibuk di dunia. Lalu lenyap sampai-sampai seorang ahli mengira Sriwijaya itu nama orang.',
+ body="""
+<p>Kehilangan kunci itu biasa. Kehilangan payung juga biasa, apalagi kalau dipinjam teman. Tapi kehilangan satu kerajaan yang duduk di salah satu jalur laut tersibuk di dunia? Itu butuh bakat khusus. Padahal kira-kira seabad yang lalu, kalau kamu bertanya kepada ahli sejarah tentang <strong>Sriwijaya</strong>, ia akan balik bertanya, “Siapa?”</p>
+<h2>Dulu semua orang tahu</h2>
+<p>Tahun <strong>671</strong>, biksu Tionghoa bernama <strong>Yijing</strong> sedang dalam perjalanan ke India. Ia singgah sekitar enam bulan di sebuah kota pelabuhan di Sumatra. Katanya, di sana ada lebih dari seribu biksu yang belajar dengan tekun, tidak kalah dengan di India.</p>
+<p>Bukan cuma Yijing yang memperhatikan. Istana Tiongkok mencatat kedatangan utusannya. Pada abad ke-9, seorang raja dari Sumatra membangun biara di Nalanda, India. Lalu pada 1025, raja Chola dari India selatan mengirim armada untuk menyerangnya. Itu pun semacam pujian. Mana ada orang menyeberangi samudra demi merampok tetangga yang miskin.</p>
+<h2>Lalu sunyi</h2>
+<p>Setelah abad ke-11, namanya menghilang dari prasasti, lalu pelan-pelan dari ingatan. Tradisi Melayu masih menyimpan tempat istimewa untuk sebuah bukit keramat di Palembang, <strong>Bukit Siguntang</strong>. Tapi nama kerajaannya sendiri sudah tidak ada yang menyebut. Tidak ada pepatahnya, tidak ada pantunnya.</p>
+<h2>Yang Mulia Raja Salah Paham</h2>
+<p>Pada 1892, sebuah prasasti ditemukan di <strong>Kota Kapur</strong>, Pulau Bangka. Tahunnya 686, dan di dalamnya ada kata <em>Sriwijaya</em>. Pada 1913, ahli besar dari Belanda, <strong>Hendrik Kern</strong>, menerbitkan terjemahannya. Karena <em>Sri</em> adalah gelar kehormatan, ia mengira itu nama raja: Yang Mulia Wijaya.</p>
+<p>Lima tahun kemudian, seorang Prancis berusia awal tiga puluhan, <strong>George Coedès</strong>, membaca baris yang sama dan mengernyit. Nama itu muncul tiga kali, dan tidak sekali pun disertai gelar raja. Raja macam apa yang lupa menyebut dirinya raja? Lagi pula, dalam satu kalimat, si pembicara jadinya menyebut dirinya “aku” sekaligus “dia”.</p>
+<p>Coedès lalu menjajarkannya dengan bukti lain: prasasti tahun 775 dari daerah yang sekarang Thailand selatan, catatan dari India selatan, dan nama dalam bahasa Tionghoa yang dipakai Yijing. Semuanya cocok. Sriwijaya bukan orang. Sriwijaya itu <strong>negeri</strong>, dan pusatnya pasti di <strong>Palembang</strong>.</p>
+<p>Panjang tulisannya tiga puluh enam halaman. Skripsi saja biasanya lebih tebal, tapi jarang ada yang berhasil mengembalikan satu kerajaan ke peta.</p>
+<aside class="ks"><b>Kata Kancil</b> Berabad-abad menguasai lautan, ujung-ujungnya dikira Pak Wijaya. Makanya wajahku kupasang di mana-mana.</aside>
+<h2>Batu pembawa menang</h2>
+<p>Dua tahun setelah itu, pada November 1920, seorang pejabat Belanda diperlihatkan sebuah batu di <strong>Kedukan Bukit</strong>, di tepi sungai di Palembang. Konon warga sudah lama punya kegunaan untuk batu itu. Sebelum lomba perahu bidar, perahunya ditambatkan dulu di sana supaya menang.</p>
+<p>Ternyata yang mereka pakai untuk menambatkan perahu adalah tulisan bertanggal paling tua dari Sriwijaya. Isinya, dari tahun <strong>682</strong>, tentang seorang penguasa yang berangkat naik perahu bersama dua puluh ribu tentara, dan berhasil. Jadi, soal batu itu cocok untuk urusan perahu, warga tidak salah-salah amat.</p>
+<h2>Ketemu! Lalu hilang lagi</h2>
+<p>Selesai? Belum. Pada 1973, tim arkeolog Amerika dan Indonesia menggali di Palembang untuk mencari kota kunonya. Mereka tidak menemukan apa pun yang cukup tua. Salah satunya, Bennet Bronson, memberi laporannya judul yang jenaka: <em>A Lost Kingdom Mislaid</em>, kira-kira “Kerajaan Hilang yang Lupa Ditaruh di Mana”.</p>
+<p>Gara-garanya keramik. Sebagian pecahan keramik Tiongkok salah dikenali. Ketika arkeolog Indonesia dan Prancis menggali lagi pada <strong>1989 sampai 1996</strong>, mereka menemukan jejak permukiman padat dari abad ke-7. Kerajaannya ada persis di tempat yang ditunjuk Coedès. Selama ini diinjak-injak saja.</p>
+<h2>Kenapa begitu susah dicari?</h2>
+<ul>
+<li><strong>Bahannya kayu.</strong> Kota pelabuhan seperti ini kebanyakan dibangun dari kayu dan sering dibangun ulang. Borobudur meninggalkan segunung batu. Palembang meninggalkan lubang-lubang bekas tiang.</li>
+<li><strong>Kotanya tidak pernah bubar.</strong> Palembang masih ada sampai sekarang, lengkap dengan jalan, pasar, dan lebih dari sejuta penduduk di atas barang buktinya. Masa mau membongkar dapur orang cuma karena firasat?</li>
+<li><strong>Mungkin bentuk kerajaannya tidak seperti yang kita bayangkan.</strong> Prasastinya menyebut <em>kadatuan</em>, tempat kedudukan sang penguasa. Banyak ahli sekarang membayangkan jaringan pelabuhan yang diikat persekutuan, bukan negeri dengan garis batas yang rapi. Menggali kota itu sulit. Menggali jaringan lebih sulit lagi.</li>
+</ul>
+<h2>Yang belum kita ketahui</h2>
+<p>Masih banyak. Dari sekitar 350 tahun, hanya kira-kira sembilan raja yang namanya sampai kepada kita. Siapa raja terakhirnya, tidak ada yang tahu. Apakah pusatnya pernah pindah ke Jambi juga masih diperdebatkan. Waktu membuat poster gratis <a href="/id/downloads/#posters">Raja-Raja Sriwijaya</a>, bagian yang kosong sengaja kami biarkan kosong. Itu juga bagian dari ceritanya.</p>
+<p>Jadi, mungkin kerajaan tidak pernah benar-benar hilang. Ia cuma menunggu: di bawah kota, di dalam kotak pecahan keramik yang salah label, atau di tepi sungai tempat perahu lomba ditambatkan. Sampai suatu hari ada yang membaca ulang sebuah kalimat lama, lalu berpikir: tunggu dulu. Ini bukan nama orang.</p>
+""",
+ sources=[('George Cœdès and Śrīvijaya: From Epigraphy to Archeology (Pierre-Yves Manguin, Journal of the Siam Society, 2025, bahasa Inggris)', 'https://cdn.angkordatabase.asia/libs/docs/manguin-jp-srivijaya-coedes-jss113-2025.pdf'),
+          ('100 Tahun Penemuan Sriwijaya (Tirto)', 'https://tirto.id/100-tahun-penemuan-sriwijaya-cAmQ'),
+          ('Kadatuan Sriwijaya: Perjalanan Suci (Pusat Penelitian Arkeologi Nasional)', 'https://static.buku.kemdikbud.go.id/content/pdf/bukunonteks/arkenas/Kadatuan%20Sriwijaya%20Perjalanan%20Suci.pdf'),
+          ('Le Royaume de Çrīvijaya (George Coedès, 1918, bahasa Prancis)', 'https://fr.wikisource.org/wiki/Le_Royaume_de_%C3%87r%C4%ABvijaya'),
+          ('Palembang as Srivijaya (Bennet Bronson dan Jan Wisseman, Asian Perspectives, 1976, bahasa Inggris)', 'https://core.ac.uk/download/5107265.pdf'),
+          ('Cerita batu dan lomba perahu bidar (Rizacky)', 'https://rizacky-wisatabahari.blogspot.com/2009/06/kedukan-bukit-inscription.html')])),
+
+# ---------------------------------------------------------------- 25. Behind the scenes
+dict(slug='woodcutter-or-farmer-temple-reliefs', idslug='kapak-atau-cangkul-membaca-relief', topic='behind', date='2027-01-01', kancil='hello',
+en=dict(
+ seo='How We Read a Temple Wall: Making the Relief Stories',
+ title='Woodcutter or farmer? What happens when you try to explain a temple wall',
+ dek='Nine walls, 51 scenes, 256 little numbers to tap, and one word we couldn’t have managed without.',
+ body="""
+<p>On a rock wall in Bali, a man has been walking to work for about 600 years. There’s a long-handled tool over his shoulder. Is it for chopping wood? Then he’s a woodcutter, off to the forest. Is it for digging? Then he’s a farmer, off to the rice fields. You can stare at that stone for an embarrassingly long time.</p>
+<p>Welcome to the making of <a href="/reliefs/">Reading temple reliefs</a>, the part of the atlas where you tap a number on a photo and find out who’s who. There are nine stories so far, with 51 scenes and 256 numbers. This is what happens before you get to tap anything.</p>
+<h2>First, catch your photo</h2>
+<p>Most of the photos are by <strong>Anandajoti Bhikkhu</strong>, a Buddhist monk who has photographed temples all over Asia and lets people share his pictures, as long as they credit him. At <strong>Penataran</strong> he worked his way along the <em>Ramayana</em> wall and numbered 74 photos of it. We needed six.</p>
+<p>So you ask: which moments can this story not do without? The secret meeting, yes. The wrecked garden, yes. The monkey with his tail on fire was never in any danger of being cut.</p>
+<p><strong>Candi Kidal</strong> gave us the opposite problem. It has three great Garudas, and we had two of them. You can’t tell a story in three parts with two parts. The missing one turned up in the archive of a research centre in Thailand, under a licence that says, in short: show it, credit us and don’t change a thing. So that photo is exactly as they made it. If it looks a little different from its neighbours, that’s why.</p>
+<h2>Which way are we walking?</h2>
+<p>A temple wall has no page numbers. At <strong>Prambanan</strong> you follow the story clockwise, with the temple on your right. At Penataran and Kidal you go the other way, with the temple on your left. Get it wrong at Penataran, and Hanuman’s tail is on fire before anybody has caught him.</p>
+<h2>Who’s who in stone</h2>
+<p>Nobody carved names under the figures, so you look for clues:</p>
+<ul>
+<li><strong>Bulging eyes, wild hair, large belly:</strong> a demon.</li>
+<li><strong>A tall crown:</strong> somebody important, and probably somebody who knows it.</li>
+<li><strong>A parasol:</strong> royalty is nearby.</li>
+<li><strong>A tail:</strong> very helpful in a story about a monkey.</li>
+</ul>
+<p>Then the weather joins in. In the first scene at Penataran, Hanuman’s face has worn away completely. We know him by his hairstyle, by the way he kneels and by something long behind his back. Almost seven hundred years of rain can take your nose, but not your posture.</p>
+<h2>The most useful word we have</h2>
+<p>That word is <strong>“probably”</strong>. In Indonesian it’s <em>kemungkinan</em>. If we can see it, we say it. If we think we can see it, we say “probably”. And if nobody knows, we put a question mark and ask you.</p>
+<p>It may sound like a lack of confidence. We think it’s the reverse. “Probably” tells you where the stone stops and our guess begins, so you can look and disagree.</p>
+<aside class="ks"><b>Kancil says</b> I never say “probably”. I say “definitely”, very loudly, and then I run. It has worked on several crocodiles.</aside>
+<h2>The rider who was innocent</h2>
+<p>And sometimes we’re just wrong. Our article about <a href="/blog/ancient-bali-in-a-day/">ancient Bali</a> first said that a horseman on the wall of <strong>Yeh Pulu</strong> was attacking a boar. Then we took a proper look. He isn’t. He’s riding past. It’s another man who stands face to face with the animal, and that may not be a boar at all: some people see a tiger. The boars come later, hanging from a pole, and two other men are doing the carrying.</p>
+<p>We corrected the article. The rider has been cleared of all charges.</p>
+<h2>So, woodcutter or farmer?</h2>
+<p>We still don’t know. Some researchers say one, some say the other, and we’ve written both on the page. That’s the nice thing about a wall without captions. It was carved by someone who thought the meaning was obvious, and 600 years later the conversation is still going.</p>
+<p>The newest three are <a href="/reliefs/kunjarakarna-jago/">a demon’s tour of hell at Candi Jago</a>, <a href="/reliefs/karmawibhangga-borobudur/">the hidden foot of Borobudur</a> and <a href="/reliefs/sudamala-sukuh/">a cursed goddess at Candi Sukuh</a>. Which wall should we do next? Tell us in the comments. And if you happen to be a farmer, please <a href="/reliefs/yeh-pulu-everyday-life/">have a look at scene two</a>. We’d value a professional opinion.</p>
+""",
+ sources=[('Indonesian temples, photographed by Anandajoti Bhikkhu (photodharma.net)', 'https://photodharma.net/Indonesia/54-Yeh-Pulu/index.htm'),
+          ('Garuda and the serpents, Candi Kidal (Princess Maha Chakri Sirindhorn Anthropology Centre)', 'https://seaarts.sac.or.th/artwork/816?lang=en'),
+          ('Exploring Yeh Pulu Relief (I Wayan Adnyana et al., Mudra, 2017)', 'https://media.neliti.com/media/publications/195190-EN-exploring-yeh-pulu-relief-an-iconography.pdf')]),
+id=dict(
+ seo='Cara Membaca Relief Candi: Di Balik Halaman Relief Kami',
+ title='Kapak atau cangkul? Repotnya menjelaskan dinding candi',
+ dek='Sembilan dinding, 51 adegan, 256 angka kecil untuk disentuh, dan satu kata yang menyelamatkan kami semua.',
+ body="""
+<p>Di sebuah dinding batu di Bali, ada seorang laki-laki yang sudah sekitar 600 tahun berangkat kerja. Ia memanggul sesuatu di bahunya. Kapak? Berarti ia mau ke hutan. Cangkul? Berarti ia mau ke sawah. Kamu bisa memandangi batu itu lama sekali tanpa menemukan jawabannya.</p>
+<p>Selamat datang di dapur halaman <a href="/id/relief/">relief candi</a>, bagian atlas tempat kamu menyentuh angka di foto lalu berkenalan dengan tokohnya. Sejauh ini ada sembilan cerita, 51 adegan, dan 256 angka. Beginilah kesibukan di baliknya.</p>
+<h2>Pertama-tama, cari fotonya</h2>
+<p>Sebagian besar fotonya karya <strong>Anandajoti Bhikkhu</strong>, seorang biksu yang memotret candi dan kuil di berbagai penjuru Asia. Siapa pun boleh membagikan fotonya, asalkan namanya dicantumkan. Di <strong>Penataran</strong>, ia menyusuri dinding <em>Ramayana</em> dan menomori 74 foto. Yang kami butuhkan cuma enam.</p>
+<p>Jadi pertanyaannya: adegan mana yang tidak boleh hilang? Pertemuan rahasia, wajib. Taman yang diobrak-abrik, wajib. Monyet dengan ekor terbakar? Itu tidak perlu dirapatkan.</p>
+<p>Di <strong>Candi Kidal</strong> masalahnya terbalik. Garudanya ada tiga, fotonya cuma ada dua. Cerita tiga babak tidak bisa jalan dengan dua babak. Yang satu lagi akhirnya ditemukan di arsip sebuah pusat penelitian di Thailand, dengan syarat yang kira-kira berbunyi: silakan tampilkan, cantumkan nama kami, jangan diubah sedikit pun. Jadi foto itu kami pasang apa adanya. Kalau tampak agak lain dari yang di sebelahnya, itulah sebabnya.</p>
+<h2>Jalannya ke arah mana?</h2>
+<p>Dinding candi tidak punya nomor halaman. Di <strong>Prambanan</strong>, ceritanya diikuti searah jarum jam, dengan candi di sebelah kananmu. Di Penataran dan Kidal sebaliknya, candinya di sebelah kiri. Kalau salah arah di Penataran, ekor Hanoman sudah terbakar padahal ia belum tertangkap.</p>
+<h2>Siapa ini, siapa itu</h2>
+<p>Tidak ada nama yang dipahat di bawah tokohnya. Jadi kami mencari petunjuk:</p>
+<ul>
+<li><strong>Mata melotot, rambut acak-acakan, perut besar:</strong> raksasa.</li>
+<li><strong>Mahkota tinggi:</strong> orang penting, dan kemungkinan besar ia juga merasa begitu.</li>
+<li><strong>Payung:</strong> ada bangsawan di dekat situ.</li>
+<li><strong>Ekor:</strong> sangat membantu kalau ceritanya tentang monyet.</li>
+</ul>
+<p>Lalu cuaca ikut campur. Di adegan pertama Penataran, wajah Hanoman sudah aus sama sekali. Ia dikenali dari tatanan rambutnya, dari caranya bersimpuh, dan dari sesuatu yang panjang di balik punggungnya. Ratusan tahun kehujanan, hidungnya boleh hilang, tapi sopan santunnya masih kelihatan.</p>
+<h2>Kata yang paling berjasa</h2>
+<p>Kata itu adalah <strong>“kemungkinan”</strong>. Kalau terlihat jelas, kami tulis apa adanya. Kalau kami rasa begitu, kami tulis “kemungkinan”. Kalau memang tidak ada yang tahu, kami beri tanda tanya, lalu kami serahkan kepadamu.</p>
+<p>Mungkin kedengarannya kurang percaya diri. Menurut kami justru sebaliknya. Dengan kata itu, kamu tahu mana yang memang ada di batu dan mana yang tebakan kami. Jadi kamu bisa melihat sendiri, dan boleh tidak setuju.</p>
+<aside class="ks"><b>Kata Kancil</b> Aku tidak pernah bilang “kemungkinan”. Aku bilang “pasti!” keras-keras, lalu lari. Sudah terbukti pada beberapa ekor buaya.</aside>
+<h2>Penunggang kuda yang tidak bersalah</h2>
+<p>Kadang-kadang kami keliru, titik. Dalam artikel tentang <a href="/id/blog/wisata-bali-kuno-sehari/">Bali kuno</a>, awalnya kami menulis bahwa penunggang kuda di dinding <strong>Yeh Pulu</strong> sedang menyerang babi hutan. Lalu kami lihat lagi baik-baik. Ternyata tidak. Ia cuma lewat. Yang berhadapan dengan binatang itu orang lain, dan binatangnya pun belum tentu babi hutan, karena ada yang melihatnya sebagai harimau. Babi hutannya baru muncul belakangan, tergantung di pikulan, dan yang memikul dua orang yang lain lagi.</p>
+<p>Artikelnya sudah kami betulkan. Nama baik si penunggang kuda sudah dipulihkan.</p>
+<h2>Jadi, kapak atau cangkul?</h2>
+<p>Kami tetap tidak tahu. Ada peneliti yang bilang kapak, ada yang bilang cangkul, jadi dua-duanya kami tulis. Justru itu asyiknya dinding tanpa keterangan. Pemahatnya pasti merasa semuanya sudah jelas, dan 600 tahun kemudian kita masih membicarakannya.</p>
+<p>Tiga yang terbaru: <a href="/id/relief/kunjarakarna-candi-jago/">tur raksasa ke neraka di Candi Jago</a>, <a href="/id/relief/karmawibhangga-borobudur/">kaki Borobudur yang tersembunyi</a>, dan <a href="/id/relief/sudamala-candi-sukuh/">dewi yang dikutuk di Candi Sukuh</a>. Dinding mana yang sebaiknya kami kerjakan berikutnya? Tulis di kolom komentar, ya. Dan kalau kamu kebetulan petani, tolong <a href="/id/relief/keseharian-yeh-pulu/">lihat adegan kedua</a>. Kami butuh pendapat ahlinya.</p>
+""",
+ sources=[('Foto-foto candi Indonesia karya Anandajoti Bhikkhu (photodharma.net, bahasa Inggris)', 'https://photodharma.net/Indonesia/54-Yeh-Pulu/index.htm'),
+          ('Garuda dan para ular, Candi Kidal (Princess Maha Chakri Sirindhorn Anthropology Centre, bahasa Inggris)', 'https://seaarts.sac.or.th/artwork/816?lang=en'),
+          ('Exploring Yeh Pulu Relief (I Wayan Adnyana dkk., Mudra, 2017, bahasa Inggris)', 'https://media.neliti.com/media/publications/195190-EN-exploring-yeh-pulu-relief-an-iconography.pdf')])),
+
 ]
 
 # ---------- pictures (originals in src/blog_img/, web copies written to site/blog/img/) ----------
@@ -1539,6 +1947,53 @@ IMAGES = {
     id='Ilustrasi tiga bangunan kuno berjajar: candi batu yang tinggi, petirtaan bata di bawah permukaan tanah, dan gapura bata merah yang menjulang.',
     cen='A temple, a bathing place and a gate. In Indonesian, all three are called candi.',
     cid='Bangunan pemujaan, petirtaan, dan gapura. Ketiganya sama-sama disebut candi.')]},
+ 'calon-arang-widow-of-girah': {
+  'hero': dict(file='calon-arang-1',
+    en='Illustration of Calon Arang, a Javanese widow with long loose grey hair, dancing at midnight under a great banyan tree while her pupils dance around her in a circle and a palm-leaf book glows at her feet.',
+    id='Ilustrasi Calon Arang, janda Jawa berambut panjang beruban yang terurai, menari tengah malam di bawah beringin besar, dikelilingi murid-muridnya yang ikut menari, dengan kitab lontar yang bercahaya di dekat kakinya.'),
+  'inside': [dict(file='calon-arang-2', before=3,
+    en='Illustration of Ratna Manggali handing a bundle of palm-leaf pages to her husband Bahula by the light of an oil lamp.',
+    id='Ilustrasi Ratna Manggali menyerahkan seikat lembaran lontar kepada suaminya, Bahula, di bawah cahaya pelita.',
+    cen='In the old text, nobody steals the book. Ratna Manggali gives it to her husband.',
+    cid='Dalam naskah lamanya, kitab itu tidak dicuri. Ratna Manggali sendiri yang memberikannya.')]},
+ 'first-wayang-show': {
+  'hero': dict(file='wayang-904-1',
+    en='Illustration of a 10th-century Javanese village at night: the shadow of a hero moves across a lamplit cloth screen while villagers watch from their mats and a clown waits for his turn.',
+    id='Ilustrasi desa Jawa abad ke-10 pada malam hari: bayangan seorang kesatria bergerak di kelir yang diterangi pelita, sementara warga menonton dari tikar dan seorang pelawak menunggu giliran.',
+    cen='Freely imagined: nobody knows what Galigi’s wayang looked like.',
+    cid='Digambar bebas: tidak ada yang tahu seperti apa bentuk wayang Galigi.'),
+  'inside': [dict(file='wayang-904-2', before=5, label='photo',
+    en='Photograph of a stone relief at Candi Penataran: Hanuman, with a flat body and his face in profile, pulls down a branch in Rawana’s garden while birds fly away.',
+    id='Foto relief batu di Candi Penataran: Hanoman, dengan tubuh pipih dan wajah menghadap ke samping, menarik dahan di taman Rahwana sementara burung-burung beterbangan.',
+    cen='Hanuman at Penataran: flat body, face in profile, curls in every gap. Photo: Anandajoti Bhikkhu, photodharma.net, CC BY-SA 3.0.',
+    cid='Hanoman di Penataran: tubuh pipih, wajah menyamping, sulur di setiap celah. Foto: Anandajoti Bhikkhu, photodharma.net, CC BY-SA 3.0.')]},
+ 'malang-temples-in-a-day': {
+  'hero': dict(file='malang-day-1',
+    en='Illustration of two travellers standing next to a giant stone temple guardian in Singosari and copying the two raised fingers of the statue.',
+    id='Ilustrasi dua pelancong berdiri di samping arca dwarapala raksasa di Singosari sambil meniru dua jari yang diacungkan arca itu.'),
+  'inside': [dict(file='malang-day-2', before=1,
+    en='Illustration of Candi Singosari, a grey stone temple with rich carving near the top and smooth, unfinished stone lower down.',
+    id='Ilustrasi Candi Singosari, candi batu abu-abu dengan ukiran halus di dekat puncak dan batu yang masih polos di bagian bawah.',
+    cen='Candi Singosari: finished at the top, still waiting at the bottom.',
+    cid='Candi Singosari: atasnya sudah selesai, bawahnya masih menunggu.')]},
+ 'how-to-lose-a-kingdom-sriwijaya': {
+  'hero': dict(file='sriwijaya-lost-1',
+    en='Illustration of a busy harbour city of wooden houses on stilts along a wide river in Sumatra, with sailing ships, a visiting monk and a brick stupa on a green hill, slowly fading into mist on one side.',
+    id='Ilustrasi kota pelabuhan yang ramai dengan rumah-rumah panggung kayu di tepi sungai lebar di Sumatra, kapal-kapal layar, seorang biksu yang singgah, dan stupa bata di atas bukit hijau, yang di satu sisinya perlahan memudar menjadi kabut.'),
+  'inside': [dict(file='sriwijaya-lost-2', before=4,
+    en='Illustration of a racing-boat crew in Palembang tying their long boat to an old inscribed stone at the edge of the river.',
+    id='Ilustrasi awak perahu bidar di Palembang menambatkan perahu panjang mereka pada batu bertulis tua di tepi sungai.',
+    cen='A lucky stone for boat races, so the story goes. It was also the oldest dated text from Sriwijaya.',
+    cid='Konon batu ini membawa kemenangan dalam lomba bidar. Ternyata ini juga tulisan bertanggal tertua dari Sriwijaya.')]},
+ 'woodcutter-or-farmer-temple-reliefs': {
+  'hero': dict(file='woodcutter-or-farmer-1',
+    en='Illustration of Si Kancil the mouse-deer studying a carved temple wall through a magnifying glass, with round red dots in his other hand and on the wall.',
+    id='Ilustrasi Si Kancil mengamati dinding candi berelief dengan kaca pembesar, sambil memegang bulatan-bulatan merah yang juga ditempelkan di dinding.'),
+  'inside': [dict(file='woodcutter-or-farmer-2', before=0, label='photo',
+    en='Photograph of a life-size figure carved in the rock wall of Yeh Pulu, Bali: a man walking with a long-handled tool over his shoulder.',
+    id='Foto sosok hampir seukuran manusia yang dipahat di dinding batu Yeh Pulu, Bali: seorang laki-laki berjalan sambil memanggul alat bergagang panjang.',
+    cen='The man in question, at Yeh Pulu. Woodcutter or farmer? Photo: Anandajoti Bhikkhu, photodharma.net, CC BY-SA 3.0.',
+    cid='Inilah orangnya, di Yeh Pulu. Kapak atau cangkul? Foto: Anandajoti Bhikkhu, photodharma.net, CC BY-SA 3.0.')]},
 }
 
 # Pictures still to come: leave them out until the file is in src/blog_img/, so the page builds either way.
