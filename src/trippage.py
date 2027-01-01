@@ -48,11 +48,12 @@ def one(name, k):
     R(re.compile(r'<a href="[^"]*" hreflang="en" lang="en"'), f'<a href="/{name}/" hreflang="en" lang="en"')
     R(re.compile(r'<a href="[^"]*" hreflang="id" lang="id"'), f'<a href="/id/{name}/" hreflang="id" lang="id"')
     # top menu: sections become links back to the atlas; Trip is the current page
-    R(re.compile(r'<button type="button" data-go="([a-z]+)"(?: aria-current="true")?>([^<]*)</button>'), rf'<a class="mhome" href="{t["home"]}#\1">\2</a>', None)
+    R(re.compile(r'<button type="button" data-go="([a-z]+)"(?: aria-current="true")?>([^<]*)</button>'), rf'<a class="mhome" href="{t["home"]}temples/#\1">\2</a>', None)
     if NAV[name]: R(NAV[name][0].format(h=t["here"]), NAV[name][1].format(h=t["here"]))
+    R(re.compile(r'(<a class="brand" href=")#east-java'), rf'\g<1>{t["home"]}')
     # in-page links in the HTML (not the script) go to the atlas page
     parts = re.split(r'(<script\b.*?</script>)', s, flags=re.S)
-    s = ''.join(x if x.startswith('<script') else re.sub(r'href="#([a-z][\w-]*)"', rf'href="{t["home"]}#\1"', x) for x in parts)
+    s = ''.join(x if x.startswith('<script') else re.sub(r'href="#([a-z][\w-]*)"', rf'href="{t["home"]}temples/#\1"', x) for x in parts)
     os.makedirs(os.path.dirname(os.path.join(DIST, t['out'])), exist_ok=True)
     open(os.path.join(DIST, t['out']), 'w', encoding='utf-8').write(s)
 for name in PAGES:

@@ -26,7 +26,7 @@ def words(h): return len(re.sub(r'<[^>]+>', ' ', h).split())
 def mins(h): return max(2, round(words(h) / 200))
 
 U = {
- 'en': dict(home='/', blog='/blog/', back='← Back to the atlas', title='Blog', crumb='Blog',
+ 'en': dict(home='/', blog='/blog/', back='← Home', title='Blog', crumb='Blog',
     lead='Stories, myths and surprises from the world of the candi, for curious grown-ups. Written in English and Indonesian.',
     all='All topics', read='min read', by='By The Candi Atlas', more='Read the story →', sources='Sources and further reading',
     share='Share this story', copy='Copy link', copied='Link copied!', native='Share…', email='Email',
@@ -40,7 +40,7 @@ U = {
     loading='Loading comments…', keep='More stories', tbl='Topics',
     foot='The Candi Atlas · <a href="/">thecandiatlas.org</a>',
     desc='The Candi Atlas blog: stories, myths, travel tips and big questions about the ancient temples of Indonesia.'),
- 'id': dict(home='/id/', blog='/id/blog/', back='← Kembali ke atlas', title='Blog', crumb='Blog',
+ 'id': dict(home='/id/', blog='/id/blog/', back='← Beranda', title='Blog', crumb='Blog',
     lead='Cerita, mitos, dan kejutan seputar dunia candi, untuk pembaca dewasa yang penasaran. Ditulis dalam bahasa Indonesia dan Inggris.',
     all='Semua topik', read='menit baca', by='Oleh The Candi Atlas', more='Baca ceritanya →', sources='Sumber dan bacaan lanjutan',
     share='Bagikan cerita ini', copy='Salin tautan', copied='Tautan tersalin!', native='Bagikan…', email='Email',

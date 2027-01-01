@@ -9,6 +9,9 @@ HTML_PAIRS = [
     ('<a class="ebk esa" href="/sinauaksara/"><span class="ebnew">New</span><span>Learn to read Javanese script</span>', '<a class="ebk esa" href="/sinauaksara/?lang=id"><span class="ebnew">Baru</span><span>Belajar membaca aksara Jawa</span>'),
     ('<a href="/sinauaksara/" class="fnsa">', '<a href="/sinauaksara/?lang=id" class="fnsa">'),
     ('<span>Learn Javanese script</span>', '<span>Belajar aksara Jawa</span>'),
+    ('<a class="mhome" href="/" id="homenav">Home</a>', '<a class="mhome" href="/id/" id="homenav">Beranda</a>'),
+    ('<a href="/" class="fnhome">', '<a href="/id/" class="fnhome">'), ('<span>Home</span>', '<span>Beranda</span>'),
+    ('<a class="ebk eatlas" href="/temples/">', '<a class="ebk eatlas" href="/id/temples/">'), ('<span>Go to the Atlas to see the Temples</span>', '<span>Buka Atlas untuk melihat candi-candinya</span>'),
     ('<a class="ebk" href="/downloads/"><span class="ebnew">New</span><span>Free ebooks to download</span>', '<a class="ebk" href="/id/downloads/"><span class="ebnew">Baru</span><span>E-book gratis untuk diunduh</span>'),
     ('<a href="/downloads/" class="fndl">', '<a href="/id/downloads/" class="fndl">'),
     ('<a class="mblog" href="/blog/">Blog</a>', '<a class="mblog" href="/id/blog/">Blog</a>'),
@@ -23,7 +26,7 @@ HTML_PAIRS = [
     ('<p class="fcreator"><a href="/blog/">Read the blog →</a></p>', '<p class="fcreator"><a href="/id/blog/">Baca blognya →</a></p>'),
     ('<span>Free ebooks</span>', '<span>E-book gratis</span>'),
     ('<a class="mtrip" href="/trip/" id="tripnav">', '<a class="mtrip" href="/id/trip/" id="tripnav">'),
-    ('<p class="fcreator"><a href="/temples/">All temple pages →</a></p>', '<p class="fcreator"><a href="/id/temples/">Semua halaman candi →</a></p>'),
+    ('<p class="fcreator"><a href="/temples/#all-temples">All temple pages →</a></p>', '<p class="fcreator"><a href="/id/temples/#all-temples">Semua halaman candi →</a></p>'),
     
     ('<a href="/trip/" class="fntrip">', '<a href="/id/trip/" class="fntrip">'),
     ('<a class="msub" href="/styles/" id="stylesnav">', '<a class="msub" href="/id/styles/" id="stylesnav">'),
@@ -31,7 +34,7 @@ HTML_PAIRS = [
     ('<a class="msub" href="/kingdoms/" id="kingsnav">', '<a class="msub" href="/id/kingdoms/" id="kingsnav">'),
     ('<a href="/kingdoms/" class="fnking">', '<a href="/id/kingdoms/" class="fnking">'),
     ('<a href="/glossary/" class="fngl">', '<a href="/id/glossary/" class="fngl">'),
-    ('<a class="tbtn" href="/#explore">← Find temples on the map</a><a class="tbtn" href="/#list">Browse the temple list</a>', '<a class="tbtn" href="/id/#explore">← Cari candi di peta</a><a class="tbtn" href="/id/#list">Lihat daftar candi</a>'),
+    ('<a class="tbtn" href="/temples/#explore">← Find temples on the map</a><a class="tbtn" href="/temples/#list">Browse the temple list</a>', '<a class="tbtn" href="/id/temples/#explore">← Cari candi di peta</a><a class="tbtn" href="/id/temples/#list">Lihat daftar candi</a>'),
 
 ('aria-label="View" hidden><button type="button" data-v="draw" aria-pressed="true">Drawing</button><button type="button" data-v="3d" aria-pressed="false">3D model</button>', 'aria-label="Tampilan" hidden><button type="button" data-v="draw" aria-pressed="true">Gambar</button><button type="button" data-v="3d" aria-pressed="false">Model 3D</button>'),
 ('>Watch them rise<', '>Lihat candi muncul dari masa ke masa<'),

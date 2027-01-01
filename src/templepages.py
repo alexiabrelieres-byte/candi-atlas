@@ -19,6 +19,7 @@ exec(_src, _g)
 BASE_CSS, brand, FLAG_EN, FLAG_ID = _g['CSS'], _g['brand'], _g['FLAG_EN'], _g['FLAG_ID']
 ATLAS = open(os.path.join(HERE, 'index.html'), encoding='utf-8').read()
 
+HASH = dict(kalimantan='kalimantan', sumatra='sumatra', west='west-java', central='central-java', east='east-java', bali='bali', nusa='nusa-tenggara')  # same as hashOf in index.html
 L = {'en': dict(home='/', back='← Back to the atlas', crumb='Temples', map='See it on the atlas map', gmap='Open in Google Maps',
                share='Share this temple', copied='Link copied', copy='Copy this link:', visit='Visiting', read='Read more',
                more='More temples in this region', all='All temples', kingdom='Kingdom', ititle='All temples in the atlas',
@@ -127,7 +128,7 @@ def shell(k, title, desc, here, other_en, other_id, og, body, extra_head=''):
 <div class="band" aria-hidden="true"></div>
 <div class="top wrap">
   {brand.format(home=t['home'])}
-  <div class="tright"><a class="back" href="{t['home']}">{t['back']}</a>
+  <div class="tright"><a class="back" href="{t['home']}temples/">{t['back']}</a>
   <div class="lang" role="group" aria-label="Language / Bahasa"><a href="{other_en}" hreflang="en" lang="en" {en_cur}>{FLAG_EN}<span>EN</span><span class="sr">English</span></a><a href="{other_id}" hreflang="id" lang="id" {id_cur}>{FLAG_ID}<span>ID</span><span class="sr">Bahasa Indonesia</span></a></div></div>
 </div>
 <main class="wrap" style="padding-top:clamp(18px,3vw,30px)">
@@ -158,7 +159,7 @@ def temple_page(k, x, same):
               {"@type": "ListItem", "position": 1, "name": "The Candi Atlas", "item": BASE + home},
               {"@type": "ListItem", "position": 2, "name": t['crumb'], "item": f'{BASE}{pre}/temples/'},
               {"@type": "ListItem", "position": 3, "name": x['name'], "item": BASE + here}]}]
-    body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="{home}">The Candi Atlas</a> › <a href="{pre}/temples/">{t['crumb']}</a> › <a href="{pre}/temples/#{x['reg']}">{html.escape(x['regname'])}</a></nav>
+    body = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="{home}">The Candi Atlas</a> › <a href="{pre}/temples/">{t['crumb']}</a> › <a href="{pre}/temples/#{HASH[x['reg']]}">{html.escape(x['regname'])}</a></nav>
 <article class="tcard">
   <div>
     {kp}
@@ -171,7 +172,7 @@ def temple_page(k, x, same):
   </div>
   <div>
     <div class="mini">{x['mini']}</div>
-    <div class="acts"><a class="am" href="{home}#t-{x['slug']}">{t['map']}</a><a class="ag" href="{html.escape(x['gmap'])}" target="_blank" rel="noopener">{t['gmap']}</a>
+    <div class="acts"><a class="am" href="{home}temples/#t-{x['slug']}">{t['map']}</a><a class="ag" href="{html.escape(x['gmap'])}" target="_blank" rel="noopener">{t['gmap']}</a>
       <button type="button" class="as" id="tshare" data-ok="{t['copied']}" data-copy="{t['copy']}">{SHARE_SVG}<span>{t['share']}</span></button></div>
     <figure class="draw"><div>{x['drawing']}</div><figcaption>{html.escape(x['dcap'])}</figcaption><div class="dterms">{fix(x['dterms'], home)}</div></figure>
   </div>

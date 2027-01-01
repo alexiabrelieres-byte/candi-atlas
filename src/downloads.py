@@ -92,7 +92,7 @@ MINI = [
   'Yang-Hilang-dari-Candi', 'Yang Hilang dari Candi', 'Bagaimana arca-arca di Jawa lenyap, dan bagaimana sebagian akhirnya pulang: taman sang gubernur, hadiah untuk raja, pencurian malam hari, sampai pasar barang seni. Bacaan serius untuk orang dewasa, lengkap dengan sumbernya.', 'taken', 16),
 ]
 T = {
- 'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Back to the atlas',
+ 'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Home',
    lead='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts, posters and maps from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
    free='Free for everyone', bubble='Knowledge should be free for all!',
    h2='Ebooks', tagE='English edition', tagI='Indonesian edition',
@@ -133,7 +133,7 @@ T = {
    noteH='Free, and free to share', note='You may copy, print and share everything on this page, with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC 4.0. Please do not sell them, in print or as files. Picture credits are inside each file.',
    foot='The Candi Atlas · <a href="/">thecandiatlas.org</a>',
    desc='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts, posters and maps from The Candi Atlas to download, in English and Indonesian.'),
- 'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Kembali ke atlas',
+ 'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Beranda',
    lead='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, dan peta gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
    free='Gratis untuk semua', bubble='Pengetahuan harus gratis untuk semua!',
    h2n='Buku mini', leadN='Singkat dan pas di layar ponsel. Bisa dibaca di jalan menuju candi.', metaN='{n} halaman · PDF A5 · {mb} MB',
