@@ -17,7 +17,7 @@ def block(lang):
     s = open(os.path.join(DIST, 'index.html' if lang == 'en' else 'id/index.html'), encoding='utf-8').read()
     i = s.index('<nav class="fnav"'); j = s.index('</style>', i) + len('</style>')
     b = s[i:j]; home = '/' if lang == 'en' else '/id/'
-    b = re.sub(r'<a href="#([a-z][\w-]*)" data-fn="[a-z]+"', rf'<a href="{home}#\1"', b)   # atlas sections
+    b = re.sub(r'<a href="#([a-z][\w-]*)" data-fn="[a-z]+"', rf'<a href="{home}temples/#\1"', b)   # atlas sections
     return f'{A}{b}{JS}{Z}'
 
 def add(path, lang):
@@ -37,7 +37,6 @@ for pre, k in (('', 'en'), ('id/', 'id')):
 for pre, k in (('', 'en'), ('id/', 'id')):
     d = os.path.join(DIST, pre + 'temples')
     if os.path.isdir(d):
-        PAGES.append((pre + 'temples/index.html', k))
         PAGES += [(f'{pre}temples/{n}/index.html', k) for n in sorted(os.listdir(d)) if os.path.exists(os.path.join(d, n, 'index.html'))]
 for pre, k in (('', 'en'), ('id/', 'id')):
     d = os.path.join(DIST, pre + ('reliefs' if k == 'en' else 'relief'))
