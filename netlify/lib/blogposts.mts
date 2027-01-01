@@ -19,5 +19,10 @@ export const POSTS: Record<string, string> = {
  "ancient-javanese-curses": "Eaten by a tiger, snatched by a crocodile: the small print of an ancient Javanese contract",
  "dieng-plateau-temples": "Dieng: Java’s oldest temples, frost on the grass and a lake that changes its mind",
  "borobudur-ancient-lake": "Did Borobudur once float on a lake like a lotus?",
- "one-atlas-two-languages": "One atlas, two languages, and a word that refuses to be translated"
+ "one-atlas-two-languages": "One atlas, two languages, and a word that refuses to be translated",
+ "calon-arang-widow-of-girah": "Calon Arang, the scariest mother-in-law in Java",
+ "first-wayang-show": "Live in Wukajana, one night only: a wayang show from the year 904",
+ "malang-temples-in-a-day": "Malang in a day: five temples, two giants and a guided tour of hell",
+ "how-to-lose-a-kingdom-sriwijaya": "How do you lose a whole kingdom? The strange case of Sriwijaya",
+ "woodcutter-or-farmer-temple-reliefs": "Woodcutter or farmer? What happens when you try to explain a temple wall"
 };
