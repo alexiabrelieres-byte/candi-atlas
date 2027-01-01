@@ -11,6 +11,7 @@ import blog_posts as B, reliefs_data as R
 
 # date, type (dl / 3d / page), link EN, link ID, title EN, title ID, picture (in site/, {k} = en or id), PDFs it covers
 OTHER = [
+ ('2027-01-01', 'dl', '/downloads/#wallpapers', '/id/downloads/#wallpapers', 'Seven desktop wallpapers: Trowulan, Bali, Muara Takus, Kalimantan and all of Indonesia', 'Tujuh wallpaper desktop: Trowulan, Bali, Muara Takus, Kalimantan, dan seluruh Indonesia', 'downloads/wallpapers/thumb-trowulan-light.webp', []),
  ('2027-01-01', 'dl', '/downloads/#ebooks', '/id/downloads/#ebooks', 'Queens of Majapahit: a new ebook about Gayatri, Tribhuwana and the other royal women', 'Para Ratu Majapahit: e-book baru tentang Gayatri, Tribhuwana, dan para perempuan istana lainnya', 'downloads/cover4-{k}.webp', ['Queens-of', 'Para-Ratu']),
  ('2026-12-28', 'dl', '/downloads/#posters', '/id/downloads/#posters', 'Three Majapahit posters: the giant ship, daily life and clothes', 'Tiga poster Majapahit: kapal jung, kehidupan sehari-hari, dan pakaian', 'downloads/daily-life-thumb-{k}.webp', ['Jung-Jawa', 'Daily-Life', 'Kehidupan-Sehari', 'What-People-Wore', 'Pakaian-Orang']),
  ('2026-12-27', 'dl', '/downloads/#mini', '/id/downloads/#mini', 'Taken: how the gods of Java’s temples were lost, and how some came home', 'Yang Hilang dari Candi: bagaimana arca-arca di Jawa lenyap, dan sebagian pulang', 'downloads/mini-taken-{k}.webp', ['Taken', 'Yang-Hilang']),
