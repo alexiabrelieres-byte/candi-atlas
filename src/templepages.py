@@ -256,6 +256,12 @@ def run():
     return urls
 
 STORYBOX = {
+ 'candi-sukuh': {
+  'en': '<h2>Stories in stone</h2><p>A cursed goddess, a haunted graveyard and a prince tied to a tree. Tap the Sudamala reliefs: <a href="/reliefs/sudamala-sukuh/" style="font-weight:800;color:inherit">The prince, the curse and the graveyard →</a></p>',
+  'id': '<h2>Kisah di batu</h2><p>Dewi yang dikutuk, kuburan berhantu, dan pangeran yang diikat di pohon. Sentuh relief Sudamala: <a href="/id/relief/sudamala-candi-sukuh/" style="font-weight:800;color:inherit">Pangeran, kutukan, dan kuburan →</a></p>'},
+ 'candi-jago': {
+  'en': '<h2>Stories in stone</h2><p>Follow a demon who wants to be good to the underworld and back: <a href="/reliefs/kunjarakarna-jago/" style="font-weight:800;color:inherit">A demon’s tour of hell →</a></p>',
+  'id': '<h2>Kisah di batu</h2><p>Ikuti raksasa yang ingin jadi baik ke neraka, lalu pulang lagi: <a href="/id/relief/kunjarakarna-candi-jago/" style="font-weight:800;color:inherit">Raksasa jalan-jalan ke neraka →</a></p>'},
  'candi-penataran': {
   'en': '<h2>Stories in stone</h2><p>Follow Hanuman into Rawana’s city, one relief at a time: <a href="/reliefs/hanuman-penataran/" style="font-weight:800;color:inherit">Hanuman’s fiery mission →</a></p>',
   'id': '<h2>Kisah di batu</h2><p>Ikuti Hanoman masuk ke kota Rahwana, relief demi relief: <a href="/id/relief/hanoman-candi-penataran/" style="font-weight:800;color:inherit">Misi berapi Hanoman →</a></p>'},
@@ -290,8 +296,8 @@ STORYBOX = {
   'en': '<h2>Stories in stone</h2><p>Tap Mendut’s animal fables, from the flying tortoise to the brave little crab: <a href="/reliefs/mendut-animal-fables/" style="font-weight:800;color:inherit">Talking animals of Candi Mendut →</a></p>',
   'id': '<h2>Kisah di batu</h2><p>Sentuh fabel binatang di Mendut, dari kura-kura terbang sampai kepiting kecil yang pemberani: <a href="/id/relief/fabel-binatang-candi-mendut/" style="font-weight:800;color:inherit">Binatang yang bisa bicara di Candi Mendut →</a></p>'},
  'borobudur': {
-  'en': '<h2>Stories in stone</h2><p>Tap the famous ship reliefs and learn how an 8th-century Javanese ship was built: <a href="/reliefs/borobudur-ships/" style="font-weight:800;color:inherit">Ships of Borobudur →</a></p>',
-  'id': '<h2>Kisah di batu</h2><p>Sentuh relief kapal yang terkenal dan pelajari bagaimana kapal Jawa abad ke-8 dibuat: <a href="/id/relief/kapal-borobudur/" style="font-weight:800;color:inherit">Kapal-kapal Borobudur →</a></p>'}}
+  'en': '<h2>Stories in stone</h2><p>Tap the famous ship reliefs and learn how an 8th-century Javanese ship was built: <a href="/reliefs/borobudur-ships/" style="font-weight:800;color:inherit">Ships of Borobudur →</a></p><p>Then look under the temple’s feet, at the panels it keeps hidden: <a href="/reliefs/karmawibhangga-borobudur/" style="font-weight:800;color:inherit">The secret floor of Borobudur →</a></p>',
+  'id': '<h2>Kisah di batu</h2><p>Sentuh relief kapal yang terkenal dan pelajari bagaimana kapal Jawa abad ke-8 dibuat: <a href="/id/relief/kapal-borobudur/" style="font-weight:800;color:inherit">Kapal-kapal Borobudur →</a></p><p>Lalu intip panel yang disembunyikan di bawah kakinya: <a href="/id/relief/karmawibhangga-borobudur/" style="font-weight:800;color:inherit">Lantai rahasia Borobudur →</a></p>'}}
 
 def sitemap(urls):
     f = os.path.join(DIST, 'sitemap.xml'); s = open(f, encoding='utf-8').read()

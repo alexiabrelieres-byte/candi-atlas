@@ -53,15 +53,15 @@ def images(S):
     src = os.path.join(HERE, 'relief_img'); outd = os.path.join(DIST, 'reliefs', 'img'); os.makedirs(outd, exist_ok=True)
     for p in S['panels']:
         f = os.path.join(src, p['file'] + '.jpg'); img = Image.open(f).convert('RGB'); p['size'] = img.size
-        p['big'] = 800 if img.width <= 800 else 1600  # small photos are never enlarged
+        p['big'] = 800 if img.width <= 1200 else 1600  # small photos are never enlarged
         for w in ((800,) if p['big'] == 800 else (1600, 800)):
             o = os.path.join(outd, f"{p['file']}-{w}.webp")
             if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(f):
-                (img if img.width <= w and p['big'] == 800 else img.resize((w, round(img.height * w / img.width)), Image.LANCZOS)).save(o, 'WEBP', quality=78, method=6)
+                (img if img.width <= w else img.resize((w, round(img.height * w / img.width)), Image.LANCZOS)).save(o, 'WEBP', quality=78, method=6)
     f = os.path.join(src, S['panels'][S.get('share', 0)]['file'] + '.jpg'); o = os.path.join(outd, S['slug'] + '-share.jpg')
     if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(f):
-        img = Image.open(f).convert('RGB'); W, H = img.size; ch = round(W * 630 / 1200)
-        top = round(max(0, H - ch) * S.get('sharey', .5)); img.crop((0, top, W, top + ch)).resize((1200, 630), Image.LANCZOS).save(o, 'JPEG', quality=86, optimize=True, progressive=True)
+        img = Image.open(f).convert('RGB'); W, H = img.size; cw = min(W, round(H * 1200 / 630)); ch = min(H, round(W * 630 / 1200))  # wide panels: crop the sides, never add black
+        top = round((H - ch) * S.get('sharey', .5)); left = round((W - cw) * S.get('sharex', .5)); img.crop((left, top, left + cw, top + ch)).resize((1200, 630), Image.LANCZOS).save(o, 'JPEG', quality=86, optimize=True, progressive=True)
 
 def page(S, k):
     t = S[k]; ok = 'id' if k == 'en' else 'en'; here = path(S, k); url = BASE + here; n = len(S['panels'])
@@ -93,7 +93,7 @@ def page(S, k):
           "author": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
           "publisher": {"@type": "Organization", "name": "The Candi Atlas", "url": BASE + '/'},
           "about": [{"@type": "LandmarksOrHistoricalBuildings", "name": S['tname'], "url": BASE + tpath(S, k)}],
-          "image": [{"@type": "ImageObject", "contentUrl": f"{BASE}/reliefs/img/{p['file']}-{p['big']}.webp", "name": p[k]['t'], "creator": {"@type": "Organization" if p.get('credit') else "Person", "name": p.get('credit', CR)['name']},
+          "image": [{"@type": "ImageObject", "contentUrl": f"{BASE}/reliefs/img/{p['file']}-{p['big']}.webp", "name": p[k]['t'], "creator": {"@type": p['credit'].get('type', 'Organization') if p.get('credit') else "Person", "name": p.get('credit', CR)['name']},
                      "creditText": f"{p.get('credit', CR)['name']}, {p.get('credit', CR)['site']}", "license": p.get('credit', CR)['licurl'], "acquireLicensePage": p.get('credit', {}).get('url') or S.get('credit_url', CR['url'])} for p in S['panels']]}
     crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "The Candi Atlas", "item": BASE + U[k]['home']},
@@ -180,6 +180,6 @@ for k in ('en', 'id'):
 sm = os.path.join(DIST, 'sitemap.xml')
 if os.path.exists(sm):
     s = open(sm, encoding='utf-8').read(); s = re.sub(r'<url><loc>[^<]*/reliefs?/[^<]*</loc>.*?</url>\n', '', s)
-    add = ''.join(f'<url><loc>{BASE}{u}</loc><lastmod>2026-12-26</lastmod></url>\n' for k in ('en', 'id') for u in [HOME[k]] + [path(S, k) for S in STORIES])
+    add = ''.join(f'<url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n' for k in ('en', 'id') for u, d in [(HOME[k], max(S.get('date', '2026-12-26') for S in STORIES))] + [(path(S, k), S.get('date', '2026-12-26')) for S in STORIES])
     open(sm, 'w', encoding='utf-8').write(s.replace('</urlset>', add + '</urlset>'))
 print(f'reliefs: {len(STORIES)} stories x 2 languages written, plus the index')
