@@ -30,7 +30,7 @@ HEROMAP = """<style>.hero .kanhero::after{content:none}.hero{background:#4C8DBE;
 .hmv.off *{animation-play-state:paused}@media(prefers-reduced-motion:reduce){.hmv *{animation-play-state:paused!important}}</style>"""
 # the boats and aeroplanes rest while the hero is off screen
 HMVJS = '<script>if("IntersectionObserver" in window)new IntersectionObserver(e=>document.querySelector(".hmv").classList.toggle("off",!e[0].isIntersecting)).observe(document.querySelector("header.hero"))</script>'
-MAPALT = {'en': 'Map of Indonesia with a dot for each of the {n} ancient temples and sites in the atlas', 'id': 'Peta Indonesia dengan satu titik untuk setiap candi dan situs kuno di atlas ini, {n} semuanya'}
+MAPALT = {'en': 'Illustrated map of Indonesia with a little temple for each of the {n} ancient sites in the atlas', 'id': 'Peta bergambar Indonesia dengan candi kecil untuk masing-masing dari {n} situs kuno di atlas ini'}
 # sent before anything is drawn
 OLDLINKS = '''<script>{const h=location.hash,b=location.pathname.startsWith("/id/")?"/id/":"/",q=location.search;if(/^#(t-.+|explore|list|beyond|sumatra|west-java|central-java|east-java|bali|nusa-tenggara|kalimantan)$/.test(h))location.replace(b+"temples/"+q+h);else if(h.startsWith("#kingdom-"))location.replace(b+"kingdoms/"+q+h);else if(/^#(kingdoms|styles|glossary|trip)$/.test(h))location.replace(b+h.slice(1)+"/"+q)}</script>'''
 read = lambda p: open(os.path.join(DIST, p), encoding='utf-8').read()
@@ -88,13 +88,13 @@ def front(k, s, t):
     top = sub(top, r'<button type="button" data-go="([a-z]+)"(?: aria-current="true")?>([^<]*)</button>', lambda m: f'<a class="mhome" href="{t["home"]}temples/#{m[1]}">{m[2]}</a>', 2)
     top = sub(top, r'(<a class="mhome" href="[^"]*" id="homenav")', lambda m: m[1] + ' aria-current="true"')
     top = sub(top, r'(<a class="brand" href=")#east-java', lambda m: m[1] + t['home'])
-    n = open(os.path.join(DIST, 'img', 'hero-map.svg'), encoding='utf-8').read().count('<circle')
+    n = open(os.path.join(DIST, 'img', 'hero-map.svg'), encoding='utf-8').read().count('href="#k"'); assert n > 100
     top = sub(top, r'<header class="hero">', f'{HEROMAP}<header class="hero"><picture><source media="(max-width:1699.9px)" srcset="/img/hero-map-s.svg"><img class="heromap" src="/img/hero-map.svg" alt="{MAPALT[k].format(n=n)}" width="4400" height="2800"></picture>' + MAP['moving']())
     if k in FIG: top = sub(top, r'(<p id="figs">).*?</p>', lambda m: m[1] + FIG[k] + '</p>')
     top = sub(top, r'(<meta charset="?utf-8"?>)', lambda m: m[1] + OLDLINKS)
     top = ld(top, 'WebSite', BASE + '/')
     # sidenav.py copies the side menu from here to the other pages: nav, then its style
-    njs = njs.replace('</script>', ';{const fn=document.getElementById("fnav"),u=()=>fn.classList.toggle("hide",scrollY<document.querySelector("header.hero").offsetHeight*.6);addEventListener("scroll",u,{passive:true});addEventListener("resize",u);u()}</script>')
+    njs = njs.replace('</script>', ';{const fn=document.getElementById("fnav"),u=()=>fn.classList.toggle("hide",scrollY<document.querySelector("header.hero").offsetHeight*.6);addEventListener("scroll",u,{passive:true});addEventListener("resize",u);fn.style.transition="none";u();fn.offsetWidth;fn.style.transition=""}</script>')
     return top + HMVJS + css + '\n' + s[j:e] + '\n' + nav + '\n' + nst + njs + f'\n<script>{{const $=i=>document.getElementById(i);{menu}}}</script>\n' + social
 for k, t in T.items():
     s = read(t['src']); a, f = atlas(k, s, t), front(k, s, t)
