@@ -205,8 +205,8 @@ WPCSS = '''.books.wps{grid-template-columns:repeat(auto-fill,minmax(min(100%,480
 WALL = [
  ('Trowulan', 'Trowulan', 'The brick city of Majapahit, with canals, rice fields and twelve places to spot. An artist’s impression: the sites are about where they belong, the houses and fields are imagined.',
   'Kota bata Majapahit dengan kanal, sawah, dan dua belas tempat yang bisa kamu cari. Ini gambaran seniman: letak situsnya kira-kira benar, sedangkan rumah dan sawahnya hasil imajinasi.'),
- ('Bali', 'Bali', 'The island of the gods with its thirteen ancient sites. Most of them lie close together near Ubud, so dotted lines lead from each picture to its real spot.',
-  'Pulau Dewata dengan tiga belas situs kunonya. Kebanyakan berdekatan di sekitar Ubud, jadi garis titik-titik menghubungkan setiap gambar dengan letak aslinya.'),
+ ('Bali', 'Bali', 'The island of the gods with its thirteen ancient sites. Twelve of them lie close together around Ubud, so that part is enlarged, with a coral dot on each real spot.',
+  'Pulau Dewata dengan tiga belas situs kunonya. Dua belas di antaranya berdekatan di sekitar Ubud, jadi bagian itu diperbesar, dengan titik merah karang di lokasi aslinya.'),
  ('Lembah-Pakerisan', 'Lembah Pakerisan', 'The temple valley of the Pakerisan river in Bali, from Tirta Empul and the cliff temples of Gunung Kawi to the demon mouth of Goa Gajah. Distances are squeezed to fit.',
   'Lembah Sungai Pakerisan di Bali, dari Tirta Empul dan candi tebing Gunung Kawi sampai mulut raksasa Goa Gajah. Jaraknya dipersingkat supaya semuanya muat.'),
  ('Muara-Takus', 'Muara Takus', 'The walled Buddhist compound in the forests of Riau, with the slender Mahligai stupa. The temples follow published measurements but are drawn taller; the village and forest are imagined.',
