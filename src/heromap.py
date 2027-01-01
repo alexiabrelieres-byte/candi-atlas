@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""The illustrated map of Indonesia behind the front page hero, with a little candi for every temple in the atlas. Called by build.py before homepage.py.
+"""The illustrated map of Indonesia behind the front page hero, with a little candi for every temple in the atlas. Run by homepage.py.
 Writes site/img/hero-map.svg and site/img/hero-map-s.svg (bigger candi and trees, for everything narrower than 1700 px). New temples join by themselves:
 positions come from the lists in src/index.html. Outlines: Natural Earth, simplified once into src/assets/hero_map.json.
-The view leans back a little: the south is slightly wider than the north (see X). Trees, clouds, waves and boats are decoration.
+The view leans back a little: the south is slightly wider than the north (see X). Trees, clouds and waves are decoration.
+moving(), used by homepage.py, gives the boats and aeroplanes that travel over the map: small separate pictures, so the big map is never drawn again.
 The picture covers longitude 60 to 170 and latitude 25 to -45, so the sea and the neighbours run on past the edges of wide screens."""
 import os, re, json, math, random
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -23,7 +24,11 @@ CLOUDS = [(96.6, -.6, .9), (112.3, 3.9, 1.1), (112.4, -1.9, 1), (121.6, .9, .8),
           (104, -19.5, 1.4), (88, 1, 1.5), (80, -9, 1.6), (91, -15, 1.4), (73, 4, 1.4), (69, -13, 1.5), (147, -9, 1.4), (130, -12.3, 1), (101, 9, 1), (120, 10, 1.1), (134, 9, 1.2)]
 WAVES = [(108.2, -3.6), (112.6, -5.7), (104, -9), (113.5, -10.6), (119.6, -6.4), (126.5, -2.4), (129, -7), (123.8, 3.6), (132.5, 3), (108.5, 5.6), (98.5, -5.3), (110, -14), (121.5, -17.3), (115.3, -18.3),
          (116, -14.6), (105.5, -15.6), (85, -4), (76, -3), (82, -16), (68, -5), (92, 4), (146, 0), (118.5, 6), (129, 8)]
-BOATS = [(107.7, -4.9, 1), (118.3, -4.1, -1), (125.3, -5.7, 1), (111.3, -12.2, -1), (128.5, 3.9, -1), (100.4, -7.7, 1), (120.5, -14.9, 1), (86, -10, 1), (74, -8, -1)]
+# moving boats: from, to (they turn around at each end), seconds there and back. Keep both ends and the line between them at sea.
+BOATS = [((107.7, -4.9), (113.6, -4.9), 150), ((117.7, -3.9), (118.6, -.5), 120), ((125, -5.7), (130, -6.2), 140), ((104.5, -9.2), (112.5, -11.5), 190), ((97, -3.6), (101.4, -6.8), 150),
+         ((129.5, 3.9), (136, 2.7), 170), ((105.5, 1.9), (108.4, 1), 110), ((119.5, -13.5), (112, -15), 180), ((119.6, 3), (124, 3.5), 130), ((86, -10), (77, -8), 200)]
+# moving aeroplanes: from, to (behind the text card on the left, past the edge of the screen elsewhere), seconds to cross, how far along they are when the page opens
+PLANES = [((87, -9), (150, 3), 95, .2), ((150, -5), (87, 1), 105, .52), ((87, 3), (150, -11), 100, .78), ((127, -34), (108, 16), 110, .3)]
 ROUTES = [[(106.9, -5.5), (109.5, -5.2), (113, -6.1), (116.5, -6.6), (118.9, -5.3)], [(119, -5.9), (122.2, -6.6), (125.5, -4.6), (127.9, -4.1)], [(105.9, -3.9), (107.3, -4.6), (109.5, -3.6), (113.9, -4.5)]]
 def temples():
     s = open(os.path.join(HERE, 'index.html'), encoding='utf-8').read(); out = []
@@ -60,7 +65,6 @@ DEFS = f'''<g id="t1"><path d="M0 0V-5" stroke="#6b4526" stroke-width="2.4"/><pa
 <g id="n"><path d="M-15 0L-3 -16L3 -9L6 -12L16 0Q0 3 -15 0Z" fill="#7E9A63" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"/><path d="M-3 -16L3 -9L6 -12L16 0Q9 1.500 3 1.500L-1 -7Z" fill="#627F4E"/></g>
 <g id="c"><path d="M-22 7h42" stroke="#1d3b57" stroke-opacity=".22" stroke-width="5" stroke-linecap="round" transform="translate(4 15)"/><path d="M-20 6a7 7 0 0 1 1 -13.500a10 10 0 0 1 18.500 -5a8 8 0 0 1 12 5a7 7 0 0 1 6 13.500Z" fill="#fff"/><path d="M-20 6a7 7 0 0 1-5.500 -4q20 4 47 -.5a7 7 0 0 1-4 4.500Z" fill="#D5E1EA"/></g>
 <path id="w" d="M-22 0q4 -5 8 0q4 -5 8 0q4 -5 8 0q4 -5 8 0M-14 7q4 -5 8 0q4 -5 8 0q4 -5 8 0q4 -5 8 0M-20 14q4 -5 8 0q4 -5 8 0q4 -5 8 0" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.7" stroke-linecap="round"/>
-<g id="b"><path d="M-14 9q14 5 30 0" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"/><path d="M-13 0L16 -2Q12 7 7 7H-7Q-11 6 -13 0Z" fill="#8A5A34" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"/><path d="M0 0V-21" stroke="{INK}" stroke-width="1.6"/><path d="M1.500 -20Q12 -12 13 -4H1.500Z" fill="#F4F1BB" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/><path d="M-1.500 -17Q-8 -10 -9 -3H-1.500Z" fill="#ED6A5A" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/></g>
 <g id="k" stroke="{INK}" stroke-width="1" stroke-linejoin="round"><path d="M-5.600 0V-2H-4.300V-7.500H4.300V-2H5.600V0Z" fill="#F4F1BB"/><path d="M-5.300 -7.500H5.300L3.800 -10H3.400L2.500 -12.500H2L0 -17L-2 -12.500H-2.500L-3.400 -10H-3.800Z" fill="#ED6A5A"/><path d="M-1.300 -2V-4.600a1.300 1.300 0 0 1 2.600 0V-2Z" fill="{INK}" stroke="none"/></g>'''.replace('\n', '')
 DEFS = re.sub(r'(\.\d)00\b', r'\1', DEFS)
 def svg(k, gap, t, n):
@@ -103,8 +107,20 @@ def svg(k, gap, t, n):
         + f'<use href="#i" fill="#62B46A" stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"/>'
         f'<g clip-path="url(#l)"><path d="{path_xy([g + g[:1] for g in wood])}" fill="#45985A"/><path d="{riv}" fill="none" stroke="{INK}" stroke-width="7.5" stroke-linejoin="round"/><path d="{riv}" fill="none" stroke="{SEA}" stroke-width="4.6" stroke-linejoin="round"/>'
         f'<ellipse cx="{X(98.85, 2.65):.0f}" cy="{Y(2.65):.0f}" rx="9" ry="14" transform="rotate(-38 {X(98.85, 2.65):.0f} {Y(2.65):.0f})" fill="{SEA}" stroke="{INK}" stroke-width="1.5"/></g>'
-        + ''.join(s for _, s in sorted(items, key=lambda q: q[0])) + at('b', BOATS, t) + at('c', CLOUDS, t) + '</svg>')
+        + ''.join(s for _, s in sorted(items, key=lambda q: q[0])) + at('c', CLOUDS, t) + '</svg>')
 path_xy = lambda P: ''.join('M' + 'L'.join(f'{x:.0f} {y:.0f}' for x, y in p[:-1]) + 'Z' for p in P)
+BOAT = '<svg viewBox="-19 -24 38 38"><path d="M-14 9q14 5 30 0" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"/><path d="M-13 0L16 -2Q12 7 7 7H-7Q-11 6 -13 0Z" fill="#8A5A34" stroke="' + INK + '" stroke-width="1.5" stroke-linejoin="round"/><path d="M0 0V-21" stroke="' + INK + '" stroke-width="1.6"/><path d="M1.5 -20Q12 -12 13 -4H1.500Z" fill="#F4F1BB" stroke="' + INK + '" stroke-width="1.3" stroke-linejoin="round"/><path d="M-1.5 -17Q-8 -10 -9 -3H-1.500Z" fill="#ED6A5A" stroke="' + INK + '" stroke-width="1.3" stroke-linejoin="round"/></svg>'
+PLANE = ('<svg viewBox="-20 -20 40 40"><path d="M18 0Q17 -2.6 12 -2.7H5L-4 -16H-8L-3.500 -2.6H-10L-14 -7H-16.500L-14.500 0L-16.500 7H-14L-10 2.6H-3.500L-8 16H-4L5 2.7H12Q17 2.6 18 0Z" fill="#fff" stroke="' + INK + '" stroke-width="1.5" stroke-linejoin="round"/>'
+         '<path d="M12.500 -1.600L14.500 0L12.500 1.600Z" fill="#4C8DBE"/><path d="M-15.300 -5H-13.300L-11 -2.500H-14.500ZM-15.300 5H-13.300L-11 2.500H-14.500Z" fill="#ED6A5A"/></svg>')
+def moving():
+    w, h = (E - W) * U, (N - S) * U; out = []
+    for i, (a, b, sec) in enumerate(BOATS):
+        x, y = X(*a), Y(a[1]); dx, dy = (X(*b) - x) / U, (Y(b[1]) - y) / U
+        out.append(f'<i class="hb" style="left:{x / w * 100:.2f}%;top:{y / h * 100:.2f}%;--dx:{dx:.2f};--dy:{dy:.2f};--f:{1 if dx > 0 else -1};--s:{sec}s;--d:{-sec * (i * .37 % 1):.0f}s"><b><u>{BOAT}</u></b></i>')
+    for a, b, sec, q in PLANES:
+        x, y = X(*a), Y(a[1]); dx, dy = (X(*b) - x) / U, (Y(b[1]) - y) / U; r = math.degrees(math.atan2(dy, dx))
+        out.append(f'<i class="hp" style="left:{x / w * 100:.2f}%;top:{y / h * 100:.2f}%;--dx:{dx:.2f};--dy:{dy:.2f};--r:{r:.0f}deg;--s:{sec}s;--d:{-sec * q:.0f}s"><b class="sh">{PLANE}</b><b>{PLANE}</b></i>')
+    return '<div class="heromap hmv" aria-hidden="true">' + ''.join(out) + '</div>'
 os.makedirs(os.path.join(DIST, 'img'), exist_ok=True)
 for name, a in {'hero-map': (.8, 9.4, 1, 130), 'hero-map-s': (1.15, 12.6, 1.5, 75)}.items():
     n, s = svg(*a); open(os.path.join(DIST, 'img', name + '.svg'), 'w', encoding='utf-8').write(s); print(f'{name}.svg: {n} temples, {len(s) // 1000} kB')

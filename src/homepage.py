@@ -21,7 +21,15 @@ html.atlasmode #insta{display:none}.azl{padding-block:10px 56px}.azl>h2{font-siz
 HEROMAP = """<style>.hero .kanhero::after{content:none}.hero{background:#4C8DBE;position:relative;overflow:hidden;--p:calc(100vw/47);--mx:calc(50% - var(--p)*1.7);--my:0px}.hero .wrap{position:relative;z-index:1}
 .heromap{position:absolute;left:var(--mx);top:var(--my);width:calc(var(--p)*110);max-width:none;height:calc(var(--p)*70);transform:translate(-52.727%,-39.286%);z-index:0;pointer-events:none}
 @media(max-width:1099.9px){.hero .hrow{flex-direction:column;align-items:stretch;padding-bottom:0}.hero .hcard{align-self:flex-start}.hero .kanhero{align-self:flex-end;margin:calc(var(--p)*13) 0 4px;width:clamp(120px,20vw,190px)}.hero .heromap{top:auto;bottom:calc(clamp(120px,20vw,190px)*1.375 + var(--p)*4.6);transform:translate(-52.727%,60.714%)}}
-@media(min-width:1100px){.hero{--w:min(100vw,2100px);--c:clamp(460px,36vw,600px);--r:calc((100vw - var(--w))/2 + 20px + var(--c));--p:min(calc((100vw - var(--r) - 16px)/45.5),40px);--mx:calc((100vw + var(--r))/2 - var(--p)*1.7);--my:calc(var(--p)*7 + 136px)}.hero .wrap{max-width:2100px;padding-block:64px}.hero .hcard{flex:none;width:var(--c)}.hero h1{font-size:clamp(40px,3.5vw,56px)}.hero .kanhero{margin-bottom:-60px;margin-right:calc((var(--w) - 100vw)/2);width:clamp(190px,17vw,290px)}}</style>"""
+@media(min-width:1100px){.hero{--w:min(100vw,2100px);--c:clamp(460px,36vw,600px);--r:calc((100vw - var(--w))/2 + 20px + var(--c));--p:min(calc((100vw - var(--r) - 16px)/45.5),40px);--mx:calc((100vw + var(--r))/2 - var(--p)*1.7);--my:calc(var(--p)*7 + 136px)}.hero .wrap{max-width:2100px;padding-block:64px}.hero .hcard{flex:none;width:var(--c)}.hero h1{font-size:clamp(40px,3.5vw,56px)}.hero .kanhero{margin-bottom:-60px;margin-right:calc((var(--w) - 100vw)/2);width:clamp(190px,17vw,290px)}}
+.hmv i{position:absolute;width:0;height:0;animation:hsail var(--s) linear var(--d) infinite}.hmv b,.hmv u{display:block;text-decoration:none}.hmv svg{display:block;width:100%;overflow:visible}
+.hmv .hb b{width:max(16px,calc(var(--p)*1.25));margin:calc(max(16px,var(--p)*1.25)/-2);animation:hturn var(--s) linear var(--d) infinite}.hmv .hb u{animation:hbob 4s ease-in-out infinite alternate;transform-origin:50% 75%}
+.hmv .hp{animation-name:hfly;z-index:1}.hmv .hp b{position:absolute;width:max(20px,calc(var(--p)*1.5));left:calc(max(20px,var(--p)*1.5)/-2);top:calc(max(20px,var(--p)*1.5)/-2);transform:rotate(var(--r))}.hmv .hp .sh{filter:brightness(0);opacity:.2;margin:calc(var(--p)*.9) 0 0 calc(var(--p)*.35)}
+@keyframes hsail{50%{transform:translate(calc(var(--p)*var(--dx)),calc(var(--p)*var(--dy)))}}@keyframes hfly{to{transform:translate(calc(var(--p)*var(--dx)),calc(var(--p)*var(--dy)))}}
+@keyframes hturn{0%,49.6%{transform:scaleX(var(--f))}50.4%,99.2%{transform:scaleX(calc(var(--f)*-1))}100%{transform:scaleX(var(--f))}}@keyframes hbob{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.hmv.off *{animation-play-state:paused}@media(prefers-reduced-motion:reduce){.hmv *{animation-play-state:paused!important}}</style>"""
+# the boats and aeroplanes rest while the hero is off screen
+HMVJS = '<script>if("IntersectionObserver" in window)new IntersectionObserver(e=>document.querySelector(".hmv").classList.toggle("off",!e[0].isIntersecting)).observe(document.querySelector("header.hero"))</script>'
 MAPALT = {'en': 'Map of Indonesia with a dot for each of the {n} ancient temples and sites in the atlas', 'id': 'Peta Indonesia dengan satu titik untuk setiap candi dan situs kuno di atlas ini, {n} semuanya'}
 # sent before anything is drawn
 OLDLINKS = '''<script>{const h=location.hash,b=location.pathname.startsWith("/id/")?"/id/":"/",q=location.search;if(/^#(t-.+|explore|list|beyond|sumatra|west-java|central-java|east-java|bali|nusa-tenggara|kalimantan)$/.test(h))location.replace(b+"temples/"+q+h);else if(h.startsWith("#kingdom-"))location.replace(b+"kingdoms/"+q+h);else if(/^#(kingdoms|styles|glossary|trip)$/.test(h))location.replace(b+h.slice(1)+"/"+q)}</script>'''
@@ -40,6 +48,7 @@ def figures():
         b.close()
     return out
 FIG = figures()
+MAP = {'__file__': os.path.join(HERE, 'heromap.py')}; exec(open(MAP['__file__'], encoding='utf-8').read(), MAP)   # draws the map behind the hero
 def ld(s, keep, url):
     def f(m):
         d = [x for x in json.loads(m[1]) if x['@type'] == keep]; d[0]['url'] = url; return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>'
@@ -80,13 +89,13 @@ def front(k, s, t):
     top = sub(top, r'(<a class="mhome" href="[^"]*" id="homenav")', lambda m: m[1] + ' aria-current="true"')
     top = sub(top, r'(<a class="brand" href=")#east-java', lambda m: m[1] + t['home'])
     n = open(os.path.join(DIST, 'img', 'hero-map.svg'), encoding='utf-8').read().count('<circle')
-    top = sub(top, r'<header class="hero">', f'{HEROMAP}<header class="hero"><picture><source media="(max-width:1699.9px)" srcset="/img/hero-map-s.svg"><img class="heromap" src="/img/hero-map.svg" alt="{MAPALT[k].format(n=n)}" width="4400" height="2800"></picture>')
+    top = sub(top, r'<header class="hero">', f'{HEROMAP}<header class="hero"><picture><source media="(max-width:1699.9px)" srcset="/img/hero-map-s.svg"><img class="heromap" src="/img/hero-map.svg" alt="{MAPALT[k].format(n=n)}" width="4400" height="2800"></picture>' + MAP['moving']())
     if k in FIG: top = sub(top, r'(<p id="figs">).*?</p>', lambda m: m[1] + FIG[k] + '</p>')
     top = sub(top, r'(<meta charset="?utf-8"?>)', lambda m: m[1] + OLDLINKS)
     top = ld(top, 'WebSite', BASE + '/')
     # sidenav.py copies the side menu from here to the other pages: nav, then its style
     njs = njs.replace('</script>', ';{const fn=document.getElementById("fnav"),u=()=>fn.classList.toggle("hide",scrollY<document.querySelector("header.hero").offsetHeight*.6);addEventListener("scroll",u,{passive:true});addEventListener("resize",u);u()}</script>')
-    return top + css + '\n' + s[j:e] + '\n' + nav + '\n' + nst + njs + f'\n<script>{{const $=i=>document.getElementById(i);{menu}}}</script>\n' + social
+    return top + HMVJS + css + '\n' + s[j:e] + '\n' + nav + '\n' + nst + njs + f'\n<script>{{const $=i=>document.getElementById(i);{menu}}}</script>\n' + social
 for k, t in T.items():
     s = read(t['src']); a, f = atlas(k, s, t), front(k, s, t)
     write(('' if k == 'en' else 'id/') + 'temples/index.html', a); write(t['src'], f)
