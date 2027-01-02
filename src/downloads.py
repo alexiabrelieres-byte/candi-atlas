@@ -326,7 +326,7 @@ def page(k):
     Q = dict(en=('Phone Wallpapers', 'Five watercolour temples for your phone, in light and dark. Lock screens leave room for the clock, home screens stay calm behind your apps. They are artist’s impressions: the temples are simplified and the landscapes are imagined.', 'Lock screen', 'Home screen', 'phone wallpaper'),
              id=('Wallpaper Ponsel', 'Lima candi bergaya cat air untuk ponselmu, dalam versi terang dan gelap. Layar kunci menyisakan ruang untuk jam, layar utama tetap tenang di balik aplikasimu. Semuanya gambaran seniman: bentuk candinya disederhanakan dan pemandangannya hasil imajinasi.', 'Layar kunci', 'Layar utama', 'wallpaper ponsel'))[k]
     pl = lambda f, s, v, lab, alt: (lambda n: f'<a class="dl{alt}" href="/downloads/{n}" download>{DLICON}<span>{lab}<small>1440 × 3200 · {os.path.getsize(os.path.join(DIST, "downloads", n))/1e6:.1f} MB</small></span></a>')(f'phone-wallpapers/Candi-Atlas-{f}-{s}-screen-{v}.jpg')
-    pcards = ''.join(f'<article class="book wp ph" data-both><div><h3 lang="id">{ttl}</h3><p>{e if k == "en" else i}</p></div><div class="wpi">'
+    phcards = ''.join(f'<article class="book wp ph" data-both><div><h3 lang="id">{ttl}</h3><p>{e if k == "en" else i}</p></div><div class="wpi">'
         + ''.join(f'<div><img src="/downloads/phone-wallpapers/thumb-{f.lower()}-{v}.webp" alt="{ttl}, {Q[4]}, {W[a + 4]}" width="700" height="710" loading="lazy"><b>{W[a]}</b>{pl(f, "lock", v, Q[2], "")}{pl(f, "home", v, Q[3], " alt")}</div>' for v, a in (('light', 2), ('dark', 3)))
         + '</div></article>' for f, ttl, e, i in PHONE)
     # filter by type (and by language: every item comes in both)
@@ -396,7 +396,7 @@ def page(k):
   <div class="books wps">{wcards}</div></section>
   <section class="dsec" data-t="phone"><h2 id="phone">{Q[0]}</h2>
   <p style="margin:-10px 0 18px;font-size:16px;max-width:900px">{Q[1]}</p>
-  <div class="books wps">{pcards}</div></section>
+  <div class="books wps">{phcards}</div></section>
   <div class="note"><b>{t['noteH']}</b>{t['note']}</div>
 </main>
 {FILTERJS}
