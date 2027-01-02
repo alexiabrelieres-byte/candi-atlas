@@ -93,7 +93,7 @@ MINI = [
 ]
 T = {
  'en': dict(lang='en', home='/', here='/downloads/', other='/id/downloads/', title='Downloadables', back='← Home',
-   lead='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts, posters, maps and desktop wallpapers from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
+   lead='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts, posters, maps and desktop and phone wallpapers from The Candi Atlas. Read them on your phone or tablet, print them for class, and share them with friends and teachers.',
    free='Free for everyone', bubble='Knowledge should be free for all!',
    h2='Ebooks', tagE='English edition', tagI='Indonesian edition',
    descE='An illustrated guide to the temples of Majapahit, with Si Kancil: kings and queens, the brick city of Trowulan, stories on the walls, mountain shrines, a timeline and eight detective tasks.',
@@ -136,9 +136,9 @@ T = {
    descTI='The same map of Trowulan in Bahasa Indonesia.', metaM='1 page · PDF to print · A3 or A4 (A3 is easier to read)', a3='A3', a4='A4',
    noteH='Free, and free to share', note='You may copy, print and share everything on this page, with credit to The Candi Atlas, under the Creative Commons licence CC BY-NC 4.0. Please do not sell them, in print or as files. Picture credits are inside each file.',
    foot='The Candi Atlas · <a href="/">thecandiatlas.org</a>',
-   desc='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts, posters, maps and desktop wallpapers from The Candi Atlas to download, in English and Indonesian.'),
+   desc='Free ebooks, mini books, an activity book, colouring books, word cards, paper crafts, posters, maps and desktop and phone wallpapers from The Candi Atlas to download, in English and Indonesian.'),
  'id': dict(lang='id', home='/id/', here='/id/downloads/', other='/downloads/', title='Unduhan', back='← Beranda',
-   lead='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, peta, dan wallpaper desktop gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
+   lead='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, peta, serta wallpaper desktop dan ponsel gratis dari The Candi Atlas. Baca di ponsel atau tablet, cetak untuk di kelas, dan bagikan kepada teman dan guru.',
    free='Gratis untuk semua', bubble='Pengetahuan harus gratis untuk semua!',
    h2n='Buku mini', leadN='Singkat dan pas di layar ponsel. Bisa dibaca di jalan menuju candi.', metaN='{n} halaman · PDF A5 · {mb} MB',
    h2='E-book', tagE='Edisi bahasa Inggris', tagI='Edisi bahasa Indonesia',
@@ -187,7 +187,7 @@ T = {
    descTI='Ibu kota Majapahit di masa kejayaannya, sekitar 1350–1389: kanal, kolam, perkiraan kawasan istana, dan 13 situs yang bisa dikunjungi sekarang, lengkap dengan garis waktu. Letak situs hanya perkiraan.', metaM='1 halaman · PDF untuk dicetak · A3 atau A4 (A3 lebih mudah dibaca)', a3='A3', a4='A4',
    noteH='Gratis, dan boleh dibagikan', note='Kamu boleh menyalin, mencetak, dan membagikan semua yang ada di halaman ini dengan menyebut The Candi Atlas, di bawah lisensi Creative Commons CC BY-NC 4.0. Mohon jangan dijual, baik cetak maupun berkas. Kredit gambar ada di dalam setiap berkas.',
    foot='The Candi Atlas · <a href="/id/">thecandiatlas.org</a>',
-   desc='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, peta, dan wallpaper desktop gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
+   desc='E-book, buku mini, buku aktivitas, buku mewarnai, kartu kata, prakarya kertas, poster, peta, serta wallpaper desktop dan ponsel gratis dari The Candi Atlas untuk diunduh, dalam bahasa Indonesia dan bahasa Inggris.'),
 }
 # Indonesian editions are described in Indonesian on both pages
 ID_DESC = ('descI', 'desc2I', 'desc3I', 'desc4I', 'desc5I', 'descAI', 'descCI', 'descSI', 'descKI', 'descPI', 'descBI', 'descMI', 'descTI', 'descRI', 'descYI', 'descJI', 'descLI', 'descWI')
@@ -200,8 +200,16 @@ const fromHash=()=>{const h=location.hash.slice(1);if(S.some(s=>s.dataset.t===h)
 K.forEach(b=>b.onclick=()=>{k=b.dataset.k;history.replaceState(null,"",k==="all"?location.pathname+location.search:"#"+k);go()});
 L.forEach(b=>b.onclick=()=>{l=b.dataset.l;go()});addEventListener("hashchange",fromHash);fromHash()}</script>"""
 # desktop wallpapers, the same pictures for both languages: (file name, title, text EN, text ID). Files in site/downloads/wallpapers: light = png, dark = jpg
-WPCSS = '''.books.wps{grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr))}.book.wp{grid-template-columns:minmax(0,1fr);gap:14px;align-content:start}.book .wpi{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.book.wp img{max-width:100%;aspect-ratio:16/9;object-fit:cover}
+WPCSS = '''.books.wps{grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr))}.book.wp{grid-template-columns:minmax(0,1fr);gap:14px;align-content:start}.book .wpi{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.book.wp img{max-width:100%;aspect-ratio:16/9;object-fit:cover}.book.ph img{aspect-ratio:700/710;object-fit:contain;border:0;border-radius:0;background:none;box-shadow:none}
 .wpi b{display:block;margin:12px 0 8px;font-size:16px}.wpi .dl{display:flex;margin-top:8px;padding:8px 12px;font-size:14.5px;line-height:1.25;justify-content:flex-start}.wpi .dl small{font-weight:600;font-size:12.5px;display:block}.wpi .dl.alt{background:#F4F1BB}@media(max-width:420px){.book .wpi{grid-template-columns:minmax(0,1fr)}}'''
+# phone wallpapers (watercolour series), same pictures for both languages: (name, title, text EN, text ID). Files in site/downloads/phone-wallpapers
+PHONE = [
+ ('Borobudur', 'Borobudur', 'Bell-shaped stupas, lilac volcanoes and frangipani at sunrise. At night, the little stupas glow.', 'Stupa-stupa, gunung berwarna ungu muda, dan bunga kamboja saat matahari terbit. Malamnya, stupa-stupa kecilnya menyala.'),
+ ('Prambanan', 'Prambanan', 'The tall towers in the last light of the day, above a field of red and orange flowers.', 'Candi-candi yang menjulang di cahaya senja, di atas padang bunga merah dan jingga.'),
+ ('Bali', 'Bali', 'Gunung Agung, meru towers and rice terraces, with golden rice ready to harvest.', 'Gunung Agung, meru, dan sawah berundak dengan padi yang sudah menguning.'),
+ ('Trowulan', 'Trowulan', 'A red brick split gate in the style of Wringin Lawang, across a pond full of lotuses.', 'Gapura bentar dari bata merah bergaya Wringin Lawang, di tepi kolam penuh teratai.'),
+ ('Singosari', 'Singosari', 'The temple for King Kertanegara with Gunung Arjuno behind it. We moved its two stone giants next door to keep it company.', 'Candi untuk Raja Kertanegara dengan Gunung Arjuno di belakangnya. Dua arca raksasanya kami pindahkan ke sebelah candi, biar tidak sendirian.'),
+]
 WALL = [
  ('Trowulan', 'Trowulan', 'The brick city of Majapahit, with canals, rice fields and twelve places to spot. An artist’s impression: the sites are about where they belong, the houses and fields are imagined.',
   'Kota bata Majapahit dengan kanal, sawah, dan dua belas tempat yang bisa kamu cari. Ini gambaran seniman: letak situsnya kira-kira benar, sedangkan rumah dan sawahnya hasil imajinasi.'),
@@ -315,8 +323,14 @@ def page(k):
     wcards = ''.join(f'<article class="book wp" data-both><div><h3 lang="id">{ttl}</h3><p>{e if k == "en" else i}</p></div><div class="wpi">'
         + ''.join(f'<div><img src="/downloads/wallpapers/thumb-{f.lower()}-{v}.webp" alt="{ttl}, {W[a + 4]}" width="800" height="450" loading="lazy"><b>{W[a]}</b>{wl(f, v, "", W[4], "3840 × 2160", "")}{wl(f, v, "-ultra-wide", W[5], "5120 × 2160", " alt")}</div>' for v, a in (('light', 2), ('dark', 3)))
         + '</div></article>' for f, ttl, e, i in WALL)
+    Q = dict(en=('Phone Wallpapers', 'Five watercolour temples for your phone, in light and dark. Lock screens leave room for the clock, home screens stay calm behind your apps. They are artist’s impressions: the temples are simplified and the landscapes are imagined.', 'Lock screen', 'Home screen', 'phone wallpaper'),
+             id=('Wallpaper Ponsel', 'Lima candi bergaya cat air untuk ponselmu, dalam versi terang dan gelap. Layar kunci menyisakan ruang untuk jam, layar utama tetap tenang di balik aplikasimu. Semuanya gambaran seniman: bentuk candinya disederhanakan dan pemandangannya hasil imajinasi.', 'Layar kunci', 'Layar utama', 'wallpaper ponsel'))[k]
+    pl = lambda f, s, v, lab, alt: (lambda n: f'<a class="dl{alt}" href="/downloads/{n}" download>{DLICON}<span>{lab}<small>1440 × 3200 · {os.path.getsize(os.path.join(DIST, "downloads", n))/1e6:.1f} MB</small></span></a>')(f'phone-wallpapers/Candi-Atlas-{f}-{s}-screen-{v}.jpg')
+    pcards = ''.join(f'<article class="book wp ph" data-both><div><h3 lang="id">{ttl}</h3><p>{e if k == "en" else i}</p></div><div class="wpi">'
+        + ''.join(f'<div><img src="/downloads/phone-wallpapers/thumb-{f.lower()}-{v}.webp" alt="{ttl}, {Q[4]}, {W[a + 4]}" width="700" height="710" loading="lazy"><b>{W[a]}</b>{pl(f, "lock", v, Q[2], "")}{pl(f, "home", v, Q[3], " alt")}</div>' for v, a in (('light', 2), ('dark', 3)))
+        + '</div></article>' for f, ttl, e, i in PHONE)
     # filter by type (and by language: every item comes in both)
-    kinds = [('ebooks', t['h2'], 5), ('mini', t['h2n'], len(MINI)), ('activity', t['h2a'], 1), ('colouring', t['h2c'], 2), ('cards', t['h2k'], 1), ('craft', t['h2p'], 2), ('posters', t['h2o'], 5), ('maps', t['h2m'], 2), ('wallpapers', W[0], len(WALL))]
+    kinds = [('ebooks', t['h2'], 5), ('mini', t['h2n'], len(MINI)), ('activity', t['h2a'], 1), ('colouring', t['h2c'], 2), ('cards', t['h2k'], 1), ('craft', t['h2p'], 2), ('posters', t['h2o'], 5), ('maps', t['h2m'], 2), ('wallpapers', W[0], len(WALL)), ('phone', Q[0], len(PHONE))]
     F = dict(en=('What are you looking for?', 'Everything', 'Language', 'Both', 'English', 'Indonesian'), id=('Cari unduhan apa?', 'Semua', 'Bahasa', 'Keduanya', 'Inggris', 'Indonesia'))[k]
     chip = lambda a, v, lab, on, n='': f'<button type="button" class="chip" data-{a}="{v}" aria-pressed="{"true" if on else "false"}">{lab}{f" <small>{n}</small>" if n else ""}</button>'
     filt = (f'<div class="filt" id="filter"><div role="group" aria-labelledby="ft"><b id="ft">{F[0]}</b><div class="chips">'
@@ -380,6 +394,9 @@ def page(k):
   <section class="dsec" data-t="wallpapers"><h2 id="wallpapers">{W[0]}</h2>
   <p style="margin:-10px 0 18px;font-size:16px">{W[1]}</p>
   <div class="books wps">{wcards}</div></section>
+  <section class="dsec" data-t="phone"><h2 id="phone">{Q[0]}</h2>
+  <p style="margin:-10px 0 18px;font-size:16px;max-width:900px">{Q[1]}</p>
+  <div class="books wps">{pcards}</div></section>
   <div class="note"><b>{t['noteH']}</b>{t['note']}</div>
 </main>
 {FILTERJS}
